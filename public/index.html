@@ -1,0 +1,2088 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Ledgerlight — Multi-User Sales Intelligence Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'monospace'],
+          },
+          colors: {
+            brand: {
+              50: '#eef2ff',
+              100: '#e0e7ff',
+              500: '#6366f1',
+              600: '#4f46e5',
+              700: '#4338ca',
+              900: '#312e81',
+            },
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    .nav-item.active {
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      color: #ffffff;
+      box-shadow: 0 4px 14px rgba(79, 70, 229, 0.28);
+    }
+    .nav-item.active svg { color: #ffffff; }
+    .custom-scroll::-webkit-scrollbar { width: 6px; height: 6px; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.45); border-radius: 9999px; }
+    .drop-active { outline: 3px dashed #4f46e5; outline-offset: -8px; }
+    .spark path.line { fill: none; stroke: #4f46e5; stroke-width: 2; stroke-linecap: round; }
+    .spark path.area { fill: #4f46e5; opacity: 0.14; }
+    .dark .spark path.line { stroke: #818cf8; }
+    .dark .spark path.area { fill: #818cf8; opacity: 0.18; }
+  </style>
+</head>
+<body class="h-full bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-brand-500/20">
+  <div class="min-h-full flex">
+    <!-- Mobile Sidebar Backdrop -->
+    <div id="mobile-backdrop" class="fixed inset-0 z-30 bg-slate-900/60 backdrop-blur-xs hidden lg:hidden"></div>
+
+    <!-- Sidebar Navigation -->
+    <aside id="sidebar" class="fixed inset-y-0 left-0 z-40 w-64 transform -translate-x-full lg:translate-x-0 lg:static lg:inset-auto flex flex-col bg-slate-900 text-slate-200 border-r border-slate-800 transition-transform duration-200 ease-out shrink-0">
+      <div class="h-16 px-5 flex items-center justify-between border-b border-slate-800">
+        <a href="#home" class="flex items-center gap-2.5 group">
+          <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-brand-500 to-indigo-400 flex items-center justify-center shadow-lg shadow-brand-600/30">
+            <i data-lucide="bar-chart-3" class="w-5 h-5 text-white"></i>
+          </div>
+          <div>
+            <div class="font-bold text-white tracking-tight leading-none text-base">Ledgerlight</div>
+            <div class="text-[11px] text-slate-400 mt-0.5 font-medium">Sales Intelligence v2.1</div>
+          </div>
+        </a>
+        <button id="close-sidebar" type="button" class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-slate-800" aria-label="Close navigation">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <div class="flex-1 overflow-y-auto custom-scroll px-3 py-4 space-y-6">
+        <div>
+          <div class="px-3 mb-2 text-[11px] font-semibold uppercase tracking-wider text-slate-500">Workspace</div>
+          <nav id="nav-primary" class="space-y-1" aria-label="Primary navigation"></nav>
+        </div>
+        <div>
+          <div class="px-3 mb-2 text-[11px] font-semibold uppercase tracking-wider text-slate-500">Data &amp; Resources</div>
+          <nav id="nav-secondary" class="space-y-1" aria-label="Secondary navigation"></nav>
+        </div>
+      </div>
+
+      <div id="sidebar-account" class="p-4 border-t border-slate-800"></div>
+    </aside>
+
+    <!-- Main Content Shell -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Bar -->
+      <header class="sticky top-0 z-20 h-16 bg-white/85 dark:bg-slate-900/85 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 px-4 sm:px-6 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-3 min-w-0">
+          <button id="open-sidebar" type="button" class="lg:hidden p-2 rounded-lg text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label="Open navigation">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+          <div class="min-w-0">
+            <h1 id="topbar-title" class="text-base sm:text-lg font-bold tracking-tight truncate">Home</h1>
+            <p id="topbar-sub" class="text-xs text-slate-500 dark:text-slate-400 truncate hidden sm:block">Executive sales analytics &amp; MongoDB ingestion platform</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <select id="currency-select" aria-label="Currency symbol" class="h-9 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-medium focus:outline-none focus:ring-2 focus:ring-brand-500">
+            <option value="$">$ USD</option>
+            <option value="₹">₹ INR</option>
+            <option value="€">€ EUR</option>
+            <option value="£">£ GBP</option>
+            <option value="">None</option>
+          </select>
+
+          <button id="theme-toggle" type="button" class="h-9 w-9 inline-flex items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-700 transition" aria-label="Toggle dark mode" title="Toggle theme">
+            <i data-lucide="moon" class="w-4 h-4 dark:hidden"></i>
+            <i data-lucide="sun" class="w-4 h-4 hidden dark:block"></i>
+          </button>
+
+          <label id="topbar-upload-wrap" class="h-9 px-3 inline-flex items-center gap-1.5 rounded-lg bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold cursor-pointer shadow-sm transition">
+            <i data-lucide="upload" class="w-4 h-4"></i>
+            <span class="hidden sm:inline">Upload CSV</span>
+            <input id="csv-file-input" type="file" accept=".csv,text/csv" class="hidden" />
+          </label>
+
+          <div id="topbar-auth" class="flex items-center gap-2"></div>
+        </div>
+      </header>
+
+      <!-- Active Filter Banner -->
+      <div id="filter-bar" class="hidden bg-brand-50/90 dark:bg-brand-900/25 border-b border-brand-100 dark:border-brand-900/50 px-4 sm:px-6 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+        <div id="filter-chips" class="flex flex-wrap items-center gap-2"></div>
+        <button id="clear-all-filters" type="button" class="text-brand-700 dark:text-brand-100 font-semibold hover:underline">Clear all filters</button>
+      </div>
+
+      <!-- Page Viewport -->
+      <main id="app-view" class="flex-1 p-4 sm:p-6 lg:p-8 max-w-7xl w-full mx-auto space-y-6"></main>
+
+      <!-- Footer -->
+      <footer class="border-t border-slate-200 dark:border-slate-800 px-4 sm:px-6 py-4 text-xs text-slate-500 dark:text-slate-400 flex flex-wrap items-center justify-between gap-2">
+        <span>Ledgerlight Sales Intelligence &middot; Multi-User Production UI</span>
+        <div class="flex items-center gap-4">
+          <a href="#about" class="hover:text-brand-600 dark:hover:text-brand-400">About</a>
+          <a href="#guide" class="hover:text-brand-600 dark:hover:text-brand-400">Guide &amp; API</a>
+          <a href="#contact" class="hover:text-brand-600 dark:hover:text-brand-400">Contact Us</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 flex flex-col gap-2 max-w-sm w-full pointer-events-none px-4 sm:px-0"></div>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+      const DOW = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+      const PROTECTED_PAGES = new Set(['overview', 'trends', 'products', 'regions', 'rhythm', 'data']);
+
+      const PRIMARY_PAGES = [
+        { id: 'home', label: 'Home', icon: 'home', sub: 'Executive sales analytics & MongoDB ingestion platform' },
+        { id: 'overview', label: 'Overview', icon: 'layout-dashboard', sub: 'KPIs, plain-English briefing & top revenue movers' },
+        { id: 'trends', label: 'Trends', icon: 'trending-up', sub: 'Monthly revenue trajectory, 3M average & forecast' },
+        { id: 'products', label: 'Products', icon: 'package', sub: 'ABC revenue classification & product performance' },
+        { id: 'regions', label: 'Regions', icon: 'globe', sub: 'Geographic revenue mix & regional benchmarks' },
+        { id: 'rhythm', label: 'Rhythm', icon: 'calendar-days', sub: 'Daily sales heatmap, weekday rhythm & spike detection' },
+      ];
+      const SECONDARY_PAGES = [
+        { id: 'data', label: 'Data & Import', icon: 'database', sub: 'Upload your CSV file & explore your personal dataset' },
+        { id: 'about', label: 'About', icon: 'info', sub: 'Architecture, JWT auth & middleware pipeline' },
+        { id: 'guide', label: 'Guide & API', icon: 'book-open', sub: 'CSV format specification, FAQ & REST API reference' },
+        { id: 'contact', label: 'Contact Us', icon: 'mail', sub: 'Reach our engineering & enterprise support team' },
+      ];
+      const AUTH_PAGES = [
+        { id: 'login', label: 'Sign In', icon: 'log-in', sub: 'Access your personal sales workspace' },
+        { id: 'register', label: 'Create Account', icon: 'user-plus', sub: 'Register to upload CSVs and visualize your data' },
+      ];
+      const ALL_PAGES = [...PRIMARY_PAGES, ...SECONDARY_PAGES, ...AUTH_PAGES];
+      const PAGE_MAP = Object.fromEntries(ALL_PAGES.map((p) => [p.id, p]));
+
+      const state = {
+        page: 'home',
+        currency: '$',
+        user: null,
+        token: '',
+        localAccounts: [
+          {
+            id: 'demo-user-1',
+            name: 'Demo Analyst',
+            email: 'demo@ledgerlight.example',
+            company: 'Ledgerlight Demo Co.',
+            password: 'DemoPass123',
+          },
+        ],
+        userDatasets: {},
+        raw: [],
+        cols: [],
+        map: { date: '', rev: '', prod: '', reg: '' },
+        flt: { p: null, r: null },
+        prodSearch: '',
+        prodClass: 'ALL',
+        dataSearch: '',
+        dataPage: 1,
+        charts: {},
+        inquiries: [],
+      };
+
+      const $ = (sel) => document.querySelector(sel);
+      const esc = (s) =>
+        String(s == null ? '' : s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+
+      function toast(message, type = 'info') {
+        const container = $('#toast-container');
+        if (!container) return;
+        const colors = {
+          success: 'bg-emerald-600 text-white',
+          error: 'bg-rose-600 text-white',
+          info: 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900',
+        };
+        const el = document.createElement('div');
+        el.className = `pointer-events-auto rounded-xl px-4 py-3 text-sm font-medium shadow-lg flex items-center justify-between gap-3 transition ${colors[type] || colors.info}`;
+        el.innerHTML = `<span>${esc(message)}</span>`;
+        container.appendChild(el);
+        setTimeout(() => {
+          el.style.opacity = '0';
+          setTimeout(() => el.remove(), 250);
+        }, 3600);
+      }
+
+      function num(v) {
+        return parseFloat(String(v == null ? '' : v).replace(/[^0-9.\-]/g, ''));
+      }
+
+      function parseDate(v) {
+        const s = String(v == null ? '' : v).trim();
+        const m = s.match(/^(\d{1,2})[\/\-.](\d{1,2})[\/\-.](\d{4})$/);
+        if (m) {
+          const d = new Date(+m[3], +m[2] - 1, +m[1]);
+          return d.getMonth() === +m[2] - 1 ? d : new Date(NaN);
+        }
+        if (/^\d{4}-\d{2}-\d{2}$/.test(s)) {
+          const [y, mo, d] = s.split('-').map(Number);
+          return new Date(y, mo - 1, d);
+        }
+        return s ? new Date(s) : new Date(NaN);
+      }
+
+      const ymd = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+      const monthLabel = (k) => `${MON[k % 12]} '${String(Math.floor(k / 12)).slice(2)}`;
+
+      function fmtCompact(n) {
+        const a = Math.abs(n);
+        if (a >= 1e9) return (n / 1e9).toFixed(2) + 'B';
+        if (a >= 1e6) return (n / 1e6).toFixed(2) + 'M';
+        if (a >= 1e3) return (n / 1e3).toFixed(1) + 'K';
+        return Math.round(n).toLocaleString();
+      }
+
+      const money = (n) => `${state.currency}${fmtCompact(n)}`;
+      const moneyExact = (n) => `${state.currency}${Number(n || 0).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
+      const pctStr = (n) => `${n >= 0 ? '+' : ''}${n.toFixed(1)}%`;
+
+      function parseCSV(text) {
+        const rows = [];
+        let row = [], field = '', inQuotes = false;
+        for (let i = 0; i < text.length; i++) {
+          const c = text[i];
+          if (inQuotes) {
+            if (c === '"') {
+              if (text[i + 1] === '"') { field += '"'; i++; }
+              else inQuotes = false;
+            } else field += c;
+          } else if (c === '"') {
+            inQuotes = true;
+          } else if (c === ',') {
+            row.push(field); field = '';
+          } else if (c === '\n' || c === '\r') {
+            if (c === '\r' && text[i + 1] === '\n') i++;
+            row.push(field); field = '';
+            if (row.length > 1 || row[0] !== '') rows.push(row);
+            row = [];
+          } else {
+            field += c;
+          }
+        }
+        if (field !== '' || row.length) {
+          row.push(field);
+          if (row.length > 1 || row[0] !== '') rows.push(row);
+        }
+        return rows;
+      }
+
+      function detectColumns() {
+        const find = (re) => state.cols.find((c) => re.test(c)) || '';
+        state.map.date = find(/^date$/i) || find(/date|time|day|month/i);
+        state.map.rev = find(/^revenue$/i) || find(/revenue|sales|amount|total|turnover|income/i) || find(/price|value/i);
+        state.map.prod = find(/^product$/i) || find(/product|item|sku|name|title/i);
+        state.map.reg = find(/^region$/i) || find(/region|state|city|country|store|area|zone|branch/i);
+        const sample = state.raw.slice(0, 20);
+        if (!state.map.date) state.map.date = state.cols.find((c) => sample.every((o) => !isNaN(parseDate(o[c])) && isNaN(+o[c]))) || state.cols[0] || '';
+        if (!state.map.rev) state.map.rev = state.cols.find((c) => c !== state.map.date && sample.every((o) => !isNaN(num(o[c])))) || state.cols[1] || '';
+      }
+
+      function buildDemoRows() {
+        let seed = 42;
+        const rnd = () => ((seed = (seed * 1664525 + 1013904223) % 4294967296) / 4294967296);
+        const products = [
+          ['Aurora Pro Laptop', 'Hardware', 1299, 0.14],
+          ['Nimbus 5G Phone', 'Mobile', 799, 0.21],
+          ['Zen UltraWide Monitor', 'Displays', 449, 0.15],
+          ['Orbit Smart Watch', 'Wearables', 249, 0.14],
+          ['Pixel Studio Buds', 'Audio', 149, 0.17],
+          ['Echo Home Speaker', 'Audio', 99, 0.11],
+          ['Flux USB-C Dock', 'Accessories', 69, 0.08],
+        ];
+        const regions = [['North', 0.32], ['West', 0.27], ['South', 0.23], ['East', 0.18]];
+        const reps = {
+          North: ['Aarav Mehta', 'Priya Nair', 'Liam Carter'],
+          West: ['Rohan Deshmukh', 'Elena Brooks', 'Noah Patel'],
+          South: ['Kavya Iyer', 'Marcus Chen', 'Sofia Alvarez'],
+          East: ['Dev Kulkarni', 'Hannah Kim', 'Daniel Ross'],
+        };
+        const payments = ['Credit Card', 'UPI / Instant', 'Wire Transfer', 'Corporate Invoice'];
+        const segments = ['Enterprise', 'Mid-Market', 'SMB', 'Direct Consumer'];
+
+        const pickWeighted = (list, wIdx) => {
+          const r = rnd();
+          let acc = 0;
+          for (const item of list) {
+            acc += item[wIdx];
+            if (r <= acc) return item;
+          }
+          return list[list.length - 1];
+        };
+
+        const rows = [['OrderID', 'Date', 'Product', 'Category', 'Region', 'SalesRep', 'Units', 'UnitPrice', 'Revenue', 'PaymentMethod', 'CustomerSegment']];
+        let ord = 10001;
+        const spikes = new Set(['2025-11-28', '2026-06-15', '2026-10-24']);
+        for (let d = 0; d < 697; d++) {
+          const dt = new Date(2025, 0, 1 + d);
+          const iso = ymd(dt);
+          const m = dt.getMonth();
+          const w = dt.getDay();
+          let n = 1.3 + (d / 700) * 1.1 + (m >= 9 ? 0.7 : 0) + (w === 5 || w === 6 ? 0.45 : 0);
+          if (spikes.has(iso)) n *= 4.4;
+          const cnt = Math.max(0, Math.floor(n + rnd() * 1.4));
+          for (let i = 0; i < cnt; i++) {
+            const p = pickWeighted(products, 3);
+            const reg = pickWeighted(regions, 1)[0];
+            const repList = reps[reg];
+            const rep = repList[Math.floor(rnd() * repList.length)];
+            const units = 1 + Math.floor(rnd() * 3) + (spikes.has(iso) ? 2 : 0);
+            const price = (p[2] * (0.94 + rnd() * 0.12)).toFixed(2);
+            const rev = (units * parseFloat(price)).toFixed(2);
+            const pay = payments[Math.floor(rnd() * payments.length)];
+            const seg = segments[Math.floor(rnd() * segments.length)];
+            rows.push([`ORD-${ord++}`, iso, p[0], p[1], reg, rep, String(units), price, rev, pay, seg]);
+          }
+        }
+        return rows;
+      }
+
+      function saveCurrentDatasetForUser() {
+        if (state.user) {
+          state.userDatasets[state.user.email] = {
+            cols: [...state.cols],
+            raw: [...state.raw],
+          };
+        }
+      }
+
+      function loadRows(rows, sourceLabel) {
+        if (!rows || rows.length < 2) {
+          toast('That CSV file has no valid data rows.', 'error');
+          return;
+        }
+        const headers = rows[0].map((h, i) => (h || '').trim() || `Column ${i + 1}`);
+        state.cols = headers;
+        state.raw = rows.slice(1).map((r) => {
+          const obj = {};
+          headers.forEach((h, i) => { obj[h] = r[i] ?? ''; });
+          return obj;
+        });
+        state.flt = { p: null, r: null };
+        state.dataPage = 1;
+        detectColumns();
+        saveCurrentDatasetForUser();
+        if (sourceLabel) toast(`Loaded ${state.raw.length.toLocaleString()} rows from ${sourceLabel}`, 'success');
+        renderCurrentPage();
+      }
+
+      function clearWorkspaceData() {
+        state.raw = [];
+        state.cols = [];
+        state.map = { date: '', rev: '', prod: '', reg: '' };
+        state.flt = { p: null, r: null };
+        saveCurrentDatasetForUser();
+      }
+
+      function seedDemoData(silent = false) {
+        loadRows(buildDemoRows(), silent ? null : 'sample sales dataset');
+      }
+
+      function setSignedInUser(user, token = '') {
+        state.user = user;
+        state.token = token;
+        const saved = state.userDatasets[user.email];
+        if (saved) {
+          state.cols = [...saved.cols];
+          state.raw = [...saved.raw];
+          detectColumns();
+        } else {
+          state.cols = [];
+          state.raw = [];
+        }
+        state.flt = { p: null, r: null };
+        renderCurrentPage();
+      }
+
+      function signOutUser() {
+        state.user = null;
+        state.token = '';
+        state.raw = [];
+        state.cols = [];
+        state.flt = { p: null, r: null };
+        try { localStorage.removeItem('ll-token'); } catch (_) {}
+        toast('You have been signed out.', 'info');
+        location.hash = '#home';
+        renderCurrentPage();
+      }
+
+      function computeAnalytics() {
+        const all = [];
+        for (const o of state.raw) {
+          const d = parseDate(o[state.map.date]);
+          const v = num(o[state.map.rev]);
+          if (isNaN(d) || isNaN(v)) continue;
+          all.push({
+            d,
+            v,
+            p: state.map.prod ? String(o[state.map.prod] || 'Uncategorized') : 'All',
+            g: state.map.reg ? String(o[state.map.reg] || 'Unspecified') : 'All',
+          });
+        }
+        if (!all.length) return null;
+
+        const rows = all.filter((x) => (!state.flt.p || x.p === state.flt.p) && (!state.flt.r || x.g === state.flt.r));
+        if (!rows.length) return null;
+
+        const total = rows.reduce((s, x) => s + x.v, 0);
+        const mm = new Map();
+        const dm = new Map();
+        const dd = {};
+        let minD = rows[0].d, maxD = rows[0].d;
+
+        for (const x of rows) {
+          const mk = x.d.getFullYear() * 12 + x.d.getMonth();
+          mm.set(mk, (mm.get(mk) || 0) + x.v);
+          const dk = ymd(x.d);
+          dm.set(dk, (dm.get(dk) || 0) + x.v);
+          dd[dk] = x.d;
+          if (x.d < minD) minD = x.d;
+          if (x.d > maxD) maxD = x.d;
+        }
+
+        let k0 = Infinity, k1 = -Infinity;
+        mm.forEach((_, k) => { if (k < k0) k0 = k; if (k > k1) k1 = k; });
+        const months = [];
+        for (let k = k0; k <= k1; k++) months.push({ k, v: mm.get(k) || 0 });
+
+        const lastDayOfMaxMonth = new Date(maxD.getFullYear(), maxD.getMonth() + 1, 0).getDate();
+        const partial = maxD.getDate() < lastDayOfMaxMonth;
+        const comp = partial ? months.slice(0, -1) : months;
+
+        const fc = [];
+        if (comp.length >= 4) {
+          const slice = comp.slice(-12);
+          const n = slice.length;
+          let sx = 0, sy = 0, sxy = 0, sxx = 0;
+          slice.forEach((m, i) => { sx += i; sy += m.v; sxy += i * m.v; sxx += i * i; });
+          const den = n * sxx - sx * sx;
+          const b = den ? (n * sxy - sx * sy) / den : 0;
+          const a = (sy - b * sx) / n;
+          for (let j = 0; j < 3; j++) {
+            fc.push({ k: comp[comp.length - 1].k + 1 + j, v: Math.max(0, a + b * (n + j)) });
+          }
+        }
+
+        const dv = [...dm.values()];
+        const mean = dv.reduce((a, b) => a + b, 0) / (dv.length || 1);
+        const sd = Math.sqrt(dv.reduce((a, b) => a + (b - mean) ** 2, 0) / (dv.length || 1));
+        const anom = sd ? [...dm.entries()].filter((e) => e[1] > mean + 3 * sd).sort((a, b) => b[1] - a[1]).slice(0, 4) : [];
+        const hot = new Set(anom.map((a) => a[0]));
+
+        const wd = Array(7).fill(0), wn = Array(7).fill(0);
+        dm.forEach((v, k) => { const w = dd[k].getDay(); wd[w] += v; wn[w]++; });
+        const wa = wd.map((v, i) => (wn[i] ? v / wn[i] : 0));
+        const bw = wa.indexOf(Math.max(...wa));
+
+        const agg = (list, keyFn) => {
+          const m = new Map();
+          list.forEach((x) => {
+            const k = keyFn(x);
+            const cur = m.get(k) || { n: k, v: 0, cnt: 0 };
+            cur.v += x.v;
+            cur.cnt += 1;
+            m.set(k, cur);
+          });
+          return [...m.values()].sort((a, b) => b.v - a.v);
+        };
+
+        const pr = agg(all.filter((x) => !state.flt.r || x.g === state.flt.r), (x) => x.p);
+        const ptot = pr.reduce((a, x) => a + x.v, 0) || 1;
+        let cum = 0;
+        pr.forEach((x) => {
+          x.c = cum / ptot < 0.8 ? 'A' : cum / ptot < 0.95 ? 'B' : 'C';
+          cum += x.v;
+        });
+
+        const rg = agg(all.filter((x) => !state.flt.p || x.p === state.flt.p), (x) => x.g);
+        const rtot = rg.reduce((a, x) => a + x.v, 0) || 1;
+
+        const keys = comp.map((m) => m.k);
+        const idxMap = new Map(keys.map((k, i) => [k, i]));
+        const prodSeries = new Map();
+        all.forEach((x) => {
+          if (state.flt.r && x.g !== state.flt.r) return;
+          const idx = idxMap.get(x.d.getFullYear() * 12 + x.d.getMonth());
+          if (idx === undefined) return;
+          let arr = prodSeries.get(x.p);
+          if (!arr) prodSeries.set(x.p, (arr = Array(keys.length).fill(0)));
+          arr[idx] += x.v;
+        });
+
+        const growth3M = (arr) => {
+          if (!arr || arr.length < 6) return null;
+          const sum = (s) => s.reduce((a, b) => a + b, 0);
+          const recent = sum(arr.slice(-3));
+          const prior = sum(arr.slice(-6, -3));
+          return prior > 0 ? ((recent - prior) / prior) * 100 : null;
+        };
+
+        const best = [...months].sort((a, b) => b.v - a.v)[0];
+        const L1 = comp[comp.length - 1];
+        const L2 = comp[comp.length - 2];
+        const mom = L1 && L2 && L2.v > 0 ? ((L1.v - L2.v) / L2.v) * 100 : null;
+
+        const insights = [];
+        if (comp.length >= 6) {
+          const r3 = comp.slice(-3).reduce((s, m) => s + m.v, 0);
+          const p3 = comp.slice(-6, -3).reduce((s, m) => s + m.v, 0);
+          if (p3 > 0) insights.push(`Last 3 complete months generated ${money(r3)} (${pctStr(((r3 - p3) / p3) * 100)} vs prior 3 months).`);
+        }
+        insights.push(`${monthLabel(best.k)} was the peak revenue month at ${money(best.v)}.`);
+        if (state.map.prod && pr.length > 1) {
+          const nA = pr.filter((x) => x.c === 'A').length;
+          insights.push(`${pr[0].n} leads product revenue (${((pr[0].v / ptot) * 100).toFixed(1)}%). ${nA} of ${pr.length} products (Class A) drive 80% of total sales.`);
+        }
+        if (state.map.reg && rg.length > 1) {
+          insights.push(`${rg[0].n} is the strongest region (${((rg[0].v / rtot) * 100).toFixed(1)}% share), while ${rg[rg.length - 1].n} trails at ${((rg[rg.length - 1].v / rtot) * 100).toFixed(1)}%.`);
+        }
+        if (wa[bw] > 0) insights.push(`${DOW[bw]} is the top-performing weekday, averaging ${money(wa[bw])} per active day.`);
+        if (anom.length) {
+          insights.push(`Detected ${anom.length} statistical spike day${anom.length > 1 ? 's' : ''} (>3σ): ${anom.slice(0, 3).map((a) => `${a[0]} (${money(a[1])})`).join(', ')}.`);
+        }
+        if (fc.length) {
+          insights.push(`Baseline linear projection estimates ${monthLabel(fc[0].k)} near ${money(fc[0].v)} and ${monthLabel(fc[2].k)} near ${money(fc[2].v)}.`);
+        }
+
+        return {
+          all, rows, total, months, comp, fc, partial, dm, dd, anom, hot, wa, bw,
+          pr, ptot, rg, rtot, prodSeries, growth3M, best, L1, L2, mom, insights, minD, maxD,
+        };
+      }
+
+      function sparkSVG(arr, w = 110, h = 28) {
+        if (!arr || arr.length < 2) return '';
+        const mx = Math.max(...arr, 1);
+        const pts = arr.map((v, i) => [((i / (arr.length - 1)) * w).toFixed(1), (h - 2 - (Math.max(v, 0) / mx) * (h - 4)).toFixed(1)]);
+        const line = 'M' + pts.map((p) => p.join(' ')).join('L');
+        return `<svg class="spark" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true"><path class="area" d="${line}L${w} ${h}L0 ${h}Z"/><path class="line" d="${line}"/></svg>`;
+      }
+
+      function heatmapSVG(dm, minD, maxD, hot) {
+        let start = new Date(Math.max(minD.getTime(), maxD.getTime() - 730 * 864e5));
+        start = new Date(start.getFullYear(), start.getMonth(), start.getDate() - start.getDay());
+        const vals = [...dm.values()].sort((a, b) => a - b);
+        const p95 = vals[Math.floor(vals.length * 0.95)] || 1;
+        const cs = 12, g = 3, L = 34, T = 18;
+        let cells = '', mo = '', lastM = -1, i = 0, W = 0;
+
+        for (let d = new Date(start); d <= maxD; d.setDate(d.getDate() + 1), i++) {
+          const col = Math.floor(i / 7), row = i % 7;
+          const x = L + col * (cs + g), y = T + row * (cs + g);
+          W = x + cs + g;
+          if (row === 0 && d.getDate() <= 7 && d.getMonth() !== lastM) {
+            mo += `<text x="${x}" y="11" class="fill-slate-400 text-[10px]">${MON[d.getMonth()]}</text>`;
+            lastM = d.getMonth();
+          }
+          const k = ymd(d);
+          const v = dm.get(k);
+          const op = v === undefined ? 0.16 : 0.22 + 0.78 * Math.min(1, Math.max(v, 0) / p95);
+          const fill = v === undefined ? '#94a3b8' : '#4f46e5';
+          const stroke = hot.has(k) ? ' stroke="#e11d48" stroke-width="2"' : '';
+          cells += `<rect x="${x}" y="${y}" width="${cs}" height="${cs}" rx="2.5" fill="${fill}" opacity="${op.toFixed(2)}"${stroke}><title>${k}: ${v === undefined ? 'No sales' : moneyExact(v)}</title></rect>`;
+        }
+        const dayLabels = [[1, 'Mon'], [3, 'Wed'], [5, 'Fri']].map(([r, t]) => `<text x="0" y="${T + r * (cs + g) + 10}" class="fill-slate-400 text-[10px]">${t}</text>`).join('');
+        return `<svg width="${W}" height="${T + 7 * (cs + g)}" role="img" aria-label="Daily revenue heatmap">${mo}${dayLabels}${cells}</svg>`;
+      }
+
+      function destroyCharts() {
+        Object.values(state.charts).forEach((ch) => { try { ch.destroy(); } catch (_) {} });
+        state.charts = {};
+      }
+
+      function isDark() {
+        return document.documentElement.classList.contains('dark');
+      }
+
+      function renderChrome() {
+        const mkLink = (p) => {
+          const locked = !state.user && PROTECTED_PAGES.has(p.id);
+          return `
+            <a href="#${p.id}" data-nav="${p.id}" class="nav-item ${state.page === p.id ? 'active' : 'text-slate-300 hover:bg-slate-800 hover:text-white'} flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl text-sm font-medium transition">
+              <span class="flex items-center gap-3 min-w-0">
+                <i data-lucide="${p.icon}" class="w-4 h-4 shrink-0"></i>
+                <span class="truncate">${p.label}</span>
+              </span>
+              ${locked ? '<i data-lucide="lock" class="w-3.5 h-3.5 text-slate-500 shrink-0"></i>' : ''}
+            </a>`;
+        };
+        $('#nav-primary').innerHTML = PRIMARY_PAGES.map(mkLink).join('');
+        $('#nav-secondary').innerHTML = SECONDARY_PAGES.map(mkLink).join('');
+
+        // Topbar upload & auth controls
+        const uploadWrap = $('#topbar-upload-wrap');
+        const topAuth = $('#topbar-auth');
+        const sideAcc = $('#sidebar-account');
+
+        if (state.user) {
+          uploadWrap.classList.remove('hidden');
+          const initials = state.user.name.split(/\s+/).map((w) => w[0]).join('').slice(0, 2).toUpperCase() || 'U';
+          topAuth.innerHTML = `
+            <button id="btn-logout-top" type="button" class="h-9 px-3 inline-flex items-center gap-1.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-700 transition">
+              <i data-lucide="log-out" class="w-3.5 h-3.5"></i>
+              <span class="hidden sm:inline">Sign Out</span>
+            </button>`;
+          sideAcc.innerHTML = `
+            <div class="rounded-xl bg-slate-800/80 border border-slate-700/70 p-3 text-xs space-y-2.5">
+              <div class="flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-lg bg-brand-600 text-white font-bold flex items-center justify-center shrink-0">${esc(initials)}</div>
+                <div class="min-w-0">
+                  <div class="font-semibold text-white truncate">${esc(state.user.name)}</div>
+                  <div class="text-[11px] text-slate-400 truncate">${esc(state.user.email)}</div>
+                </div>
+              </div>
+              <div class="flex items-center justify-between pt-2 border-t border-slate-700/70 text-[11px]">
+                <span class="text-emerald-400 font-medium flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-400"></span>Signed In</span>
+                <span class="font-mono text-slate-400">${state.raw.length.toLocaleString()} rows</span>
+              </div>
+            </div>`;
+        } else {
+          uploadWrap.classList.add('hidden');
+          topAuth.innerHTML = `
+            <a href="#login" class="h-9 px-3 inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition">Sign In</a>
+            <a href="#register" class="h-9 px-3 inline-flex items-center rounded-lg bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm transition">Register</a>`;
+          sideAcc.innerHTML = `
+            <div class="rounded-xl bg-slate-800/70 border border-slate-700/60 p-3 text-xs space-y-2">
+              <div class="font-semibold text-slate-200">Personal Workspaces</div>
+              <p class="text-slate-400 leading-relaxed">Sign in or register to upload your own CSV files and visualize private sales data.</p>
+              <div class="flex gap-2 pt-1">
+                <a href="#login" class="flex-1 text-center py-1.5 rounded-lg bg-slate-700 hover:bg-slate-600 text-white font-semibold transition">Sign In</a>
+                <a href="#register" class="flex-1 text-center py-1.5 rounded-lg bg-brand-600 hover:bg-brand-500 text-white font-semibold transition">Register</a>
+              </div>
+            </div>`;
+        }
+      }
+
+      function renderFilterBar() {
+        const bar = $('#filter-bar');
+        const chips = $('#filter-chips');
+        const parts = [];
+        if (state.flt.p) {
+          parts.push(`<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-brand-600 text-white font-medium">Product: ${esc(state.flt.p)} <button type="button" data-clear="p" class="hover:text-brand-100" aria-label="Clear product filter">&times;</button></span>`);
+        }
+        if (state.flt.r) {
+          parts.push(`<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-indigo-600 text-white font-medium">Region: ${esc(state.flt.r)} <button type="button" data-clear="r" class="hover:text-indigo-100" aria-label="Clear region filter">&times;</button></span>`);
+        }
+        if (parts.length && state.user) {
+          chips.innerHTML = `<span class="text-slate-500 dark:text-slate-400 font-medium">Active filters:</span>` + parts.join('');
+          bar.classList.remove('hidden');
+        } else {
+          bar.classList.add('hidden');
+        }
+      }
+
+      function renderAuthGate() {
+        return `
+          <section class="max-w-xl mx-auto my-8 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-8 text-center shadow-sm">
+            <div class="w-12 h-12 rounded-2xl bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 mx-auto flex items-center justify-center">
+              <i data-lucide="lock" class="w-6 h-6"></i>
+            </div>
+            <h2 class="mt-4 text-2xl font-extrabold tracking-tight">Sign in to access your workspace</h2>
+            <p class="mt-2 text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+              Create an account or sign in to upload your own CSV sales files to MongoDB and explore your private analytics dashboards.
+            </p>
+            <div class="mt-6 flex flex-wrap justify-center gap-3">
+              <a href="#register" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition">Create Free Account</a>
+              <a href="#login" class="px-5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-sm font-semibold transition">Sign In</a>
+              <button type="button" id="btn-demo-signin" class="px-5 py-2.5 rounded-xl bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 text-sm font-semibold transition">Try Demo Account</button>
+            </div>
+          </section>
+        `;
+      }
+
+      function renderLogin() {
+        return `
+          <div class="max-w-md mx-auto my-4 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm">
+            <div class="text-center mb-6">
+              <h2 class="text-2xl font-extrabold tracking-tight">Welcome back</h2>
+              <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Sign in to view your uploaded CSV datasets and analytics</p>
+            </div>
+
+            <form id="login-form" class="space-y-4" novalidate>
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Email Address
+                <input name="email" type="email" required placeholder="you@company.com" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </label>
+
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Password
+                <input name="password" type="password" required placeholder="Enter your password" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </label>
+
+              <div id="login-error" class="hidden rounded-xl bg-rose-50 dark:bg-rose-900/30 border border-rose-200 dark:border-rose-800 px-3.5 py-2.5 text-xs text-rose-700 dark:text-rose-300"></div>
+
+              <button type="submit" class="w-full h-10 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm transition">Sign In</button>
+            </form>
+
+            <div class="mt-5 pt-5 border-t border-slate-200 dark:border-slate-800 space-y-3 text-center">
+              <button type="button" id="btn-demo-signin" class="w-full h-10 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-xs font-semibold transition">
+                Sign in with Demo Analyst (demo@ledgerlight.example)
+              </button>
+              <p class="text-xs text-slate-500 dark:text-slate-400">
+                Don't have an account? <a href="#register" class="text-brand-600 dark:text-brand-400 font-semibold hover:underline">Register here</a>
+              </p>
+            </div>
+          </div>
+        `;
+      }
+
+      function renderRegister() {
+        return `
+          <div class="max-w-md mx-auto my-4 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm">
+            <div class="text-center mb-6">
+              <h2 class="text-2xl font-extrabold tracking-tight">Create your account</h2>
+              <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Register to upload your CSV sales files and get instant charts</p>
+            </div>
+
+            <form id="register-form" class="space-y-4" novalidate>
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Full Name *
+                <input name="name" type="text" required minlength="2" maxlength="120" placeholder="Alex Rivera" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </label>
+
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Work Email *
+                <input name="email" type="email" required maxlength="160" placeholder="alex@company.com" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </label>
+
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Company (optional)
+                <input name="company" type="text" maxlength="120" placeholder="Northwind Retail" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </label>
+
+              <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                Password * (8+ chars, letters &amp; numbers)
+                <input name="password" type="password" required minlength="8" maxlength="128" placeholder="Create a strong password" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500" />
+              </label>
+
+              <div id="register-error" class="hidden rounded-xl bg-rose-50 dark:bg-rose-900/30 border border-rose-200 dark:border-rose-800 px-3.5 py-2.5 text-xs text-rose-700 dark:text-rose-300"></div>
+
+              <button type="submit" class="w-full h-10 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm transition">Create Account &amp; Start</button>
+            </form>
+
+            <p class="mt-5 pt-5 border-t border-slate-200 dark:border-slate-800 text-center text-xs text-slate-500 dark:text-slate-400">
+              Already have an account? <a href="#login" class="text-brand-600 dark:text-brand-400 font-semibold hover:underline">Sign in</a>
+            </p>
+          </div>
+        `;
+      }
+
+      function renderHome(c) {
+        const totalRev = c ? money(c.total) : '—';
+        const totalOrders = c ? c.rows.length.toLocaleString() : '0';
+        const topProd = c && c.pr[0] ? c.pr[0].n : 'Upload CSV';
+        const topReg = c && c.rg[0] ? c.rg[0].n : 'Ready';
+
+        return `
+          <section class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-900 text-white p-6 sm:p-10 shadow-xl border border-slate-800">
+            <div class="max-w-3xl relative z-10">
+              <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-indigo-200 mb-4">
+                <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                Multi-User Full-Stack &middot; JWT Auth + Express + MongoDB
+              </div>
+              <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+                Register, upload your sales CSV, and visualize instantly.
+              </h2>
+              <p class="mt-4 text-slate-300 text-base sm:text-lg leading-relaxed max-w-2xl">
+                Each account gets a private MongoDB-backed workspace with automated ABC product ranking, trend forecasting, anomaly detection, and plain-English executive briefings.
+              </p>
+              <div class="mt-7 flex flex-wrap gap-3">
+                ${state.user ? `
+                  <a href="#overview" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm shadow-lg shadow-brand-600/30 transition">
+                    <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+                    Open My Dashboard
+                  </a>
+                  <a href="#data" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm border border-white/15 transition">
+                    <i data-lucide="upload" class="w-4 h-4"></i>
+                    Upload My CSV
+                  </a>
+                ` : `
+                  <a href="#register" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-sm shadow-lg shadow-brand-600/30 transition">
+                    <i data-lucide="user-plus" class="w-4 h-4"></i>
+                    Create Account
+                  </a>
+                  <a href="#login" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm border border-white/15 transition">
+                    <i data-lucide="log-in" class="w-4 h-4"></i>
+                    Sign In
+                  </a>
+                  <button type="button" id="btn-demo-signin" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-emerald-600/90 hover:bg-emerald-500 text-white font-semibold text-sm transition">
+                    <i data-lucide="sparkles" class="w-4 h-4"></i>
+                    Try Demo Account
+                  </button>
+                `}
+              </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-white/10 grid grid-cols-2 sm:grid-cols-4 gap-4">
+              <div><div class="text-xs text-slate-400">Workspace Status</div><div class="text-base font-bold mt-1">${state.user ? esc(state.user.name) : 'Guest Mode'}</div></div>
+              <div><div class="text-xs text-slate-400">Your Revenue</div><div class="text-xl font-bold mt-0.5">${totalRev}</div></div>
+              <div><div class="text-xs text-slate-400">Orders Loaded</div><div class="text-xl font-bold mt-0.5">${totalOrders}</div></div>
+              <div><div class="text-xs text-slate-400">Top Product</div><div class="text-base font-semibold mt-1 truncate">${esc(topProd)}</div></div>
+            </div>
+          </section>
+
+          <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            ${[
+              { href: '#register', icon: 'user-check', title: '1. Register & Sign In', desc: 'Secure bcrypt password hashing and JWT Bearer authentication isolate every user workspace.' },
+              { href: '#data', icon: 'upload-cloud', title: '2. Upload Your CSV', desc: 'Drag and drop any sales CSV file; Multer + csv-parse validate and bulk-insert rows into MongoDB.' },
+              { href: '#overview', icon: 'sparkles', title: '3. Instant Visualization', desc: 'Explore KPI cards, interactive Chart.js trends, ABC product rankings, regional mix, and spike heatmaps.' },
+              { href: '#trends', icon: 'trending-up', title: 'Trends & 3M Forecast', desc: 'Interactive monthly revenue bars, 3-month moving average, and straight-line baseline projections.' },
+              { href: '#rhythm', icon: 'flame', title: 'Daily Rhythm & Anomalies', desc: 'Calendar heatmap highlighting 3-sigma outlier days alongside weekday performance.' },
+              { href: '#contact', icon: 'mail', title: 'Contact & Support API', desc: 'Rate-limited, validated Contact Us form persisted directly to MongoDB with ticket IDs.' },
+            ].map((f) => `
+              <a href="${f.href}" class="group rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 hover:border-brand-500 dark:hover:border-brand-500 hover:shadow-md transition flex flex-col gap-3">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 dark:bg-brand-900/30 text-brand-600 dark:text-brand-400 flex items-center justify-center group-hover:scale-105 transition">
+                  <i data-lucide="${f.icon}" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h3 class="font-bold text-slate-900 dark:text-white">${f.title}</h3>
+                  <p class="text-sm text-slate-500 dark:text-slate-400 mt-1 leading-relaxed">${f.desc}</p>
+                </div>
+              </a>
+            `).join('')}
+          </section>
+        `;
+      }
+
+      function renderOverview(c) {
+        if (!c) return renderEmptyData();
+        const movers = state.map.prod
+          ? c.pr.slice(0, 12).map((x) => ({ n: x.n, g: c.growth3M(c.prodSeries.get(x.n)) })).filter((x) => x.g !== null).sort((a, b) => b.g - a.g)
+          : [];
+        const risers = movers.filter((x) => x.g >= 0).slice(0, 3);
+        const decliners = movers.filter((x) => x.g < 0).slice(-3).reverse();
+
+        const kpiCards = [
+          { label: 'Total Revenue', val: money(c.total), sub: `${c.minD.toDateString().slice(4)} – ${c.maxD.toDateString().slice(4)}`, badge: null },
+          { label: 'Total Orders', val: c.rows.length.toLocaleString(), sub: `Avg ${moneyExact(c.total / c.rows.length)} / order`, badge: null },
+          { label: 'Peak Month', val: monthLabel(c.best.k), sub: moneyExact(c.best.v), badge: null },
+          {
+            label: 'Latest MoM Growth',
+            val: c.mom === null ? 'N/A' : pctStr(c.mom),
+            sub: c.L1 ? `Complete month: ${monthLabel(c.L1.k)}` : 'Insufficient history',
+            badge: c.mom === null ? null : (c.mom >= 0 ? 'up' : 'dn'),
+          },
+        ];
+
+        const colSelect = (k, label, opt) => `
+          <label class="flex flex-col gap-1 text-xs font-medium text-slate-500 dark:text-slate-400">
+            ${label}
+            <select data-map="${k}" class="h-9 px-2.5 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-900 dark:text-slate-100 text-sm">
+              ${opt ? '<option value="">None</option>' : ''}
+              ${state.cols.map((col) => `<option value="${esc(col)}" ${col === state.map[k] ? 'selected' : ''}>${esc(col)}</option>`).join('')}
+            </select>
+          </label>`;
+
+        return `
+          <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+            ${kpiCards.map((k) => `
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-xs">
+                <div class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-slate-400">${k.label}</div>
+                <div class="mt-2 flex items-baseline gap-2">
+                  <span class="text-2xl sm:text-3xl font-extrabold tracking-tight ${k.badge === 'up' ? 'text-emerald-600 dark:text-emerald-400' : k.badge === 'dn' ? 'text-rose-600 dark:text-rose-400' : ''}">${k.val}</span>
+                </div>
+                <div class="mt-1 text-xs text-slate-500 dark:text-slate-400">${k.sub}</div>
+              </div>
+            `).join('')}
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <section class="lg:col-span-2 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+              <div class="flex items-center justify-between mb-4">
+                <div>
+                  <h2 class="text-lg font-bold">Executive Briefing</h2>
+                  <p class="text-xs text-slate-500 dark:text-slate-400">Automated narrative synthesized from your uploaded records</p>
+                </div>
+                <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-brand-50 dark:bg-brand-900/30 text-brand-700 dark:text-brand-300">${c.insights.length} insights</span>
+              </div>
+              <ul class="space-y-3">
+                ${c.insights.map((ins) => `
+                  <li class="flex gap-3 text-sm leading-relaxed text-slate-700 dark:text-slate-300">
+                    <span class="mt-1.5 w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0"></span>
+                    <span>${esc(ins)}</span>
+                  </li>
+                `).join('')}
+              </ul>
+            </section>
+
+            <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 flex flex-col">
+              <h2 class="text-lg font-bold">Revenue Share</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">By ${state.map.reg ? 'region' : 'product'} (click slice to filter)</p>
+              <div class="relative h-56 flex-1">
+                <canvas id="overview-donut-chart"></canvas>
+              </div>
+            </section>
+          </div>
+
+          ${(risers.length || decliners.length) ? `
+            <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+              <h2 class="text-lg font-bold">3-Month Momentum Movers</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Last 3 complete months compared to the prior 3 months</p>
+              <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div>
+                  <div class="text-xs font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-2">Top Risers</div>
+                  <div class="space-y-2">
+                    ${risers.length ? risers.map((m) => `
+                      <button type="button" data-filter-p="${esc(m.n)}" class="w-full flex items-center justify-between px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/70 hover:bg-brand-50 dark:hover:bg-brand-900/20 text-sm transition">
+                        <span class="font-medium truncate">${esc(m.n)}</span>
+                        <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300">${pctStr(m.g)}</span>
+                      </button>
+                    `).join('') : '<p class="text-xs text-slate-400">No positive risers in this window.</p>'}
+                  </div>
+                </div>
+                <div>
+                  <div class="text-xs font-semibold uppercase tracking-wider text-rose-600 dark:text-rose-400 mb-2">Softening Products</div>
+                  <div class="space-y-2">
+                    ${decliners.length ? decliners.map((m) => `
+                      <button type="button" data-filter-p="${esc(m.n)}" class="w-full flex items-center justify-between px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/70 hover:bg-brand-50 dark:hover:bg-brand-900/20 text-sm transition">
+                        <span class="font-medium truncate">${esc(m.n)}</span>
+                        <span class="px-2 py-0.5 rounded-full text-xs font-semibold bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300">${pctStr(m.g)}</span>
+                      </button>
+                    `).join('') : '<p class="text-xs text-slate-400">No declining products in this window.</p>'}
+                  </div>
+                </div>
+              </div>
+            </section>
+          ` : ''}
+
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+            <h2 class="text-base font-bold mb-3">Column Mapping</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+              ${colSelect('date', 'Date Column', false)}
+              ${colSelect('rev', 'Revenue Column', false)}
+              ${colSelect('prod', 'Product Column', true)}
+              ${colSelect('reg', 'Region Column', true)}
+            </div>
+          </section>
+        `;
+      }
+
+      function renderTrends(c) {
+        if (!c) return renderEmptyData();
+        const maxVal = Math.max(...c.months.map((m) => m.v), ...c.fc.map((f) => f.v), 1);
+        const ledgerRows = [
+          ...c.fc.slice().reverse().map((f) => ({
+            label: monthLabel(f.k),
+            tag: 'Forecast',
+            tagCls: 'bg-indigo-100 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300',
+            v: f.v,
+            g: null,
+            barOp: 'opacity-40',
+          })),
+          ...c.months.slice().reverse().map((m, i, arr) => {
+            const prev = arr[i + 1];
+            const g = prev && prev.v > 0 ? ((m.v - prev.v) / prev.v) * 100 : null;
+            const isPartial = c.partial && i === 0;
+            return {
+              label: monthLabel(m.k),
+              tag: isPartial ? 'In Progress' : '',
+              tagCls: 'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300',
+              v: m.v,
+              g: isPartial ? null : g,
+              barOp: isPartial ? 'opacity-50' : '',
+            };
+          }),
+        ];
+
+        return `
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+            <div class="mb-4">
+              <h2 class="text-lg font-bold">Monthly Revenue &amp; 3-Month Forecast</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400">Bars show monthly revenue; lines overlay 3-month moving average and baseline forecast</p>
+            </div>
+            <div class="relative h-80">
+              <canvas id="trends-main-chart"></canvas>
+            </div>
+          </section>
+
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+            <h2 class="text-lg font-bold mb-4">Monthly Revenue Ledger</h2>
+            <div class="overflow-x-auto max-h-96 overflow-y-auto custom-scroll">
+              <table class="w-full text-sm text-left">
+                <thead class="sticky top-0 bg-slate-50 dark:bg-slate-800 text-xs uppercase text-slate-500 dark:text-slate-400">
+                  <tr>
+                    <th class="py-2.5 px-3 rounded-l-lg">Month</th>
+                    <th class="py-2.5 px-3">Distribution</th>
+                    <th class="py-2.5 px-3 text-right">Revenue</th>
+                    <th class="py-2.5 px-3 text-right rounded-r-lg">MoM Change</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                  ${ledgerRows.map((r) => `
+                    <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+                      <td class="py-2.5 px-3 font-medium whitespace-nowrap">
+                        ${r.label}
+                        ${r.tag ? `<span class="ml-2 px-2 py-0.5 rounded-full text-[11px] font-semibold ${r.tagCls}">${r.tag}</span>` : ''}
+                      </td>
+                      <td class="py-2.5 px-3 w-48">
+                        <div class="h-2.5 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                          <div class="h-full rounded-full bg-brand-600 ${r.barOp}" style="width:${Math.max(2, (r.v / maxVal) * 100).toFixed(1)}%"></div>
+                        </div>
+                      </td>
+                      <td class="py-2.5 px-3 text-right font-mono font-medium">${moneyExact(r.v)}</td>
+                      <td class="py-2.5 px-3 text-right">
+                        ${r.g === null ? '<span class="text-slate-400">—</span>' : `<span class="px-2 py-0.5 rounded-full text-xs font-semibold ${r.g >= 0 ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300' : 'bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300'}">${pctStr(r.g)}</span>`}
+                      </td>
+                    </tr>
+                  `).join('')}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        `;
+      }
+
+      function renderProducts(c) {
+        if (!c) return renderEmptyData();
+        const filtered = c.pr.filter((x) => {
+          const matchText = !state.prodSearch || x.n.toLowerCase().includes(state.prodSearch.toLowerCase());
+          const matchClass = state.prodClass === 'ALL' || x.c === state.prodClass;
+          return matchText && matchClass;
+        });
+
+        return `
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+              <div>
+                <h2 class="text-lg font-bold">Product ABC Classification</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Class A drives the top 80% of revenue, Class B the next 15%, Class C the remainder. Click any row to filter.</p>
+              </div>
+              <div class="flex flex-wrap items-center gap-2">
+                <input id="prod-search-input" type="search" value="${esc(state.prodSearch)}" placeholder="Search products..." class="h-9 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                <div class="inline-flex rounded-lg border border-slate-200 dark:border-slate-700 p-0.5 bg-slate-50 dark:bg-slate-800 text-xs font-semibold">
+                  ${['ALL', 'A', 'B', 'C'].map((cls) => `
+                    <button type="button" data-prod-class="${cls}" class="px-2.5 py-1.5 rounded-md transition ${state.prodClass === cls ? 'bg-brand-600 text-white' : 'text-slate-600 dark:text-slate-300 hover:text-slate-900'}">${cls === 'ALL' ? 'All' : 'Class ' + cls}</button>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-left">
+                <thead class="bg-slate-50 dark:bg-slate-800 text-xs uppercase text-slate-500 dark:text-slate-400">
+                  <tr>
+                    <th class="py-2.5 px-3 rounded-l-lg">Product</th>
+                    <th class="py-2.5 px-3">Trend</th>
+                    <th class="py-2.5 px-3 text-right">Orders</th>
+                    <th class="py-2.5 px-3 text-right">Revenue</th>
+                    <th class="py-2.5 px-3 text-right">Share</th>
+                    <th class="py-2.5 px-3 text-right">3M Growth</th>
+                    <th class="py-2.5 px-3 text-center rounded-r-lg">ABC</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                  ${filtered.map((x) => {
+                    const g = c.growth3M(c.prodSeries.get(x.n));
+                    const isSelected = state.flt.p === x.n;
+                    const badgeCls = x.c === 'A' ? 'bg-emerald-600 text-white' : x.c === 'B' ? 'bg-amber-500 text-white' : 'bg-slate-400 text-white';
+                    return `
+                      <tr data-filter-p="${esc(x.n)}" class="cursor-pointer transition ${isSelected ? 'bg-brand-50 dark:bg-brand-900/30' : 'hover:bg-slate-50 dark:hover:bg-slate-800/50'}">
+                        <td class="py-3 px-3 font-semibold">${esc(x.n)}</td>
+                        <td class="py-3 px-3">${sparkSVG(c.prodSeries.get(x.n) || [])}</td>
+                        <td class="py-3 px-3 text-right font-mono text-slate-500">${x.cnt.toLocaleString()}</td>
+                        <td class="py-3 px-3 text-right font-mono font-semibold">${moneyExact(x.v)}</td>
+                        <td class="py-3 px-3 text-right font-mono">${((x.v / c.ptot) * 100).toFixed(1)}%</td>
+                        <td class="py-3 px-3 text-right">
+                          ${g === null ? '<span class="text-slate-400">—</span>' : `<span class="px-2 py-0.5 rounded-full text-xs font-semibold ${g >= 0 ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300' : 'bg-rose-100 dark:bg-rose-900/40 text-rose-700 dark:text-rose-300'}">${pctStr(g)}</span>`}
+                        </td>
+                        <td class="py-3 px-3 text-center"><span class="inline-block px-2 py-0.5 rounded text-xs font-bold ${badgeCls}">${x.c}</span></td>
+                      </tr>
+                    `;
+                  }).join('')}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        `;
+      }
+
+      function renderRegions(c) {
+        if (!c) return renderEmptyData();
+        const maxR = c.rg[0] ? c.rg[0].v : 1;
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+              <h2 class="text-lg font-bold">Regional Revenue Mix</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Share of total revenue across territories</p>
+              <div class="relative h-72">
+                <canvas id="regions-donut-chart"></canvas>
+              </div>
+            </section>
+
+            <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+              <h2 class="text-lg font-bold">Territory Ranking</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Click any territory to cross-filter every page</p>
+              <div class="space-y-3">
+                ${c.rg.map((r) => {
+                  const active = state.flt.r === r.n;
+                  const share = ((r.v / c.rtot) * 100).toFixed(1);
+                  return `
+                    <button type="button" data-filter-r="${esc(r.n)}" class="w-full text-left p-3.5 rounded-xl border transition ${active ? 'border-brand-600 bg-brand-50 dark:bg-brand-900/30' : 'border-slate-200 dark:border-slate-800 hover:border-brand-400'}">
+                      <div class="flex items-center justify-between text-sm font-semibold mb-1.5">
+                        <span>${esc(r.n)}</span>
+                        <span class="font-mono">${moneyExact(r.v)} <span class="text-xs font-normal text-slate-500">(${share}%)</span></span>
+                      </div>
+                      <div class="h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+                        <div class="h-full rounded-full bg-brand-600" style="width:${((r.v / maxR) * 100).toFixed(1)}%"></div>
+                      </div>
+                      <div class="mt-1.5 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
+                        <span>${r.cnt.toLocaleString()} orders</span>
+                        <span>Avg order: ${moneyExact(r.v / (r.cnt || 1))}</span>
+                      </div>
+                    </button>
+                  `;
+                }).join('')}
+              </div>
+            </section>
+          </div>
+        `;
+      }
+
+      function renderRhythm(c) {
+        if (!c) return renderEmptyData();
+        return `
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+              <div>
+                <h2 class="text-lg font-bold">Daily Revenue Heatmap</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Darker cells indicate higher revenue; rose outlines highlight 3-sigma anomaly spike days</p>
+              </div>
+              <span class="text-xs font-semibold text-rose-600 dark:text-rose-400">${c.anom.length} spike day${c.anom.length === 1 ? '' : 's'} detected</span>
+            </div>
+            <div id="heatmap-scroll" class="overflow-x-auto custom-scroll pb-2">
+              ${heatmapSVG(c.dm, c.minD, c.maxD, c.hot)}
+            </div>
+          </section>
+
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+            <h2 class="text-lg font-bold">Average Revenue by Weekday</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Strongest day: <strong class="text-brand-600 dark:text-brand-400">${DOW[c.bw]}</strong> (${moneyExact(c.wa[c.bw])} avg)</p>
+            <div class="relative h-64">
+              <canvas id="rhythm-weekday-chart"></canvas>
+            </div>
+          </section>
+        `;
+      }
+
+      function renderDataPage() {
+        const q = state.dataSearch.toLowerCase();
+        const filtered = q
+          ? state.raw.filter((r) => Object.values(r).some((v) => String(v).toLowerCase().includes(q)))
+          : state.raw;
+        const pageSize = 15;
+        const totalPages = Math.max(1, Math.ceil(filtered.length / pageSize));
+        state.dataPage = Math.min(state.dataPage, totalPages);
+        const slice = filtered.slice((state.dataPage - 1) * pageSize, state.dataPage * pageSize);
+
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <section class="lg:col-span-2 rounded-2xl bg-white dark:bg-slate-900 border-2 border-dashed border-slate-300 dark:border-slate-700 p-6 flex flex-col justify-between gap-4">
+              <div>
+                <h2 class="text-lg font-bold">Upload Your Sales CSV (${esc(state.user.name)}'s Workspace)</h2>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">
+                  Drop any sales CSV file anywhere on the page or select a file. Your data is private to your account and immediately visualized across Overview, Trends, Products, Regions, and Rhythm.
+                </p>
+              </div>
+              <div class="flex flex-wrap gap-3">
+                <button type="button" id="btn-pick-csv" class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold transition">Choose CSV File</button>
+                <button type="button" id="btn-load-demo" class="px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-sm font-semibold transition">Load Sample Dataset</button>
+                ${state.raw.length ? `
+                  <button type="button" id="btn-export-csv" class="px-4 py-2 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-sm font-semibold transition">Download CSV</button>
+                  <button type="button" id="btn-clear-data" class="px-4 py-2 rounded-xl border border-rose-200 dark:border-rose-900 text-rose-600 dark:text-rose-400 hover:bg-rose-50 dark:hover:bg-rose-900/20 text-sm font-semibold transition">Clear My Data</button>
+                ` : ''}
+              </div>
+            </section>
+
+            <section class="rounded-2xl bg-slate-900 text-slate-100 border border-slate-800 p-6">
+              <div class="text-xs font-semibold uppercase tracking-wider text-indigo-400 mb-2">User-Scoped Storage</div>
+              <h3 class="font-bold text-base">Account Workspace</h3>
+              <p class="text-xs text-slate-400 mt-1">Signed in as <strong class="text-white">${esc(state.user.email)}</strong></p>
+              <div class="mt-4 space-y-2 text-xs">
+                <div class="flex justify-between py-1.5 border-b border-slate-800"><span class="text-slate-400">Active Rows</span><span class="font-mono text-emerald-400">${state.raw.length.toLocaleString()}</span></div>
+                <div class="flex justify-between py-1.5 border-b border-slate-800"><span class="text-slate-400">Columns Detected</span><span class="font-mono">${state.cols.length}</span></div>
+                <div class="flex justify-between py-1.5"><span class="text-slate-400">Upload Endpoint</span><span class="font-mono text-sky-400">POST /api/sales/upload</span></div>
+              </div>
+              ${state.raw.length ? `<a href="#overview" class="mt-4 block w-full text-center py-2 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-xs font-semibold transition">View My Analytics &rarr;</a>` : ''}
+            </section>
+          </div>
+
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+              <div>
+                <h2 class="text-lg font-bold">Raw Records Explorer</h2>
+                <p class="text-xs text-slate-500 dark:text-slate-400">Showing ${filtered.length.toLocaleString()} matching records</p>
+              </div>
+              <input id="data-search-input" type="search" value="${esc(state.dataSearch)}" placeholder="Filter rows..." class="h-9 px-3 rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500" />
+            </div>
+
+            ${state.raw.length ? `
+              <div class="overflow-x-auto">
+                <table class="w-full text-xs text-left">
+                  <thead class="bg-slate-50 dark:bg-slate-800 uppercase text-slate-500 dark:text-slate-400">
+                    <tr>${state.cols.map((col) => `<th class="py-2.5 px-3 whitespace-nowrap">${esc(col)}</th>`).join('')}</tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100 dark:divide-slate-800 font-mono">
+                    ${slice.map((row) => `
+                      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+                        ${state.cols.map((col) => `<td class="py-2 px-3 whitespace-nowrap">${esc(row[col])}</td>`).join('')}
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+
+              <div class="mt-4 flex items-center justify-between text-xs text-slate-500">
+                <span>Page ${state.dataPage} of ${totalPages}</span>
+                <div class="flex gap-2">
+                  <button type="button" id="data-prev" ${state.dataPage <= 1 ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 disabled:opacity-40 hover:bg-slate-50 dark:hover:bg-slate-800">Previous</button>
+                  <button type="button" id="data-next" ${state.dataPage >= totalPages ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 disabled:opacity-40 hover:bg-slate-50 dark:hover:bg-slate-800">Next</button>
+                </div>
+              </div>
+            ` : `
+              <div class="py-10 text-center text-sm text-slate-500 dark:text-slate-400">
+                No CSV uploaded yet. Click <strong>Choose CSV File</strong> above or load the sample dataset to start exploring.
+              </div>
+            `}
+          </section>
+        `;
+      }
+
+      function renderAbout() {
+        return `
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8">
+            <h2 class="text-2xl font-extrabold tracking-tight">Multi-user sales intelligence with isolated MongoDB workspaces</h2>
+            <p class="mt-3 text-slate-600 dark:text-slate-300 leading-relaxed max-w-3xl">
+              Ledgerlight lets every user register an account, upload their own sales CSV files, and immediately visualize revenue trends, ABC product classes, regional breakdowns, and daily anomaly spikes — backed by Express, MongoDB, JWT authentication, and production middleware.
+            </p>
+          </section>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+            ${[
+              { title: 'JWT Auth & Bcrypt', desc: 'Passwords are salted and hashed with bcrypt (cost 12). Protected endpoints verify JWT Bearer tokens and scope every MongoDB query to req.user.id.' },
+              { title: 'Security Middleware', desc: 'Helmet security headers, CORS allowlisting, tiered rate limiters (auth, upload, contact, API), and recursive NoSQL injection sanitization.' },
+              { title: 'Transparent Analytics', desc: 'In-progress months are excluded from MoM growth and linear forecasts so partial periods never distort executive metrics.' },
+            ].map((card) => `
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
+                <h3 class="font-bold text-base">${card.title}</h3>
+                <p class="text-sm text-slate-500 dark:text-slate-400 mt-2 leading-relaxed">${card.desc}</p>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      function renderGuide() {
+        return `
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+            <h2 class="text-lg font-bold">REST API &amp; Middleware Reference</h2>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1 mb-4">Available when running the included Express + MongoDB backend</p>
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-left">
+                <thead class="bg-slate-50 dark:bg-slate-800 text-xs uppercase text-slate-500 dark:text-slate-400">
+                  <tr>
+                    <th class="py-2.5 px-3">Method</th>
+                    <th class="py-2.5 px-3">Endpoint</th>
+                    <th class="py-2.5 px-3">Middleware</th>
+                    <th class="py-2.5 px-3">Purpose</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                  <tr><td class="py-2.5 px-3 font-mono font-bold text-brand-600">POST</td><td class="py-2.5 px-3 font-mono">/api/auth/register</td><td class="py-2.5 px-3 text-xs">AuthLimiter, ValidateRegister</td><td class="py-2.5 px-3">Register user &amp; issue JWT</td></tr>
+                  <tr><td class="py-2.5 px-3 font-mono font-bold text-brand-600">POST</td><td class="py-2.5 px-3 font-mono">/api/auth/login</td><td class="py-2.5 px-3 text-xs">AuthLimiter, ValidateLogin</td><td class="py-2.5 px-3">Authenticate &amp; return JWT</td></tr>
+                  <tr><td class="py-2.5 px-3 font-mono font-bold text-emerald-600">GET</td><td class="py-2.5 px-3 font-mono">/api/auth/me</td><td class="py-2.5 px-3 text-xs">RequireAuth</td><td class="py-2.5 px-3">Current user profile &amp; stats</td></tr>
+                  <tr><td class="py-2.5 px-3 font-mono font-bold text-emerald-600">GET</td><td class="py-2.5 px-3 font-mono">/api/sales</td><td class="py-2.5 px-3 text-xs">RequireAuth, ValidateQuery</td><td class="py-2.5 px-3">User's paginated sales rows</td></tr>
+                  <tr><td class="py-2.5 px-3 font-mono font-bold text-brand-600">POST</td><td class="py-2.5 px-3 font-mono">/api/sales/upload</td><td class="py-2.5 px-3 text-xs">RequireAuth, UploadLimiter, Multer</td><td class="py-2.5 px-3">Bulk-insert user's CSV into MongoDB</td></tr>
+                  <tr><td class="py-2.5 px-3 font-mono font-bold text-brand-600">POST</td><td class="py-2.5 px-3 font-mono">/api/contact</td><td class="py-2.5 px-3 text-xs">ContactLimiter, ValidatePayload</td><td class="py-2.5 px-3">Store Contact Us inquiry &amp; issue ticket ID</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+            <h2 class="text-lg font-bold mb-4">Frequently Asked Questions</h2>
+            <div class="divide-y divide-slate-200 dark:divide-slate-800 text-sm">
+              ${[
+                ['Are uploaded CSV files private per user?', 'Yes. Every sales document in MongoDB stores a required userId field, and every read, upload, and delete query is scoped to the authenticated JWT user.'],
+                ['Which CSV date formats are supported?', 'ISO dates (YYYY-MM-DD) and day-first slash/dash/dot dates (DD/MM/YYYY) are parsed automatically across both the UI and backend CSV importer.'],
+                ['How are ABC product classes calculated?', 'Products are sorted by descending revenue. Class A covers the cumulative top 80%, Class B covers 80%–95%, and Class C covers the remaining 5%.'],
+                ['How does spike detection work?', 'Daily totals exceeding mean + 3 standard deviations are flagged as statistical outliers and highlighted in rose on the Rhythm calendar.'],
+              ].map(([q, a]) => `
+                <details class="py-3 group">
+                  <summary class="cursor-pointer font-semibold flex items-center justify-between list-none">
+                    <span>${q}</span>
+                    <span class="text-slate-400 group-open:rotate-180 transition">&#9662;</span>
+                  </summary>
+                  <p class="mt-2 text-slate-600 dark:text-slate-400 leading-relaxed">${a}</p>
+                </details>
+              `).join('')}
+            </div>
+          </section>
+        `;
+      }
+
+      function renderContact() {
+        return `
+          <div class="grid grid-cols-1 lg:grid-cols-5 gap-6">
+            <section class="lg:col-span-2 space-y-4">
+              <div class="rounded-2xl bg-gradient-to-br from-slate-900 to-indigo-950 text-white p-6 border border-slate-800">
+                <h2 class="text-xl font-bold">Get in touch</h2>
+                <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+                  Have a question about MongoDB deployment, custom middleware integrations, or enterprise onboarding? Send us a message and our team will respond promptly.
+                </p>
+                <div class="mt-6 space-y-4 text-sm">
+                  <div class="flex items-start gap-3">
+                    <i data-lucide="mail" class="w-4 h-4 text-indigo-400 mt-0.5"></i>
+                    <div><div class="font-semibold">Support &amp; Sales</div><div class="text-slate-300">support@ledgerlight.example</div></div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <i data-lucide="clock" class="w-4 h-4 text-indigo-400 mt-0.5"></i>
+                    <div><div class="font-semibold">Response SLA</div><div class="text-slate-300">Under 4 business hours (Mon–Fri)</div></div>
+                  </div>
+                  <div class="flex items-start gap-3">
+                    <i data-lucide="shield" class="w-4 h-4 text-indigo-400 mt-0.5"></i>
+                    <div><div class="font-semibold">Protected Endpoint</div><div class="text-slate-300">Rate-limited &amp; validated via <code class="font-mono text-xs">/api/contact</code></div></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5">
+                <h3 class="font-bold text-sm mb-3">Recent Submissions (${state.inquiries.length})</h3>
+                ${state.inquiries.length ? `
+                  <div class="space-y-2.5 max-h-60 overflow-y-auto custom-scroll">
+                    ${state.inquiries.map((inq) => `
+                      <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/70 text-xs">
+                        <div class="flex items-center justify-between font-semibold">
+                          <span class="font-mono text-brand-600 dark:text-brand-400">${esc(inq.ticketId)}</span>
+                          <span class="uppercase text-[10px] px-2 py-0.5 rounded-full bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300">${esc(inq.topic)}</span>
+                        </div>
+                        <div class="mt-1 font-medium">${esc(inq.name)} (${esc(inq.email)})</div>
+                        <div class="mt-0.5 text-slate-500 dark:text-slate-400 line-clamp-2">${esc(inq.message)}</div>
+                      </div>
+                    `).join('')}
+                  </div>
+                ` : '<p class="text-xs text-slate-500 dark:text-slate-400">Submitted inquiries will appear here with their generated ticket ID.</p>'}
+              </div>
+            </section>
+
+            <section class="lg:col-span-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6">
+              <h2 class="text-lg font-bold">Send us a message</h2>
+              <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5 mb-5">All fields marked * are validated before submission.</p>
+
+              <form id="contact-form" class="space-y-4" novalidate>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    Full Name *
+                    <input name="name" type="text" required minlength="2" maxlength="120" value="${state.user ? esc(state.user.name) : ''}" placeholder="Jane Doe" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                  </label>
+                  <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    Work Email *
+                    <input name="email" type="email" required maxlength="160" value="${state.user ? esc(state.user.email) : ''}" placeholder="jane@company.com" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                  </label>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                  <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    Company
+                    <input name="company" type="text" maxlength="120" value="${state.user ? esc(state.user.company || '') : ''}" placeholder="Acme Corp" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500" />
+                  </label>
+                  <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    Topic
+                    <select name="topic" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500">
+                      <option value="general">General Inquiry</option>
+                      <option value="enterprise">Enterprise Plan</option>
+                      <option value="support">Technical Support</option>
+                      <option value="integration">MongoDB / API Integration</option>
+                      <option value="partnership">Partnership</option>
+                    </select>
+                  </label>
+                  <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                    Priority
+                    <select name="priority" class="mt-1.5 w-full h-10 px-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500">
+                      <option value="normal">Normal</option>
+                      <option value="low">Low</option>
+                      <option value="high">High</option>
+                    </select>
+                  </label>
+                </div>
+
+                <label class="block text-xs font-semibold text-slate-600 dark:text-slate-300">
+                  Message *
+                  <textarea name="message" rows="5" required minlength="10" maxlength="3000" placeholder="Tell us about your dataset, deployment environment, or question..." class="mt-1.5 w-full p-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-sm font-normal focus:outline-none focus:ring-2 focus:ring-brand-500"></textarea>
+                </label>
+
+                <div id="contact-error" class="hidden rounded-xl bg-rose-50 dark:bg-rose-900/30 border border-rose-200 dark:border-rose-800 px-3.5 py-2.5 text-xs text-rose-700 dark:text-rose-300"></div>
+
+                <div class="flex items-center justify-end gap-3 pt-2">
+                  <button type="reset" class="px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition">Clear</button>
+                  <button type="submit" class="px-6 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold shadow-sm transition">Submit Inquiry</button>
+                </div>
+              </form>
+            </section>
+          </div>
+        `;
+      }
+
+      function renderEmptyData() {
+        return `
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-10 text-center max-w-xl mx-auto">
+            <h2 class="text-xl font-bold">Your workspace has no sales data yet</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-2">Upload your own CSV file to generate charts immediately, or load the sample dataset to test.</p>
+            <div class="mt-5 flex flex-wrap justify-center gap-3">
+              <button type="button" id="btn-pick-csv" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold">Upload CSV File</button>
+              <button type="button" id="btn-empty-demo" class="px-5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-800 text-sm font-semibold">Load Sample Dataset</button>
+            </div>
+          </div>
+        `;
+      }
+
+      function mountCharts(c) {
+        if (!c || typeof Chart === 'undefined') return;
+        const textColor = isDark() ? '#94a3b8' : '#64748b';
+        const gridColor = isDark() ? 'rgba(148,163,184,0.12)' : 'rgba(148,163,184,0.2)';
+        const palette = ['#4f46e5', '#0ea5e9', '#10b981', '#f59e0b', '#ec4899', '#8b5cf6', '#64748b'];
+
+        if (state.page === 'overview') {
+          const el = $('#overview-donut-chart');
+          if (el) {
+            const list = state.map.reg ? c.rg : c.pr.slice(0, 6);
+            state.charts.ovDonut = new Chart(el, {
+              type: 'doughnut',
+              data: {
+                labels: list.map((x) => x.n),
+                datasets: [{ data: list.map((x) => x.v), backgroundColor: palette, borderWidth: 0 }],
+              },
+              options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '66%',
+                onClick: (_evt, elems) => {
+                  if (!elems.length) return;
+                  const label = list[elems[0].index].n;
+                  if (state.map.reg) state.flt.r = state.flt.r === label ? null : label;
+                  else state.flt.p = state.flt.p === label ? null : label;
+                  renderCurrentPage();
+                },
+                plugins: {
+                  legend: { position: 'bottom', labels: { color: textColor, boxWidth: 10, padding: 12 } },
+                },
+              },
+            });
+          }
+        }
+
+        if (state.page === 'trends') {
+          const el = $('#trends-main-chart');
+          if (el) {
+            const labels = [...c.months.map((m) => monthLabel(m.k)), ...c.fc.map((f) => monthLabel(f.k))];
+            const barData = [...c.months.map((m) => m.v), ...c.fc.map(() => null)];
+            const maData = c.months.map((_, i) => {
+              if (c.partial && i === c.months.length - 1) return null;
+              if (i < 2) return null;
+              return (c.months[i].v + c.months[i - 1].v + c.months[i - 2].v) / 3;
+            }).concat(c.fc.map(() => null));
+            const fcData = Array(Math.max(0, c.comp.length - 1)).fill(null);
+            if (c.comp.length) fcData.push(c.comp[c.comp.length - 1].v);
+            if (c.partial) fcData.push(null);
+            c.fc.forEach((f) => fcData.push(f.v));
+
+            state.charts.trends = new Chart(el, {
+              type: 'bar',
+              data: {
+                labels,
+                datasets: [
+                  { label: 'Monthly Revenue', data: barData, backgroundColor: 'rgba(79,70,229,0.78)', borderRadius: 6 },
+                  { type: 'line', label: '3M Moving Avg', data: maData, borderColor: '#e11d48', backgroundColor: '#e11d48', borderWidth: 2.5, tension: 0.3, pointRadius: 2 },
+                  { type: 'line', label: '3M Forecast', data: fcData, borderColor: '#059669', backgroundColor: '#059669', borderDash: [6, 4], borderWidth: 2.5, spanGaps: true, pointRadius: 4 },
+                ],
+              },
+              options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                  x: { grid: { display: false }, ticks: { color: textColor } },
+                  y: { grid: { color: gridColor }, ticks: { color: textColor, callback: (v) => money(v) } },
+                },
+                plugins: { legend: { labels: { color: textColor } } },
+              },
+            });
+          }
+        }
+
+        if (state.page === 'regions') {
+          const el = $('#regions-donut-chart');
+          if (el) {
+            state.charts.regDonut = new Chart(el, {
+              type: 'doughnut',
+              data: {
+                labels: c.rg.map((r) => r.n),
+                datasets: [{ data: c.rg.map((r) => r.v), backgroundColor: palette, borderWidth: 0 }],
+              },
+              options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                cutout: '62%',
+                plugins: { legend: { position: 'bottom', labels: { color: textColor } } },
+              },
+            });
+          }
+        }
+
+        if (state.page === 'rhythm') {
+          const el = $('#rhythm-weekday-chart');
+          if (el) {
+            const order = [1, 2, 3, 4, 5, 6, 0];
+            state.charts.weekday = new Chart(el, {
+              type: 'bar',
+              data: {
+                labels: order.map((d) => DOW[d].slice(0, 3)),
+                datasets: [{
+                  label: 'Avg Daily Revenue',
+                  data: order.map((d) => Number(c.wa[d].toFixed(2))),
+                  backgroundColor: order.map((d) => (d === c.bw ? '#4f46e5' : 'rgba(99,102,241,0.45)')),
+                  borderRadius: 8,
+                }],
+              },
+              options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                  x: { grid: { display: false }, ticks: { color: textColor } },
+                  y: { grid: { color: gridColor }, ticks: { color: textColor, callback: (v) => money(v) } },
+                },
+                plugins: { legend: { display: false } },
+              },
+            });
+          }
+        }
+      }
+
+      function renderCurrentPage() {
+        destroyCharts();
+        const meta = PAGE_MAP[state.page] || PAGE_MAP.home;
+        $('#topbar-title').textContent = meta.label;
+        $('#topbar-sub').textContent = meta.sub;
+        renderChrome();
+        renderFilterBar();
+
+        const c = state.user ? computeAnalytics() : null;
+        const view = $('#app-view');
+
+        if (!state.user && PROTECTED_PAGES.has(state.page)) {
+          view.innerHTML = renderAuthGate();
+        } else if (state.page === 'home') view.innerHTML = renderHome(c);
+        else if (state.page === 'login') view.innerHTML = renderLogin();
+        else if (state.page === 'register') view.innerHTML = renderRegister();
+        else if (state.page === 'overview') view.innerHTML = renderOverview(c);
+        else if (state.page === 'trends') view.innerHTML = renderTrends(c);
+        else if (state.page === 'products') view.innerHTML = renderProducts(c);
+        else if (state.page === 'regions') view.innerHTML = renderRegions(c);
+        else if (state.page === 'rhythm') view.innerHTML = renderRhythm(c);
+        else if (state.page === 'data') view.innerHTML = renderDataPage();
+        else if (state.page === 'about') view.innerHTML = renderAbout();
+        else if (state.page === 'guide') view.innerHTML = renderGuide();
+        else if (state.page === 'contact') view.innerHTML = renderContact();
+
+        if (typeof lucide !== 'undefined') lucide.createIcons();
+        if (state.user && c) mountCharts(c);
+        const hm = $('#heatmap-scroll');
+        if (hm) hm.scrollLeft = hm.scrollWidth;
+      }
+
+      function handleRoute() {
+        const hash = (location.hash || '#home').slice(1);
+        state.page = PAGE_MAP[hash] ? hash : 'home';
+        closeMobileSidebar();
+        renderCurrentPage();
+        window.scrollTo(0, 0);
+      }
+
+      function openMobileSidebar() {
+        $('#sidebar').classList.remove('-translate-x-full');
+        $('#mobile-backdrop').classList.remove('hidden');
+      }
+
+      function closeMobileSidebar() {
+        $('#sidebar').classList.add('-translate-x-full');
+        $('#mobile-backdrop').classList.add('hidden');
+      }
+
+      function exportActiveCsv() {
+        if (!state.raw.length) return;
+        const escapeCell = (v) => {
+          const s = String(v == null ? '' : v);
+          return /[",\n\r]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
+        };
+        const lines = [
+          state.cols.map(escapeCell).join(','),
+          ...state.raw.map((r) => state.cols.map((col) => escapeCell(r[col])).join(',')),
+        ];
+        const blob = new Blob([lines.join('\n')], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'ledgerlight_sales_export.csv';
+        a.click();
+        URL.revokeObjectURL(url);
+        toast('Exported active dataset as CSV.', 'success');
+      }
+
+      let handleCsvUpload = function (file) {
+        if (!file) return;
+        if (!state.user) {
+          toast('Please sign in or register before uploading a CSV.', 'error');
+          location.hash = '#login';
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = () => {
+          const rows = parseCSV(String(reader.result || '').replace(/^\uFEFF/, ''));
+          loadRows(rows, file.name);
+          if (state.page === 'home') location.hash = '#overview';
+        };
+        reader.readAsText(file);
+      };
+
+      let handleRegisterSubmit = async function (payload) {
+        const exists = state.localAccounts.some((u) => u.email === payload.email);
+        if (exists) return { ok: false, message: 'An account with this email already exists.' };
+        const user = {
+          id: `usr-${Date.now()}`,
+          name: payload.name,
+          email: payload.email,
+          company: payload.company,
+          password: payload.password,
+        };
+        state.localAccounts.push(user);
+        setSignedInUser(user, 'preview-token');
+        toast(`Welcome, ${user.name}! Upload a CSV file to visualize your data.`, 'success');
+        location.hash = '#data';
+        return { ok: true };
+      };
+
+      let handleLoginSubmit = async function (payload) {
+        const found = state.localAccounts.find((u) => u.email === payload.email && u.password === payload.password);
+        if (!found) return { ok: false, message: 'Invalid email or password.' };
+        setSignedInUser(found, 'preview-token');
+        if (found.email === 'demo@ledgerlight.example' && !state.raw.length) {
+          seedDemoData(true);
+        }
+        toast(`Signed in as ${found.name}.`, 'success');
+        location.hash = state.raw.length ? '#overview' : '#data';
+        return { ok: true };
+      };
+
+      let handleSampleLoad = async function () {
+        seedDemoData(false);
+      };
+
+      let handleClearData = async function () {
+        clearWorkspaceData();
+        toast('Cleared your workspace sales records.', 'info');
+        renderCurrentPage();
+      };
+
+      let handleContactSubmit = async function (payload) {
+        const ticketId = `LL-${Date.now().toString(36).toUpperCase().slice(-5)}`;
+        state.inquiries.unshift({ ...payload, ticketId, createdAt: new Date().toISOString() });
+        toast(`Inquiry submitted! Ticket ID: ${ticketId}`, 'success');
+        renderCurrentPage();
+      };
+
+      // Event Wiring
+      $('#open-sidebar').addEventListener('click', openMobileSidebar);
+      $('#close-sidebar').addEventListener('click', closeMobileSidebar);
+      $('#mobile-backdrop').addEventListener('click', closeMobileSidebar);
+
+      $('#currency-select').addEventListener('change', (e) => {
+        state.currency = e.target.value;
+        renderCurrentPage();
+      });
+
+      $('#theme-toggle').addEventListener('click', () => {
+        const nextDark = !isDark();
+        document.documentElement.classList.toggle('dark', nextDark);
+        try { localStorage.setItem('ll-theme', nextDark ? 'dark' : 'light'); } catch (_) {}
+        renderCurrentPage();
+      });
+
+      $('#csv-file-input').addEventListener('change', (e) => {
+        handleCsvUpload(e.target.files[0]);
+        e.target.value = '';
+      });
+
+      $('#topbar-auth').addEventListener('click', (e) => {
+        if (e.target.closest('#btn-logout-top')) signOutUser();
+      });
+
+      $('#clear-all-filters').addEventListener('click', () => {
+        state.flt = { p: null, r: null };
+        renderCurrentPage();
+      });
+
+      $('#filter-chips').addEventListener('click', (e) => {
+        const btn = e.target.closest('[data-clear]');
+        if (!btn) return;
+        state.flt[btn.dataset.clear] = null;
+        renderCurrentPage();
+      });
+
+      $('#app-view').addEventListener('click', (e) => {
+        if (e.target.closest('#btn-demo-signin')) {
+          handleLoginSubmit({ email: 'demo@ledgerlight.example', password: 'DemoPass123' });
+          return;
+        }
+        const fp = e.target.closest('[data-filter-p]');
+        if (fp) {
+          const val = fp.dataset.filterP;
+          state.flt.p = state.flt.p === val ? null : val;
+          renderCurrentPage();
+          return;
+        }
+        const fr = e.target.closest('[data-filter-r]');
+        if (fr) {
+          const val = fr.dataset.filterR;
+          state.flt.r = state.flt.r === val ? null : val;
+          renderCurrentPage();
+          return;
+        }
+        const pc = e.target.closest('[data-prod-class]');
+        if (pc) {
+          state.prodClass = pc.dataset.prodClass;
+          renderCurrentPage();
+          return;
+        }
+        if (e.target.closest('#btn-pick-csv')) $('#csv-file-input').click();
+        if (e.target.closest('#btn-load-demo') || e.target.closest('#btn-empty-demo')) handleSampleLoad();
+        if (e.target.closest('#btn-export-csv')) exportActiveCsv();
+        if (e.target.closest('#btn-clear-data')) handleClearData();
+        if (e.target.closest('#data-prev') && state.dataPage > 1) { state.dataPage--; renderCurrentPage(); }
+        if (e.target.closest('#data-next')) { state.dataPage++; renderCurrentPage(); }
+      });
+
+      $('#app-view').addEventListener('change', (e) => {
+        const m = e.target.dataset.map;
+        if (m) {
+          state.map[m] = e.target.value;
+          state.flt = { p: null, r: null };
+          renderCurrentPage();
+        }
+      });
+
+      $('#app-view').addEventListener('input', (e) => {
+        if (e.target.id === 'prod-search-input') {
+          state.prodSearch = e.target.value;
+          renderCurrentPage();
+          const inp = $('#prod-search-input');
+          if (inp) { inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); }
+        }
+        if (e.target.id === 'data-search-input') {
+          state.dataSearch = e.target.value;
+          state.dataPage = 1;
+          renderCurrentPage();
+          const inp = $('#data-search-input');
+          if (inp) { inp.focus(); inp.setSelectionRange(inp.value.length, inp.value.length); }
+        }
+      });
+
+      $('#app-view').addEventListener('submit', async (e) => {
+        if (e.target.id === 'login-form') {
+          e.preventDefault();
+          const errBox = $('#login-error');
+          const fd = new FormData(e.target);
+          const email = String(fd.get('email') || '').trim().toLowerCase();
+          const password = String(fd.get('password') || '');
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || !password) {
+            errBox.textContent = 'Please enter a valid email and password.';
+            errBox.classList.remove('hidden');
+            return;
+          }
+          errBox.classList.add('hidden');
+          const res = await handleLoginSubmit({ email, password });
+          if (!res.ok) {
+            errBox.textContent = res.message || 'Sign in failed.';
+            errBox.classList.remove('hidden');
+          }
+          return;
+        }
+
+        if (e.target.id === 'register-form') {
+          e.preventDefault();
+          const errBox = $('#register-error');
+          const fd = new FormData(e.target);
+          const payload = {
+            name: String(fd.get('name') || '').trim(),
+            email: String(fd.get('email') || '').trim().toLowerCase(),
+            company: String(fd.get('company') || '').trim(),
+            password: String(fd.get('password') || ''),
+          };
+          const errs = [];
+          if (payload.name.length < 2) errs.push('Name must be at least 2 characters.');
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) errs.push('Enter a valid email address.');
+          if (payload.password.length < 8 || !/[A-Za-z]/.test(payload.password) || !/[0-9]/.test(payload.password)) {
+            errs.push('Password must be 8+ characters with at least one letter and one number.');
+          }
+          if (errs.length) {
+            errBox.textContent = errs.join(' ');
+            errBox.classList.remove('hidden');
+            return;
+          }
+          errBox.classList.add('hidden');
+          const res = await handleRegisterSubmit(payload);
+          if (!res.ok) {
+            errBox.textContent = res.message || 'Registration failed.';
+            errBox.classList.remove('hidden');
+          }
+          return;
+        }
+
+        if (e.target.id === 'contact-form') {
+          e.preventDefault();
+          const form = e.target;
+          const errBox = $('#contact-error');
+          const fd = new FormData(form);
+          const payload = {
+            name: String(fd.get('name') || '').trim(),
+            email: String(fd.get('email') || '').trim(),
+            company: String(fd.get('company') || '').trim(),
+            topic: String(fd.get('topic') || 'general'),
+            priority: String(fd.get('priority') || 'normal'),
+            message: String(fd.get('message') || '').trim(),
+          };
+          const errs = [];
+          if (payload.name.length < 2) errs.push('Please enter your full name (at least 2 characters).');
+          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(payload.email)) errs.push('Please enter a valid work email address.');
+          if (payload.message.length < 10) errs.push('Please enter a message of at least 10 characters.');
+          if (errs.length) {
+            errBox.textContent = errs.join(' ');
+            errBox.classList.remove('hidden');
+            return;
+          }
+          errBox.classList.add('hidden');
+          await handleContactSubmit(payload);
+          form.reset();
+        }
+      });
+
+      // Drag and drop CSV anywhere
+      window.addEventListener('dragover', (e) => { e.preventDefault(); document.body.classList.add('drop-active'); });
+      window.addEventListener('dragleave', () => document.body.classList.remove('drop-active'));
+      window.addEventListener('drop', (e) => {
+        e.preventDefault();
+        document.body.classList.remove('drop-active');
+        handleCsvUpload(e.dataTransfer.files[0]);
+      });
+
+      // Initialize theme & demo preview session
+      try {
+        if (localStorage.getItem('ll-theme') === 'dark') document.documentElement.classList.add('dark');
+      } catch (_) {}
+
+      
+      // Production Express + MongoDB + JWT API integration
+      function authHeaders(extra = {}) {
+        const h = { ...extra };
+        if (state.token) h['Authorization'] = `Bearer ${state.token}`;
+        return h;
+      }
+
+      async function fetchUserSalesFromMongo() {
+        if (!state.token) return;
+        try {
+          const res = await fetch('/api/sales?limit=5000', { headers: authHeaders() });
+          if (res.status === 401) { signOutUser(); return; }
+          if (!res.ok) return;
+          const json = await res.json();
+          if (json.data && json.data.length > 0) {
+            const headers = ['OrderID', 'Date', 'Product', 'Category', 'Region', 'SalesRep', 'Units', 'UnitPrice', 'Revenue', 'PaymentMethod', 'CustomerSegment'];
+            const rows = [headers, ...json.data.map((r) => [
+              r.orderId || '',
+              r.date ? String(r.date).slice(0, 10) : '',
+              r.product || '',
+              r.category || '',
+              r.region || '',
+              r.salesRep || '',
+              String(r.units ?? 1),
+              String(r.unitPrice ?? 0),
+              String(r.revenue ?? 0),
+              r.paymentMethod || '',
+              r.customerSegment || '',
+            ])];
+            loadRows(rows, null);
+          } else {
+            state.raw = [];
+            state.cols = [];
+            renderCurrentPage();
+          }
+        } catch (_) {}
+      }
+
+      handleRegisterSubmit = async function (payload) {
+        try {
+          const res = await fetch('/api/auth/register', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          const data = await res.json();
+          if (!res.ok) return { ok: false, message: (data.details && data.details.join(' ')) || data.message || 'Registration failed' };
+          try { localStorage.setItem('ll-token', data.token); } catch (_) {}
+          setSignedInUser(data.user, data.token);
+          toast(`Welcome, ${data.user.name}! Upload your CSV file to start visualizing.`, 'success');
+          location.hash = '#data';
+          return { ok: true };
+        } catch (err) {
+          return { ok: false, message: 'Network error connecting to server.' };
+        }
+      };
+
+      handleLoginSubmit = async function (payload) {
+        try {
+          const res = await fetch('/api/auth/login', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          });
+          const data = await res.json();
+          if (!res.ok) return { ok: false, message: data.message || 'Invalid email or password' };
+          try { localStorage.setItem('ll-token', data.token); } catch (_) {}
+          setSignedInUser(data.user, data.token);
+          await fetchUserSalesFromMongo();
+          toast(`Signed in as ${data.user.name}.`, 'success');
+          location.hash = state.raw.length ? '#overview' : '#data';
+          return { ok: true };
+        } catch (err) {
+          return { ok: false, message: 'Network error connecting to server.' };
+        }
+      };
+
+      handleCsvUpload = async function (file) {
+        if (!file) return;
+        if (!state.user || !state.token) {
+          toast('Please sign in or register before uploading a CSV.', 'error');
+          location.hash = '#login';
+          return;
+        }
+        try {
+          const fd = new FormData();
+          fd.append('file', file);
+          const res = await fetch('/api/sales/upload?replace=true', {
+            method: 'POST',
+            headers: authHeaders(),
+            body: fd,
+          });
+          const data = await res.json();
+          if (!res.ok) {
+            toast(data.message || 'CSV upload failed', 'error');
+            return;
+          }
+          await fetchUserSalesFromMongo();
+          toast(`Uploaded ${data.insertedRows.toLocaleString()} rows to your MongoDB workspace!`, 'success');
+          location.hash = '#overview';
+        } catch (err) {
+          toast('Upload failed: could not reach server.', 'error');
+        }
+      };
+
+      handleSampleLoad = async function () {
+        if (!state.token) return;
+        try {
+          const res = await fetch('/api/sales/seed-sample', {
+            method: 'POST',
+            headers: authHeaders(),
+          });
+          const data = await res.json();
+          if (!res.ok) { toast(data.message || 'Failed to load sample dataset', 'error'); return; }
+          await fetchUserSalesFromMongo();
+          toast(`Loaded ${data.insertedRows.toLocaleString()} sample rows into your workspace.`, 'success');
+          location.hash = '#overview';
+        } catch (_) {
+          toast('Failed to reach server.', 'error');
+        }
+      };
+
+      handleClearData = async function () {
+        if (!state.token) return;
+        try {
+          const res = await fetch('/api/sales', { method: 'DELETE', headers: authHeaders() });
+          if (res.ok) {
+            clearWorkspaceData();
+            toast('Cleared your MongoDB sales records.', 'info');
+            renderCurrentPage();
+          }
+        } catch (_) {}
+      };
+
+      handleContactSubmit = async function (payload) {
+        try {
+          const res = await fetch('/api/contact', {
+            method: 'POST',
+            headers: authHeaders({ 'Content-Type': 'application/json' }),
+            body: JSON.stringify(payload),
+          });
+          const data = await res.json();
+          if (!res.ok) {
+            toast(data.message || 'Failed to submit inquiry', 'error');
+            return;
+          }
+          state.inquiries.unshift({ ...payload, ticketId: data.ticketId, createdAt: data.createdAt });
+          toast(`Inquiry saved to MongoDB! Ticket ID: ${data.ticketId}`, 'success');
+          renderCurrentPage();
+        } catch (_) {
+          toast('Failed to submit inquiry.', 'error');
+        }
+      };
+
+      // Restore JWT session on page load
+      (async function restoreSession() {
+        let savedToken = '';
+        try { savedToken = localStorage.getItem('ll-token') || ''; } catch (_) {}
+        if (!savedToken) return;
+        try {
+          const res = await fetch('/api/auth/me', { headers: { Authorization: `Bearer ${savedToken}` } });
+          if (!res.ok) { try { localStorage.removeItem('ll-token'); } catch (_) {} return; }
+          const data = await res.json();
+          setSignedInUser(data.user, savedToken);
+          await fetchUserSalesFromMongo();
+        } catch (_) {}
+      })();
+
+
+      // In standalone preview, pre-populate Demo Analyst's dataset so charts work right away
+      state.userDatasets['demo@ledgerlight.example'] = (() => {
+        const rows = buildDemoRows();
+        const cols = rows[0];
+        const raw = rows.slice(1).map((r) => {
+          const obj = {};
+          cols.forEach((c, i) => { obj[c] = r[i] ?? ''; });
+          return obj;
+        });
+        return { cols, raw };
+      })();
+
+      window.addEventListener('hashchange', handleRoute);
+      handleRoute();
+    })();
+  </script>
+</body>
+</html>

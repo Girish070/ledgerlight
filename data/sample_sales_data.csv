@@ -1,0 +1,1410 @@
+OrderID,Date,Product,Category,Region,SalesRep,Units,UnitPrice,Revenue,PaymentMethod,CustomerSegment
+ORD-10001,2025-01-01,Aurora Pro Laptop,Hardware,North,Aarav Mehta,1,1237.04,1237.04,Credit Card,SMB
+ORD-10002,2025-01-03,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,813.37,813.37,Corporate Invoice,Mid-Market
+ORD-10003,2025-01-04,Pixel Studio Buds,Audio,North,Aarav Mehta,2,146.14,292.28,UPI / Instant,Enterprise
+ORD-10004,2025-01-04,Pixel Studio Buds,Audio,North,Priya Nair,1,155.21,155.21,Wire Transfer,Direct Consumer
+ORD-10005,2025-01-05,Orbit Smart Watch,Wearables,East,Hannah Kim,1,242.82,242.82,Wire Transfer,SMB
+ORD-10006,2025-01-05,Pixel Studio Buds,Audio,North,Aarav Mehta,3,157.68,473.04,UPI / Instant,Direct Consumer
+ORD-10007,2025-01-06,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,1,433.35,433.35,Wire Transfer,SMB
+ORD-10008,2025-01-07,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,2,1246.53,2493.06,Corporate Invoice,Mid-Market
+ORD-10009,2025-01-08,Pixel Studio Buds,Audio,North,Priya Nair,3,153.93,461.79,UPI / Instant,Direct Consumer
+ORD-10010,2025-01-08,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,156.92,156.92,Wire Transfer,Enterprise
+ORD-10011,2025-01-09,Echo Home Speaker,Audio,South,Kavya Iyer,1,95.99,95.99,Wire Transfer,SMB
+ORD-10012,2025-01-10,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,2,236.78,473.56,Credit Card,Direct Consumer
+ORD-10013,2025-01-11,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,787.65,787.65,Corporate Invoice,SMB
+ORD-10014,2025-01-12,Echo Home Speaker,Audio,North,Liam Carter,1,103.57,103.57,Wire Transfer,SMB
+ORD-10015,2025-01-12,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,842.51,842.51,Wire Transfer,Direct Consumer
+ORD-10016,2025-01-13,Orbit Smart Watch,Wearables,North,Liam Carter,1,253.15,253.15,UPI / Instant,Enterprise
+ORD-10017,2025-01-13,Pixel Studio Buds,Audio,West,Noah Patel,4,150.77,603.08,Corporate Invoice,Enterprise
+ORD-10018,2025-01-14,Echo Home Speaker,Audio,East,Hannah Kim,1,95.92,95.92,Credit Card,Enterprise
+ORD-10019,2025-01-14,Zen UltraWide Monitor,Displays,North,Liam Carter,3,428.98,1286.94,Corporate Invoice,Direct Consumer
+ORD-10020,2025-01-15,Orbit Smart Watch,Wearables,South,Kavya Iyer,4,256.63,1026.52,UPI / Instant,SMB
+ORD-10021,2025-01-16,Pixel Studio Buds,Audio,West,Noah Patel,1,144.49,144.49,Credit Card,Mid-Market
+ORD-10022,2025-01-17,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,756.70,1513.40,Credit Card,Direct Consumer
+ORD-10023,2025-01-17,Echo Home Speaker,Audio,North,Aarav Mehta,1,98.83,98.83,UPI / Instant,SMB
+ORD-10024,2025-01-18,Orbit Smart Watch,Wearables,North,Priya Nair,3,239.75,719.25,Credit Card,SMB
+ORD-10025,2025-01-18,Zen UltraWide Monitor,Displays,West,Noah Patel,1,457.27,457.27,Credit Card,Enterprise
+ORD-10026,2025-01-19,Pixel Studio Buds,Audio,North,Aarav Mehta,1,148.08,148.08,Corporate Invoice,Enterprise
+ORD-10027,2025-01-19,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,1,468.47,468.47,Credit Card,Enterprise
+ORD-10028,2025-01-20,Echo Home Speaker,Audio,East,Dev Kulkarni,1,98.83,98.83,UPI / Instant,Direct Consumer
+ORD-10029,2025-01-20,Echo Home Speaker,Audio,North,Aarav Mehta,5,96.21,481.05,Corporate Invoice,Mid-Market
+ORD-10030,2025-01-21,Pixel Studio Buds,Audio,South,Sofia Alvarez,2,142.83,285.66,Wire Transfer,Enterprise
+ORD-10031,2025-01-21,Aurora Pro Laptop,Hardware,South,Kavya Iyer,3,1229.97,3689.91,Corporate Invoice,SMB
+ORD-10032,2025-01-22,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,3,757.63,2272.89,Credit Card,SMB
+ORD-10033,2025-01-22,Nimbus 5G Phone,Mobile,North,Liam Carter,1,808.06,808.06,Credit Card,Mid-Market
+ORD-10034,2025-01-23,Orbit Smart Watch,Wearables,East,Dev Kulkarni,2,243.45,486.90,Wire Transfer,Mid-Market
+ORD-10035,2025-01-24,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,810.62,810.62,Credit Card,Enterprise
+ORD-10036,2025-01-24,Nimbus 5G Phone,Mobile,North,Priya Nair,4,835.36,3341.44,Wire Transfer,Mid-Market
+ORD-10037,2025-01-25,Orbit Smart Watch,Wearables,North,Liam Carter,2,254.02,508.04,Wire Transfer,Direct Consumer
+ORD-10038,2025-01-25,Aurora Pro Laptop,Hardware,East,Hannah Kim,1,1237.74,1237.74,UPI / Instant,Mid-Market
+ORD-10039,2025-01-26,Pixel Studio Buds,Audio,North,Liam Carter,3,149.10,447.30,Wire Transfer,Direct Consumer
+ORD-10040,2025-01-27,Aurora Pro Laptop,Hardware,West,Elena Brooks,1,1273.05,1273.05,UPI / Instant,SMB
+ORD-10041,2025-01-27,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,804.84,1609.68,Credit Card,Enterprise
+ORD-10042,2025-01-28,Echo Home Speaker,Audio,West,Elena Brooks,2,94.82,189.64,UPI / Instant,Enterprise
+ORD-10043,2025-01-28,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,4,433.38,1733.52,UPI / Instant,SMB
+ORD-10044,2025-01-29,Orbit Smart Watch,Wearables,East,Daniel Ross,3,261.72,785.16,UPI / Instant,Direct Consumer
+ORD-10045,2025-01-30,Echo Home Speaker,Audio,East,Dev Kulkarni,1,104.04,104.04,Corporate Invoice,Direct Consumer
+ORD-10046,2025-01-30,Echo Home Speaker,Audio,South,Marcus Chen,1,101.39,101.39,Corporate Invoice,Direct Consumer
+ORD-10047,2025-01-31,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,829.73,829.73,UPI / Instant,Mid-Market
+ORD-10048,2025-01-31,Pixel Studio Buds,Audio,West,Elena Brooks,3,157.35,472.05,Wire Transfer,Mid-Market
+ORD-10049,2025-02-01,Pixel Studio Buds,Audio,East,Hannah Kim,4,142.12,568.48,Wire Transfer,Enterprise
+ORD-10050,2025-02-01,Flux USB-C Dock,Accessories,North,Aarav Mehta,2,67.72,135.44,Wire Transfer,Mid-Market
+ORD-10051,2025-02-02,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,1,1331.55,1331.55,Credit Card,SMB
+ORD-10052,2025-02-02,Pixel Studio Buds,Audio,South,Sofia Alvarez,2,143.58,287.16,Corporate Invoice,Enterprise
+ORD-10053,2025-02-03,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,779.85,1559.70,Wire Transfer,SMB
+ORD-10054,2025-02-04,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,156.87,156.87,UPI / Instant,SMB
+ORD-10055,2025-02-05,Orbit Smart Watch,Wearables,North,Priya Nair,1,257.54,257.54,Wire Transfer,Mid-Market
+ORD-10056,2025-02-06,Nimbus 5G Phone,Mobile,West,Noah Patel,1,759.19,759.19,Wire Transfer,Enterprise
+ORD-10057,2025-02-07,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,755.49,755.49,Corporate Invoice,SMB
+ORD-10058,2025-02-07,Pixel Studio Buds,Audio,West,Noah Patel,2,152.90,305.80,Corporate Invoice,Mid-Market
+ORD-10059,2025-02-08,Pixel Studio Buds,Audio,North,Aarav Mehta,3,143.97,431.91,Corporate Invoice,Enterprise
+ORD-10060,2025-02-09,Echo Home Speaker,Audio,West,Elena Brooks,2,104.80,209.60,Wire Transfer,Direct Consumer
+ORD-10061,2025-02-10,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,261.16,261.16,Corporate Invoice,Direct Consumer
+ORD-10062,2025-02-10,Pixel Studio Buds,Audio,West,Elena Brooks,3,155.08,465.24,Wire Transfer,SMB
+ORD-10063,2025-02-11,Orbit Smart Watch,Wearables,North,Aarav Mehta,2,241.07,482.14,Wire Transfer,Mid-Market
+ORD-10064,2025-02-12,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1254.41,1254.41,Corporate Invoice,Mid-Market
+ORD-10065,2025-02-13,Zen UltraWide Monitor,Displays,North,Priya Nair,1,463.54,463.54,Credit Card,Direct Consumer
+ORD-10066,2025-02-14,Zen UltraWide Monitor,Displays,North,Priya Nair,1,443.07,443.07,Corporate Invoice,SMB
+ORD-10067,2025-02-14,Pixel Studio Buds,Audio,South,Kavya Iyer,2,144.94,289.88,Corporate Invoice,Enterprise
+ORD-10068,2025-02-15,Pixel Studio Buds,Audio,West,Rohan Deshmukh,3,156.50,469.50,Credit Card,Direct Consumer
+ORD-10069,2025-02-16,Pixel Studio Buds,Audio,North,Priya Nair,1,148.32,148.32,Credit Card,Mid-Market
+ORD-10070,2025-02-17,Zen UltraWide Monitor,Displays,West,Elena Brooks,1,473.31,473.31,Corporate Invoice,Mid-Market
+ORD-10071,2025-02-18,Aurora Pro Laptop,Hardware,West,Elena Brooks,1,1231.76,1231.76,Credit Card,SMB
+ORD-10072,2025-02-19,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,796.47,796.47,Credit Card,SMB
+ORD-10073,2025-02-19,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,809.28,809.28,Credit Card,SMB
+ORD-10074,2025-02-20,Nimbus 5G Phone,Mobile,West,Elena Brooks,2,838.12,1676.24,Corporate Invoice,Mid-Market
+ORD-10075,2025-02-21,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,1,1329.74,1329.74,Wire Transfer,Direct Consumer
+ORD-10076,2025-02-21,Orbit Smart Watch,Wearables,North,Liam Carter,3,244.43,733.29,Corporate Invoice,SMB
+ORD-10077,2025-02-22,Pixel Studio Buds,Audio,North,Priya Nair,3,141.95,425.85,Wire Transfer,SMB
+ORD-10078,2025-02-23,Pixel Studio Buds,Audio,West,Noah Patel,2,151.69,303.38,Corporate Invoice,Mid-Market
+ORD-10079,2025-02-23,Echo Home Speaker,Audio,South,Marcus Chen,3,102.93,308.79,Credit Card,Mid-Market
+ORD-10080,2025-02-24,Pixel Studio Buds,Audio,West,Noah Patel,1,140.57,140.57,Wire Transfer,Enterprise
+ORD-10081,2025-02-25,Pixel Studio Buds,Audio,West,Noah Patel,2,145.00,290.00,Credit Card,SMB
+ORD-10082,2025-02-26,Nimbus 5G Phone,Mobile,West,Noah Patel,3,817.28,2451.84,Corporate Invoice,Mid-Market
+ORD-10083,2025-02-28,Zen UltraWide Monitor,Displays,North,Liam Carter,2,447.56,895.12,Wire Transfer,Mid-Market
+ORD-10084,2025-03-01,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,773.16,773.16,UPI / Instant,Mid-Market
+ORD-10085,2025-03-01,Pixel Studio Buds,Audio,East,Daniel Ross,1,143.93,143.93,Corporate Invoice,Mid-Market
+ORD-10086,2025-03-02,Pixel Studio Buds,Audio,South,Kavya Iyer,3,145.36,436.08,Wire Transfer,Enterprise
+ORD-10087,2025-03-04,Nimbus 5G Phone,Mobile,East,Daniel Ross,1,841.58,841.58,Corporate Invoice,Enterprise
+ORD-10088,2025-03-06,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,468.49,468.49,Credit Card,Direct Consumer
+ORD-10089,2025-03-07,Aurora Pro Laptop,Hardware,South,Kavya Iyer,1,1347.50,1347.50,Wire Transfer,Enterprise
+ORD-10090,2025-03-07,Nimbus 5G Phone,Mobile,West,Elena Brooks,2,826.88,1653.76,UPI / Instant,SMB
+ORD-10091,2025-03-08,Echo Home Speaker,Audio,North,Liam Carter,5,96.69,483.45,Credit Card,SMB
+ORD-10092,2025-03-08,Pixel Studio Buds,Audio,East,Dev Kulkarni,2,144.79,289.58,Credit Card,Enterprise
+ORD-10093,2025-03-09,Aurora Pro Laptop,Hardware,North,Priya Nair,2,1294.31,2588.62,Credit Card,Mid-Market
+ORD-10094,2025-03-10,Pixel Studio Buds,Audio,West,Noah Patel,1,144.79,144.79,UPI / Instant,Mid-Market
+ORD-10095,2025-03-10,Orbit Smart Watch,Wearables,South,Marcus Chen,3,236.19,708.57,UPI / Instant,SMB
+ORD-10096,2025-03-11,Echo Home Speaker,Audio,East,Hannah Kim,1,101.24,101.24,Corporate Invoice,Direct Consumer
+ORD-10097,2025-03-12,Zen UltraWide Monitor,Displays,North,Aarav Mehta,4,461.64,1846.56,Wire Transfer,Enterprise
+ORD-10098,2025-03-13,Pixel Studio Buds,Audio,East,Daniel Ross,4,157.93,631.72,Wire Transfer,SMB
+ORD-10099,2025-03-14,Nimbus 5G Phone,Mobile,West,Elena Brooks,4,768.46,3073.84,Corporate Invoice,SMB
+ORD-10100,2025-03-14,Zen UltraWide Monitor,Displays,North,Priya Nair,1,439.36,439.36,Credit Card,Direct Consumer
+ORD-10101,2025-03-15,Pixel Studio Buds,Audio,North,Priya Nair,3,149.90,449.70,Corporate Invoice,Enterprise
+ORD-10102,2025-03-16,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,3,1221.24,3663.72,Corporate Invoice,Mid-Market
+ORD-10103,2025-03-17,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,1,424.84,424.84,Wire Transfer,SMB
+ORD-10104,2025-03-18,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,456.01,456.01,UPI / Instant,SMB
+ORD-10105,2025-03-18,Nimbus 5G Phone,Mobile,North,Priya Nair,1,846.20,846.20,Credit Card,Mid-Market
+ORD-10106,2025-03-19,Echo Home Speaker,Audio,West,Noah Patel,1,101.44,101.44,Corporate Invoice,Direct Consumer
+ORD-10107,2025-03-20,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,808.53,808.53,UPI / Instant,Direct Consumer
+ORD-10108,2025-03-20,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,826.59,826.59,Wire Transfer,Direct Consumer
+ORD-10109,2025-03-21,Nimbus 5G Phone,Mobile,West,Noah Patel,2,765.31,1530.62,Corporate Invoice,Mid-Market
+ORD-10110,2025-03-22,Orbit Smart Watch,Wearables,West,Elena Brooks,3,263.37,790.11,UPI / Instant,SMB
+ORD-10111,2025-03-22,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,796.41,796.41,Corporate Invoice,Mid-Market
+ORD-10112,2025-03-23,Echo Home Speaker,Audio,East,Hannah Kim,5,94.56,472.80,Wire Transfer,Direct Consumer
+ORD-10113,2025-03-23,Echo Home Speaker,Audio,West,Noah Patel,4,93.24,372.96,UPI / Instant,Mid-Market
+ORD-10114,2025-03-24,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,817.48,817.48,Credit Card,Direct Consumer
+ORD-10115,2025-03-24,Echo Home Speaker,Audio,East,Hannah Kim,4,100.51,402.04,Corporate Invoice,Direct Consumer
+ORD-10116,2025-03-26,Orbit Smart Watch,Wearables,East,Dev Kulkarni,3,247.03,741.09,Credit Card,SMB
+ORD-10117,2025-03-27,Aurora Pro Laptop,Hardware,North,Priya Nair,4,1228.23,4912.92,Credit Card,Mid-Market
+ORD-10118,2025-03-27,Zen UltraWide Monitor,Displays,North,Liam Carter,1,458.80,458.80,UPI / Instant,Enterprise
+ORD-10119,2025-03-28,Echo Home Speaker,Audio,South,Kavya Iyer,2,99.99,199.98,UPI / Instant,Mid-Market
+ORD-10120,2025-03-29,Nimbus 5G Phone,Mobile,North,Priya Nair,4,816.03,3264.12,UPI / Instant,Enterprise
+ORD-10121,2025-03-30,Flux USB-C Dock,Accessories,North,Priya Nair,2,68.64,137.28,Wire Transfer,Enterprise
+ORD-10122,2025-03-30,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,441.40,441.40,Wire Transfer,Direct Consumer
+ORD-10123,2025-03-31,Flux USB-C Dock,Accessories,South,Marcus Chen,1,72.02,72.02,Credit Card,Direct Consumer
+ORD-10124,2025-04-01,Echo Home Speaker,Audio,East,Dev Kulkarni,2,97.25,194.50,UPI / Instant,SMB
+ORD-10125,2025-04-01,Pixel Studio Buds,Audio,South,Sofia Alvarez,2,142.51,285.02,Credit Card,Direct Consumer
+ORD-10126,2025-04-02,Nimbus 5G Phone,Mobile,West,Noah Patel,1,763.66,763.66,Wire Transfer,Mid-Market
+ORD-10127,2025-04-02,Zen UltraWide Monitor,Displays,North,Liam Carter,3,441.77,1325.31,Wire Transfer,Direct Consumer
+ORD-10128,2025-04-03,Echo Home Speaker,Audio,West,Elena Brooks,3,97.08,291.24,Credit Card,Mid-Market
+ORD-10129,2025-04-04,Pixel Studio Buds,Audio,North,Liam Carter,2,157.58,315.16,Wire Transfer,Enterprise
+ORD-10130,2025-04-05,Nimbus 5G Phone,Mobile,North,Priya Nair,2,815.52,1631.04,Corporate Invoice,Direct Consumer
+ORD-10131,2025-04-05,Flux USB-C Dock,Accessories,North,Aarav Mehta,1,69.99,69.99,Wire Transfer,Direct Consumer
+ORD-10132,2025-04-06,Aurora Pro Laptop,Hardware,East,Daniel Ross,1,1284.71,1284.71,UPI / Instant,Enterprise
+ORD-10133,2025-04-07,Flux USB-C Dock,Accessories,North,Aarav Mehta,4,65.98,263.92,Corporate Invoice,Mid-Market
+ORD-10134,2025-04-08,Pixel Studio Buds,Audio,West,Noah Patel,3,142.82,428.46,Corporate Invoice,SMB
+ORD-10135,2025-04-08,Echo Home Speaker,Audio,South,Marcus Chen,1,97.46,97.46,Corporate Invoice,Mid-Market
+ORD-10136,2025-04-09,Zen UltraWide Monitor,Displays,East,Hannah Kim,2,474.75,949.50,Wire Transfer,Enterprise
+ORD-10137,2025-04-10,Flux USB-C Dock,Accessories,East,Hannah Kim,1,66.62,66.62,Credit Card,Enterprise
+ORD-10138,2025-04-11,Flux USB-C Dock,Accessories,South,Kavya Iyer,1,71.20,71.20,UPI / Instant,SMB
+ORD-10139,2025-04-12,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,833.36,833.36,UPI / Instant,Direct Consumer
+ORD-10140,2025-04-12,Orbit Smart Watch,Wearables,South,Kavya Iyer,2,234.83,469.66,Credit Card,Mid-Market
+ORD-10141,2025-04-13,Orbit Smart Watch,Wearables,North,Priya Nair,1,256.22,256.22,Credit Card,SMB
+ORD-10142,2025-04-13,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,2,446.41,892.82,UPI / Instant,Direct Consumer
+ORD-10143,2025-04-14,Pixel Studio Buds,Audio,East,Daniel Ross,1,151.56,151.56,Credit Card,Enterprise
+ORD-10144,2025-04-15,Zen UltraWide Monitor,Displays,South,Marcus Chen,2,445.96,891.92,Credit Card,Mid-Market
+ORD-10145,2025-04-16,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,2,1271.75,2543.50,Wire Transfer,Mid-Market
+ORD-10146,2025-04-17,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,2,1340.93,2681.86,UPI / Instant,Mid-Market
+ORD-10147,2025-04-18,Zen UltraWide Monitor,Displays,East,Hannah Kim,1,427.18,427.18,Corporate Invoice,Mid-Market
+ORD-10148,2025-04-18,Nimbus 5G Phone,Mobile,East,Daniel Ross,4,757.50,3030.00,Credit Card,Enterprise
+ORD-10149,2025-04-19,Pixel Studio Buds,Audio,South,Sofia Alvarez,1,157.16,157.16,Wire Transfer,SMB
+ORD-10150,2025-04-20,Echo Home Speaker,Audio,East,Hannah Kim,3,101.63,304.89,Wire Transfer,SMB
+ORD-10151,2025-04-21,Orbit Smart Watch,Wearables,North,Liam Carter,2,259.38,518.76,Wire Transfer,Direct Consumer
+ORD-10152,2025-04-22,Pixel Studio Buds,Audio,West,Elena Brooks,3,157.48,472.44,Credit Card,SMB
+ORD-10153,2025-04-23,Pixel Studio Buds,Audio,North,Priya Nair,2,145.58,291.16,Wire Transfer,Mid-Market
+ORD-10154,2025-04-23,Nimbus 5G Phone,Mobile,North,Liam Carter,1,764.66,764.66,Credit Card,Enterprise
+ORD-10155,2025-04-24,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,460.94,460.94,Credit Card,Direct Consumer
+ORD-10156,2025-04-25,Pixel Studio Buds,Audio,North,Aarav Mehta,1,151.90,151.90,Corporate Invoice,SMB
+ORD-10157,2025-04-26,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,778.22,778.22,Corporate Invoice,SMB
+ORD-10158,2025-04-26,Nimbus 5G Phone,Mobile,North,Liam Carter,1,770.66,770.66,UPI / Instant,SMB
+ORD-10159,2025-04-27,Nimbus 5G Phone,Mobile,North,Priya Nair,3,767.91,2303.73,Corporate Invoice,SMB
+ORD-10160,2025-04-27,Nimbus 5G Phone,Mobile,West,Noah Patel,3,757.97,2273.91,Credit Card,Mid-Market
+ORD-10161,2025-04-28,Aurora Pro Laptop,Hardware,North,Priya Nair,2,1331.66,2663.32,Corporate Invoice,Mid-Market
+ORD-10162,2025-04-29,Flux USB-C Dock,Accessories,North,Liam Carter,1,70.57,70.57,Wire Transfer,Enterprise
+ORD-10163,2025-04-30,Nimbus 5G Phone,Mobile,West,Noah Patel,1,834.53,834.53,Wire Transfer,Mid-Market
+ORD-10164,2025-04-30,Pixel Studio Buds,Audio,North,Liam Carter,1,149.18,149.18,Wire Transfer,Mid-Market
+ORD-10165,2025-05-01,Pixel Studio Buds,Audio,North,Aarav Mehta,1,143.59,143.59,UPI / Instant,SMB
+ORD-10166,2025-05-01,Pixel Studio Buds,Audio,North,Liam Carter,2,153.55,307.10,Corporate Invoice,SMB
+ORD-10167,2025-05-02,Pixel Studio Buds,Audio,East,Hannah Kim,3,151.27,453.81,UPI / Instant,Mid-Market
+ORD-10168,2025-05-02,Zen UltraWide Monitor,Displays,South,Marcus Chen,2,441.02,882.04,Credit Card,Mid-Market
+ORD-10169,2025-05-03,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,2,1373.41,2746.82,Credit Card,SMB
+ORD-10170,2025-05-03,Orbit Smart Watch,Wearables,West,Noah Patel,4,256.14,1024.56,Credit Card,Mid-Market
+ORD-10171,2025-05-04,Pixel Studio Buds,Audio,West,Elena Brooks,2,157.18,314.36,Corporate Invoice,Enterprise
+ORD-10172,2025-05-04,Echo Home Speaker,Audio,West,Noah Patel,1,100.74,100.74,Credit Card,Mid-Market
+ORD-10173,2025-05-05,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,471.52,471.52,Corporate Invoice,Mid-Market
+ORD-10174,2025-05-06,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,243.91,243.91,Corporate Invoice,Mid-Market
+ORD-10175,2025-05-07,Pixel Studio Buds,Audio,East,Dev Kulkarni,1,150.48,150.48,UPI / Instant,Direct Consumer
+ORD-10176,2025-05-07,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,808.11,808.11,Credit Card,Mid-Market
+ORD-10177,2025-05-08,Pixel Studio Buds,Audio,South,Sofia Alvarez,2,156.99,313.98,Credit Card,SMB
+ORD-10178,2025-05-09,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,4,440.47,1761.88,Corporate Invoice,Enterprise
+ORD-10179,2025-05-09,Flux USB-C Dock,Accessories,North,Priya Nair,3,65.70,197.10,Credit Card,SMB
+ORD-10180,2025-05-10,Orbit Smart Watch,Wearables,South,Kavya Iyer,1,258.90,258.90,UPI / Instant,SMB
+ORD-10181,2025-05-10,Aurora Pro Laptop,Hardware,West,Noah Patel,1,1290.30,1290.30,Wire Transfer,SMB
+ORD-10182,2025-05-11,Nimbus 5G Phone,Mobile,North,Priya Nair,4,769.66,3078.64,Corporate Invoice,Mid-Market
+ORD-10183,2025-05-11,Nimbus 5G Phone,Mobile,West,Noah Patel,1,766.60,766.60,UPI / Instant,Direct Consumer
+ORD-10184,2025-05-12,Nimbus 5G Phone,Mobile,South,Marcus Chen,2,760.90,1521.80,Credit Card,Mid-Market
+ORD-10185,2025-05-13,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,3,759.85,2279.55,UPI / Instant,Direct Consumer
+ORD-10186,2025-05-13,Echo Home Speaker,Audio,East,Hannah Kim,1,99.02,99.02,UPI / Instant,Mid-Market
+ORD-10187,2025-05-14,Nimbus 5G Phone,Mobile,North,Aarav Mehta,3,813.38,2440.14,UPI / Instant,Enterprise
+ORD-10188,2025-05-15,Echo Home Speaker,Audio,South,Kavya Iyer,3,98.63,295.89,Credit Card,Direct Consumer
+ORD-10189,2025-05-16,Nimbus 5G Phone,Mobile,North,Liam Carter,2,791.64,1583.28,Wire Transfer,Mid-Market
+ORD-10190,2025-05-17,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,761.69,761.69,Corporate Invoice,SMB
+ORD-10191,2025-05-18,Orbit Smart Watch,Wearables,North,Aarav Mehta,1,234.11,234.11,Wire Transfer,Mid-Market
+ORD-10192,2025-05-19,Pixel Studio Buds,Audio,North,Priya Nair,1,149.47,149.47,Credit Card,Mid-Market
+ORD-10193,2025-05-20,Orbit Smart Watch,Wearables,East,Hannah Kim,3,244.73,734.19,Credit Card,Mid-Market
+ORD-10194,2025-05-21,Orbit Smart Watch,Wearables,South,Sofia Alvarez,3,238.05,714.15,Wire Transfer,SMB
+ORD-10195,2025-05-21,Echo Home Speaker,Audio,North,Liam Carter,1,101.32,101.32,UPI / Instant,Direct Consumer
+ORD-10196,2025-05-22,Pixel Studio Buds,Audio,West,Elena Brooks,1,154.21,154.21,Credit Card,Mid-Market
+ORD-10197,2025-05-23,Zen UltraWide Monitor,Displays,South,Marcus Chen,1,462.65,462.65,UPI / Instant,Mid-Market
+ORD-10198,2025-05-23,Echo Home Speaker,Audio,North,Liam Carter,1,94.54,94.54,Wire Transfer,Mid-Market
+ORD-10199,2025-05-24,Zen UltraWide Monitor,Displays,East,Hannah Kim,5,448.80,2244.00,Corporate Invoice,Mid-Market
+ORD-10200,2025-05-24,Pixel Studio Buds,Audio,North,Aarav Mehta,2,141.47,282.94,UPI / Instant,SMB
+ORD-10201,2025-05-25,Aurora Pro Laptop,Hardware,South,Marcus Chen,1,1332.93,1332.93,UPI / Instant,SMB
+ORD-10202,2025-05-26,Aurora Pro Laptop,Hardware,East,Hannah Kim,2,1288.86,2577.72,Credit Card,Enterprise
+ORD-10203,2025-05-27,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,1,423.74,423.74,Corporate Invoice,Enterprise
+ORD-10204,2025-05-27,Aurora Pro Laptop,Hardware,South,Marcus Chen,1,1369.06,1369.06,Credit Card,SMB
+ORD-10205,2025-05-28,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,2,69.24,138.48,Corporate Invoice,Mid-Market
+ORD-10206,2025-05-28,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,2,798.91,1597.82,Corporate Invoice,Direct Consumer
+ORD-10207,2025-05-29,Pixel Studio Buds,Audio,South,Kavya Iyer,5,145.17,725.85,Corporate Invoice,Enterprise
+ORD-10208,2025-05-30,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1234.74,1234.74,Wire Transfer,SMB
+ORD-10209,2025-05-31,Orbit Smart Watch,Wearables,North,Priya Nair,3,255.33,765.99,UPI / Instant,SMB
+ORD-10210,2025-05-31,Orbit Smart Watch,Wearables,North,Aarav Mehta,3,241.13,723.39,Corporate Invoice,Enterprise
+ORD-10211,2025-06-01,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,1,469.70,469.70,Credit Card,Mid-Market
+ORD-10212,2025-06-02,Pixel Studio Buds,Audio,West,Elena Brooks,3,141.38,424.14,Wire Transfer,SMB
+ORD-10213,2025-06-02,Zen UltraWide Monitor,Displays,South,Marcus Chen,1,466.73,466.73,UPI / Instant,SMB
+ORD-10214,2025-06-03,Orbit Smart Watch,Wearables,East,Dev Kulkarni,2,243.15,486.30,UPI / Instant,Mid-Market
+ORD-10215,2025-06-04,Nimbus 5G Phone,Mobile,East,Hannah Kim,3,775.09,2325.27,Wire Transfer,Enterprise
+ORD-10216,2025-06-04,Nimbus 5G Phone,Mobile,West,Noah Patel,2,807.80,1615.60,UPI / Instant,Enterprise
+ORD-10217,2025-06-05,Echo Home Speaker,Audio,West,Noah Patel,1,103.32,103.32,Credit Card,Enterprise
+ORD-10218,2025-06-05,Pixel Studio Buds,Audio,West,Noah Patel,1,150.29,150.29,Credit Card,Mid-Market
+ORD-10219,2025-06-06,Nimbus 5G Phone,Mobile,East,Hannah Kim,1,828.47,828.47,Corporate Invoice,Mid-Market
+ORD-10220,2025-06-06,Aurora Pro Laptop,Hardware,North,Priya Nair,1,1293.46,1293.46,Wire Transfer,SMB
+ORD-10221,2025-06-07,Pixel Studio Buds,Audio,South,Marcus Chen,5,142.40,712.00,Wire Transfer,SMB
+ORD-10222,2025-06-07,Aurora Pro Laptop,Hardware,North,Aarav Mehta,1,1259.71,1259.71,Credit Card,Enterprise
+ORD-10223,2025-06-08,Echo Home Speaker,Audio,West,Rohan Deshmukh,3,104.15,312.45,Wire Transfer,Enterprise
+ORD-10224,2025-06-08,Nimbus 5G Phone,Mobile,East,Hannah Kim,2,780.64,1561.28,Credit Card,Enterprise
+ORD-10225,2025-06-09,Zen UltraWide Monitor,Displays,North,Liam Carter,1,424.78,424.78,Corporate Invoice,SMB
+ORD-10226,2025-06-10,Pixel Studio Buds,Audio,North,Aarav Mehta,3,147.76,443.28,Wire Transfer,SMB
+ORD-10227,2025-06-10,Pixel Studio Buds,Audio,West,Elena Brooks,1,150.11,150.11,Wire Transfer,SMB
+ORD-10228,2025-06-11,Orbit Smart Watch,Wearables,South,Marcus Chen,3,252.68,758.04,Credit Card,Enterprise
+ORD-10229,2025-06-12,Zen UltraWide Monitor,Displays,East,Daniel Ross,4,462.74,1850.96,UPI / Instant,SMB
+ORD-10230,2025-06-13,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1294.91,1294.91,Corporate Invoice,Enterprise
+ORD-10231,2025-06-13,Echo Home Speaker,Audio,North,Liam Carter,1,97.73,97.73,Wire Transfer,SMB
+ORD-10232,2025-06-14,Orbit Smart Watch,Wearables,West,Noah Patel,1,258.43,258.43,Wire Transfer,Mid-Market
+ORD-10233,2025-06-14,Aurora Pro Laptop,Hardware,West,Elena Brooks,3,1334.12,4002.36,Credit Card,SMB
+ORD-10234,2025-06-15,Pixel Studio Buds,Audio,East,Daniel Ross,2,152.96,305.92,Corporate Invoice,Enterprise
+ORD-10235,2025-06-16,Orbit Smart Watch,Wearables,East,Dev Kulkarni,3,241.30,723.90,Credit Card,Enterprise
+ORD-10236,2025-06-16,Zen UltraWide Monitor,Displays,West,Elena Brooks,2,444.17,888.34,Corporate Invoice,Direct Consumer
+ORD-10237,2025-06-17,Aurora Pro Laptop,Hardware,North,Aarav Mehta,2,1376.65,2753.30,Corporate Invoice,SMB
+ORD-10238,2025-06-17,Nimbus 5G Phone,Mobile,North,Liam Carter,1,785.03,785.03,Wire Transfer,SMB
+ORD-10239,2025-06-18,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,4,845.24,3380.96,Wire Transfer,SMB
+ORD-10240,2025-06-19,Zen UltraWide Monitor,Displays,West,Noah Patel,4,464.92,1859.68,Wire Transfer,Mid-Market
+ORD-10241,2025-06-19,Orbit Smart Watch,Wearables,West,Elena Brooks,3,262.58,787.74,UPI / Instant,Mid-Market
+ORD-10242,2025-06-20,Pixel Studio Buds,Audio,West,Elena Brooks,2,153.42,306.84,UPI / Instant,Enterprise
+ORD-10243,2025-06-20,Orbit Smart Watch,Wearables,East,Daniel Ross,1,237.32,237.32,UPI / Instant,Mid-Market
+ORD-10244,2025-06-21,Orbit Smart Watch,Wearables,South,Kavya Iyer,1,243.93,243.93,Corporate Invoice,Enterprise
+ORD-10245,2025-06-21,Pixel Studio Buds,Audio,North,Liam Carter,5,142.88,714.40,Corporate Invoice,Mid-Market
+ORD-10246,2025-06-22,Flux USB-C Dock,Accessories,West,Noah Patel,1,71.23,71.23,UPI / Instant,SMB
+ORD-10247,2025-06-23,Flux USB-C Dock,Accessories,East,Dev Kulkarni,1,71.80,71.80,Credit Card,Direct Consumer
+ORD-10248,2025-06-23,Zen UltraWide Monitor,Displays,West,Noah Patel,5,471.96,2359.80,Credit Card,Enterprise
+ORD-10249,2025-06-24,Aurora Pro Laptop,Hardware,East,Hannah Kim,1,1321.03,1321.03,Corporate Invoice,Direct Consumer
+ORD-10250,2025-06-24,Aurora Pro Laptop,Hardware,West,Elena Brooks,1,1238.62,1238.62,UPI / Instant,SMB
+ORD-10251,2025-06-25,Pixel Studio Buds,Audio,North,Priya Nair,3,150.21,450.63,UPI / Instant,Enterprise
+ORD-10252,2025-06-25,Echo Home Speaker,Audio,East,Hannah Kim,2,94.09,188.18,Credit Card,Enterprise
+ORD-10253,2025-06-26,Nimbus 5G Phone,Mobile,North,Priya Nair,1,793.89,793.89,Wire Transfer,Direct Consumer
+ORD-10254,2025-06-27,Pixel Studio Buds,Audio,North,Liam Carter,1,144.29,144.29,Credit Card,Mid-Market
+ORD-10255,2025-06-27,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,3,817.25,2451.75,Wire Transfer,Mid-Market
+ORD-10256,2025-06-28,Flux USB-C Dock,Accessories,West,Elena Brooks,3,69.88,209.64,Corporate Invoice,SMB
+ORD-10257,2025-06-29,Pixel Studio Buds,Audio,South,Kavya Iyer,3,152.22,456.66,Credit Card,SMB
+ORD-10258,2025-06-29,Orbit Smart Watch,Wearables,West,Noah Patel,1,258.82,258.82,UPI / Instant,SMB
+ORD-10259,2025-06-30,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,2,819.80,1639.60,Corporate Invoice,Enterprise
+ORD-10260,2025-07-01,Pixel Studio Buds,Audio,West,Noah Patel,1,150.14,150.14,Corporate Invoice,SMB
+ORD-10261,2025-07-02,Aurora Pro Laptop,Hardware,North,Aarav Mehta,3,1311.21,3933.63,Credit Card,Mid-Market
+ORD-10262,2025-07-03,Orbit Smart Watch,Wearables,North,Aarav Mehta,5,248.17,1240.85,Wire Transfer,Mid-Market
+ORD-10263,2025-07-03,Pixel Studio Buds,Audio,South,Sofia Alvarez,2,147.58,295.16,Corporate Invoice,Mid-Market
+ORD-10264,2025-07-04,Zen UltraWide Monitor,Displays,North,Liam Carter,3,429.23,1287.69,Wire Transfer,Enterprise
+ORD-10265,2025-07-04,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,2,66.70,133.40,Credit Card,SMB
+ORD-10266,2025-07-04,Flux USB-C Dock,Accessories,West,Noah Patel,2,69.26,138.52,UPI / Instant,Mid-Market
+ORD-10267,2025-07-05,Nimbus 5G Phone,Mobile,East,Daniel Ross,3,754.15,2262.45,Corporate Invoice,SMB
+ORD-10268,2025-07-05,Flux USB-C Dock,Accessories,East,Dev Kulkarni,1,65.70,65.70,Credit Card,Mid-Market
+ORD-10269,2025-07-06,Echo Home Speaker,Audio,North,Aarav Mehta,1,95.84,95.84,UPI / Instant,SMB
+ORD-10270,2025-07-06,Pixel Studio Buds,Audio,North,Priya Nair,1,156.45,156.45,Wire Transfer,SMB
+ORD-10271,2025-07-07,Echo Home Speaker,Audio,North,Aarav Mehta,5,99.25,496.25,Corporate Invoice,Mid-Market
+ORD-10272,2025-07-07,Aurora Pro Laptop,Hardware,East,Daniel Ross,4,1318.64,5274.56,Corporate Invoice,SMB
+ORD-10273,2025-07-08,Nimbus 5G Phone,Mobile,South,Marcus Chen,3,781.62,2344.86,Corporate Invoice,Mid-Market
+ORD-10274,2025-07-09,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,3,779.89,2339.67,UPI / Instant,Direct Consumer
+ORD-10275,2025-07-10,Orbit Smart Watch,Wearables,East,Daniel Ross,2,245.67,491.34,Wire Transfer,Enterprise
+ORD-10276,2025-07-10,Pixel Studio Buds,Audio,East,Hannah Kim,1,153.02,153.02,UPI / Instant,Enterprise
+ORD-10277,2025-07-11,Orbit Smart Watch,Wearables,North,Aarav Mehta,1,256.82,256.82,UPI / Instant,Mid-Market
+ORD-10278,2025-07-11,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,95.32,95.32,Credit Card,SMB
+ORD-10279,2025-07-12,Echo Home Speaker,Audio,South,Sofia Alvarez,1,103.93,103.93,Wire Transfer,SMB
+ORD-10280,2025-07-12,Zen UltraWide Monitor,Displays,West,Elena Brooks,1,441.44,441.44,Corporate Invoice,Mid-Market
+ORD-10281,2025-07-13,Pixel Studio Buds,Audio,South,Marcus Chen,4,146.69,586.76,Corporate Invoice,Enterprise
+ORD-10282,2025-07-13,Echo Home Speaker,Audio,South,Kavya Iyer,1,104.16,104.16,Corporate Invoice,Mid-Market
+ORD-10283,2025-07-14,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,2,813.82,1627.64,Wire Transfer,Mid-Market
+ORD-10284,2025-07-15,Flux USB-C Dock,Accessories,South,Marcus Chen,1,70.93,70.93,Wire Transfer,Enterprise
+ORD-10285,2025-07-15,Pixel Studio Buds,Audio,West,Noah Patel,5,157.18,785.90,Credit Card,Direct Consumer
+ORD-10286,2025-07-16,Echo Home Speaker,Audio,North,Aarav Mehta,1,103.07,103.07,UPI / Instant,Enterprise
+ORD-10287,2025-07-17,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,2,814.99,1629.98,Corporate Invoice,SMB
+ORD-10288,2025-07-18,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,2,242.27,484.54,Wire Transfer,Enterprise
+ORD-10289,2025-07-19,Pixel Studio Buds,Audio,South,Kavya Iyer,1,141.78,141.78,UPI / Instant,Mid-Market
+ORD-10290,2025-07-19,Orbit Smart Watch,Wearables,North,Priya Nair,1,245.92,245.92,Wire Transfer,Direct Consumer
+ORD-10291,2025-07-20,Nimbus 5G Phone,Mobile,South,Marcus Chen,2,832.35,1664.70,Credit Card,Enterprise
+ORD-10292,2025-07-21,Orbit Smart Watch,Wearables,North,Aarav Mehta,2,236.53,473.06,Corporate Invoice,SMB
+ORD-10293,2025-07-22,Flux USB-C Dock,Accessories,East,Daniel Ross,4,66.76,267.04,Corporate Invoice,Mid-Market
+ORD-10294,2025-07-23,Pixel Studio Buds,Audio,North,Liam Carter,2,140.65,281.30,Wire Transfer,Enterprise
+ORD-10295,2025-07-23,Nimbus 5G Phone,Mobile,North,Liam Carter,3,840.12,2520.36,Wire Transfer,Enterprise
+ORD-10296,2025-07-24,Echo Home Speaker,Audio,West,Noah Patel,1,102.04,102.04,UPI / Instant,SMB
+ORD-10297,2025-07-25,Aurora Pro Laptop,Hardware,South,Marcus Chen,1,1289.19,1289.19,Credit Card,Mid-Market
+ORD-10298,2025-07-25,Pixel Studio Buds,Audio,East,Hannah Kim,5,145.90,729.50,Wire Transfer,SMB
+ORD-10299,2025-07-26,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,816.23,816.23,Corporate Invoice,Enterprise
+ORD-10300,2025-07-26,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,242.07,242.07,Corporate Invoice,SMB
+ORD-10301,2025-07-27,Pixel Studio Buds,Audio,North,Aarav Mehta,1,156.92,156.92,Corporate Invoice,Mid-Market
+ORD-10302,2025-07-27,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,804.46,804.46,Corporate Invoice,Enterprise
+ORD-10303,2025-07-28,Orbit Smart Watch,Wearables,South,Marcus Chen,3,234.43,703.29,Corporate Invoice,Mid-Market
+ORD-10304,2025-07-29,Echo Home Speaker,Audio,East,Dev Kulkarni,2,95.07,190.14,Corporate Invoice,Enterprise
+ORD-10305,2025-07-30,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,791.44,791.44,Corporate Invoice,SMB
+ORD-10306,2025-07-31,Flux USB-C Dock,Accessories,South,Marcus Chen,2,66.48,132.96,Credit Card,Enterprise
+ORD-10307,2025-08-01,Zen UltraWide Monitor,Displays,East,Hannah Kim,3,439.82,1319.46,Wire Transfer,Mid-Market
+ORD-10308,2025-08-02,Pixel Studio Buds,Audio,South,Marcus Chen,1,157.00,157.00,UPI / Instant,Mid-Market
+ORD-10309,2025-08-02,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,817.69,817.69,Corporate Invoice,Direct Consumer
+ORD-10310,2025-08-03,Nimbus 5G Phone,Mobile,North,Priya Nair,1,840.43,840.43,UPI / Instant,SMB
+ORD-10311,2025-08-03,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,255.79,255.79,UPI / Instant,Mid-Market
+ORD-10312,2025-08-04,Pixel Studio Buds,Audio,South,Marcus Chen,2,142.55,285.10,Wire Transfer,Mid-Market
+ORD-10313,2025-08-05,Pixel Studio Buds,Audio,South,Kavya Iyer,1,150.75,150.75,Corporate Invoice,SMB
+ORD-10314,2025-08-05,Flux USB-C Dock,Accessories,East,Hannah Kim,2,71.41,142.82,Wire Transfer,SMB
+ORD-10315,2025-08-06,Orbit Smart Watch,Wearables,East,Dev Kulkarni,3,253.71,761.13,Wire Transfer,Enterprise
+ORD-10316,2025-08-06,Orbit Smart Watch,Wearables,West,Noah Patel,2,246.00,492.00,Wire Transfer,Direct Consumer
+ORD-10317,2025-08-07,Aurora Pro Laptop,Hardware,North,Liam Carter,3,1308.04,3924.12,UPI / Instant,Mid-Market
+ORD-10318,2025-08-08,Pixel Studio Buds,Audio,West,Noah Patel,1,157.90,157.90,Corporate Invoice,Enterprise
+ORD-10319,2025-08-08,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,3,461.40,1384.20,Wire Transfer,Mid-Market
+ORD-10320,2025-08-09,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,820.28,820.28,Corporate Invoice,Mid-Market
+ORD-10321,2025-08-09,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,783.95,783.95,Credit Card,SMB
+ORD-10322,2025-08-10,Flux USB-C Dock,Accessories,North,Aarav Mehta,2,67.60,135.20,Corporate Invoice,Direct Consumer
+ORD-10323,2025-08-11,Zen UltraWide Monitor,Displays,North,Liam Carter,2,443.37,886.74,UPI / Instant,Mid-Market
+ORD-10324,2025-08-12,Aurora Pro Laptop,Hardware,North,Priya Nair,3,1347.12,4041.36,Credit Card,SMB
+ORD-10325,2025-08-13,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,1,241.90,241.90,Corporate Invoice,SMB
+ORD-10326,2025-08-13,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,237.47,237.47,Wire Transfer,Direct Consumer
+ORD-10327,2025-08-14,Echo Home Speaker,Audio,South,Marcus Chen,4,100.07,400.28,UPI / Instant,Mid-Market
+ORD-10328,2025-08-14,Nimbus 5G Phone,Mobile,North,Priya Nair,2,800.04,1600.08,Corporate Invoice,SMB
+ORD-10329,2025-08-15,Zen UltraWide Monitor,Displays,West,Noah Patel,2,456.83,913.66,UPI / Instant,SMB
+ORD-10330,2025-08-15,Zen UltraWide Monitor,Displays,North,Priya Nair,3,455.43,1366.29,Wire Transfer,Direct Consumer
+ORD-10331,2025-08-16,Nimbus 5G Phone,Mobile,West,Noah Patel,2,798.52,1597.04,Corporate Invoice,Mid-Market
+ORD-10332,2025-08-16,Echo Home Speaker,Audio,West,Rohan Deshmukh,2,102.52,205.04,UPI / Instant,Mid-Market
+ORD-10333,2025-08-17,Orbit Smart Watch,Wearables,North,Priya Nair,2,257.14,514.28,Corporate Invoice,SMB
+ORD-10334,2025-08-18,Aurora Pro Laptop,Hardware,South,Marcus Chen,2,1339.03,2678.06,Corporate Invoice,SMB
+ORD-10335,2025-08-19,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,1,1376.83,1376.83,Corporate Invoice,Mid-Market
+ORD-10336,2025-08-19,Echo Home Speaker,Audio,North,Aarav Mehta,3,95.87,287.61,Wire Transfer,Direct Consumer
+ORD-10337,2025-08-20,Zen UltraWide Monitor,Displays,South,Kavya Iyer,3,465.46,1396.38,Wire Transfer,SMB
+ORD-10338,2025-08-20,Orbit Smart Watch,Wearables,North,Liam Carter,1,251.17,251.17,Credit Card,Enterprise
+ORD-10339,2025-08-21,Zen UltraWide Monitor,Displays,North,Priya Nair,3,428.90,1286.70,UPI / Instant,Mid-Market
+ORD-10340,2025-08-21,Pixel Studio Buds,Audio,East,Daniel Ross,1,142.60,142.60,Wire Transfer,SMB
+ORD-10341,2025-08-22,Aurora Pro Laptop,Hardware,South,Kavya Iyer,1,1337.94,1337.94,Wire Transfer,Mid-Market
+ORD-10342,2025-08-22,Zen UltraWide Monitor,Displays,West,Noah Patel,1,474.44,474.44,Wire Transfer,Direct Consumer
+ORD-10343,2025-08-23,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,2,439.46,878.92,Wire Transfer,Mid-Market
+ORD-10344,2025-08-23,Orbit Smart Watch,Wearables,West,Elena Brooks,3,260.78,782.34,Credit Card,Enterprise
+ORD-10345,2025-08-24,Echo Home Speaker,Audio,North,Aarav Mehta,1,93.07,93.07,Corporate Invoice,Enterprise
+ORD-10346,2025-08-24,Pixel Studio Buds,Audio,North,Liam Carter,1,155.69,155.69,Wire Transfer,Enterprise
+ORD-10347,2025-08-25,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,1,1282.84,1282.84,Wire Transfer,SMB
+ORD-10348,2025-08-26,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,447.75,447.75,UPI / Instant,SMB
+ORD-10349,2025-08-26,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,2,258.48,516.96,Corporate Invoice,SMB
+ORD-10350,2025-08-27,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,786.30,786.30,Wire Transfer,Enterprise
+ORD-10351,2025-08-28,Pixel Studio Buds,Audio,North,Liam Carter,1,149.55,149.55,Credit Card,SMB
+ORD-10352,2025-08-28,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,2,765.57,1531.14,Corporate Invoice,SMB
+ORD-10353,2025-08-29,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,3,807.59,2422.77,Corporate Invoice,Mid-Market
+ORD-10354,2025-08-29,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,426.60,426.60,Wire Transfer,SMB
+ORD-10355,2025-08-30,Echo Home Speaker,Audio,South,Marcus Chen,1,100.27,100.27,UPI / Instant,SMB
+ORD-10356,2025-08-30,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,761.87,1523.74,Corporate Invoice,SMB
+ORD-10357,2025-08-31,Echo Home Speaker,Audio,North,Priya Nair,4,94.63,378.52,Corporate Invoice,Mid-Market
+ORD-10358,2025-09-01,Pixel Studio Buds,Audio,East,Dev Kulkarni,1,141.27,141.27,Wire Transfer,Enterprise
+ORD-10359,2025-09-01,Flux USB-C Dock,Accessories,East,Hannah Kim,2,70.06,140.12,Corporate Invoice,Mid-Market
+ORD-10360,2025-09-02,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,145.60,145.60,UPI / Instant,Direct Consumer
+ORD-10361,2025-09-03,Nimbus 5G Phone,Mobile,West,Noah Patel,2,757.40,1514.80,Corporate Invoice,SMB
+ORD-10362,2025-09-04,Aurora Pro Laptop,Hardware,North,Priya Nair,1,1316.50,1316.50,Credit Card,Mid-Market
+ORD-10363,2025-09-04,Pixel Studio Buds,Audio,South,Kavya Iyer,1,142.51,142.51,Credit Card,Enterprise
+ORD-10364,2025-09-05,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,245.17,245.17,Wire Transfer,SMB
+ORD-10365,2025-09-05,Aurora Pro Laptop,Hardware,East,Hannah Kim,3,1263.46,3790.38,Credit Card,Mid-Market
+ORD-10366,2025-09-05,Flux USB-C Dock,Accessories,South,Marcus Chen,1,67.84,67.84,Corporate Invoice,Direct Consumer
+ORD-10367,2025-09-06,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,762.12,1524.24,Credit Card,Enterprise
+ORD-10368,2025-09-07,Nimbus 5G Phone,Mobile,West,Elena Brooks,4,768.22,3072.88,Credit Card,SMB
+ORD-10369,2025-09-07,Echo Home Speaker,Audio,South,Marcus Chen,1,96.01,96.01,Wire Transfer,Mid-Market
+ORD-10370,2025-09-08,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,465.40,465.40,Credit Card,Direct Consumer
+ORD-10371,2025-09-09,Zen UltraWide Monitor,Displays,North,Priya Nair,1,451.86,451.86,Credit Card,Mid-Market
+ORD-10372,2025-09-10,Pixel Studio Buds,Audio,South,Kavya Iyer,1,150.64,150.64,Corporate Invoice,Direct Consumer
+ORD-10373,2025-09-11,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,156.73,156.73,Credit Card,Mid-Market
+ORD-10374,2025-09-11,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,4,751.20,3004.80,Corporate Invoice,Direct Consumer
+ORD-10375,2025-09-12,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,1,1370.89,1370.89,UPI / Instant,SMB
+ORD-10376,2025-09-12,Aurora Pro Laptop,Hardware,East,Daniel Ross,1,1360.66,1360.66,Corporate Invoice,Direct Consumer
+ORD-10377,2025-09-13,Aurora Pro Laptop,Hardware,North,Priya Nair,1,1309.57,1309.57,Corporate Invoice,SMB
+ORD-10378,2025-09-14,Nimbus 5G Phone,Mobile,East,Hannah Kim,2,821.57,1643.14,Wire Transfer,Mid-Market
+ORD-10379,2025-09-15,Flux USB-C Dock,Accessories,North,Liam Carter,1,65.73,65.73,Corporate Invoice,Mid-Market
+ORD-10380,2025-09-16,Orbit Smart Watch,Wearables,East,Dev Kulkarni,1,247.90,247.90,Credit Card,Enterprise
+ORD-10381,2025-09-17,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,831.21,831.21,Wire Transfer,Enterprise
+ORD-10382,2025-09-17,Pixel Studio Buds,Audio,East,Hannah Kim,2,152.17,304.34,Wire Transfer,Direct Consumer
+ORD-10383,2025-09-18,Flux USB-C Dock,Accessories,East,Daniel Ross,3,66.93,200.79,Corporate Invoice,Enterprise
+ORD-10384,2025-09-19,Aurora Pro Laptop,Hardware,North,Aarav Mehta,1,1349.45,1349.45,Wire Transfer,SMB
+ORD-10385,2025-09-19,Flux USB-C Dock,Accessories,North,Liam Carter,1,71.59,71.59,Credit Card,Direct Consumer
+ORD-10386,2025-09-19,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,832.30,832.30,Wire Transfer,Enterprise
+ORD-10387,2025-09-20,Aurora Pro Laptop,Hardware,East,Hannah Kim,3,1282.63,3847.89,Credit Card,Mid-Market
+ORD-10388,2025-09-20,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,446.09,446.09,UPI / Instant,Enterprise
+ORD-10389,2025-09-20,Orbit Smart Watch,Wearables,North,Priya Nair,2,260.44,520.88,Corporate Invoice,Enterprise
+ORD-10390,2025-09-21,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1376.02,1376.02,Credit Card,Direct Consumer
+ORD-10391,2025-09-22,Zen UltraWide Monitor,Displays,West,Elena Brooks,1,452.54,452.54,Wire Transfer,Mid-Market
+ORD-10392,2025-09-22,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,828.79,828.79,Wire Transfer,Enterprise
+ORD-10393,2025-09-23,Orbit Smart Watch,Wearables,South,Kavya Iyer,5,237.05,1185.25,UPI / Instant,Mid-Market
+ORD-10394,2025-09-23,Echo Home Speaker,Audio,East,Dev Kulkarni,3,104.32,312.96,Corporate Invoice,Mid-Market
+ORD-10395,2025-09-24,Echo Home Speaker,Audio,North,Liam Carter,1,101.83,101.83,Wire Transfer,Direct Consumer
+ORD-10396,2025-09-24,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,2,1308.84,2617.68,UPI / Instant,Direct Consumer
+ORD-10397,2025-09-25,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,2,65.61,131.22,UPI / Instant,SMB
+ORD-10398,2025-09-25,Aurora Pro Laptop,Hardware,West,Elena Brooks,4,1252.46,5009.84,UPI / Instant,Mid-Market
+ORD-10399,2025-09-26,Pixel Studio Buds,Audio,East,Dev Kulkarni,1,150.55,150.55,UPI / Instant,SMB
+ORD-10400,2025-09-27,Echo Home Speaker,Audio,East,Hannah Kim,2,100.93,201.86,Credit Card,Mid-Market
+ORD-10401,2025-09-27,Nimbus 5G Phone,Mobile,East,Daniel Ross,4,826.98,3307.92,Corporate Invoice,SMB
+ORD-10402,2025-09-27,Nimbus 5G Phone,Mobile,East,Daniel Ross,4,809.90,3239.60,Wire Transfer,Mid-Market
+ORD-10403,2025-09-28,Nimbus 5G Phone,Mobile,North,Liam Carter,1,768.10,768.10,Credit Card,Direct Consumer
+ORD-10404,2025-09-28,Flux USB-C Dock,Accessories,West,Noah Patel,1,69.85,69.85,UPI / Instant,SMB
+ORD-10405,2025-09-29,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,474.99,474.99,UPI / Instant,SMB
+ORD-10406,2025-09-30,Echo Home Speaker,Audio,South,Sofia Alvarez,4,98.37,393.48,Wire Transfer,Enterprise
+ORD-10407,2025-09-30,Pixel Studio Buds,Audio,West,Rohan Deshmukh,2,140.92,281.84,Corporate Invoice,SMB
+ORD-10408,2025-10-01,Echo Home Speaker,Audio,West,Elena Brooks,1,97.52,97.52,Corporate Invoice,SMB
+ORD-10409,2025-10-01,Orbit Smart Watch,Wearables,South,Kavya Iyer,1,236.26,236.26,Credit Card,Mid-Market
+ORD-10410,2025-10-01,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,1,836.19,836.19,UPI / Instant,SMB
+ORD-10411,2025-10-02,Echo Home Speaker,Audio,North,Liam Carter,5,103.67,518.35,Credit Card,Mid-Market
+ORD-10412,2025-10-02,Pixel Studio Buds,Audio,South,Marcus Chen,1,141.87,141.87,UPI / Instant,Direct Consumer
+ORD-10413,2025-10-03,Orbit Smart Watch,Wearables,East,Daniel Ross,1,242.47,242.47,UPI / Instant,Enterprise
+ORD-10414,2025-10-03,Zen UltraWide Monitor,Displays,West,Elena Brooks,1,441.50,441.50,Corporate Invoice,Enterprise
+ORD-10415,2025-10-03,Echo Home Speaker,Audio,South,Marcus Chen,1,93.37,93.37,UPI / Instant,SMB
+ORD-10416,2025-10-04,Zen UltraWide Monitor,Displays,North,Priya Nair,1,470.28,470.28,Wire Transfer,Enterprise
+ORD-10417,2025-10-04,Orbit Smart Watch,Wearables,North,Priya Nair,1,247.38,247.38,Wire Transfer,Mid-Market
+ORD-10418,2025-10-04,Nimbus 5G Phone,Mobile,East,Daniel Ross,1,823.18,823.18,Credit Card,Enterprise
+ORD-10419,2025-10-04,Nimbus 5G Phone,Mobile,West,Noah Patel,1,756.91,756.91,Corporate Invoice,Direct Consumer
+ORD-10420,2025-10-05,Orbit Smart Watch,Wearables,East,Hannah Kim,2,241.10,482.20,Wire Transfer,Enterprise
+ORD-10421,2025-10-05,Echo Home Speaker,Audio,South,Sofia Alvarez,2,99.20,198.40,UPI / Instant,Enterprise
+ORD-10422,2025-10-06,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,3,763.16,2289.48,Corporate Invoice,Enterprise
+ORD-10423,2025-10-06,Pixel Studio Buds,Audio,North,Liam Carter,1,150.70,150.70,Wire Transfer,Direct Consumer
+ORD-10424,2025-10-06,Echo Home Speaker,Audio,North,Priya Nair,2,99.62,199.24,Wire Transfer,SMB
+ORD-10425,2025-10-07,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,2,1286.47,2572.94,Corporate Invoice,Enterprise
+ORD-10426,2025-10-07,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,4,250.87,1003.48,Credit Card,SMB
+ORD-10427,2025-10-07,Echo Home Speaker,Audio,East,Hannah Kim,1,100.84,100.84,Corporate Invoice,Enterprise
+ORD-10428,2025-10-08,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,789.01,789.01,Wire Transfer,SMB
+ORD-10429,2025-10-08,Aurora Pro Laptop,Hardware,West,Elena Brooks,4,1224.21,4896.84,Wire Transfer,Mid-Market
+ORD-10430,2025-10-09,Echo Home Speaker,Audio,South,Kavya Iyer,1,104.63,104.63,Corporate Invoice,SMB
+ORD-10431,2025-10-09,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,769.08,1538.16,UPI / Instant,Direct Consumer
+ORD-10432,2025-10-09,Zen UltraWide Monitor,Displays,West,Noah Patel,3,466.30,1398.90,UPI / Instant,Enterprise
+ORD-10433,2025-10-10,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,3,423.62,1270.86,UPI / Instant,Direct Consumer
+ORD-10434,2025-10-10,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,839.08,839.08,UPI / Instant,Mid-Market
+ORD-10435,2025-10-10,Echo Home Speaker,Audio,West,Noah Patel,4,101.15,404.60,UPI / Instant,Mid-Market
+ORD-10436,2025-10-11,Nimbus 5G Phone,Mobile,East,Daniel Ross,2,784.07,1568.14,Wire Transfer,SMB
+ORD-10437,2025-10-11,Pixel Studio Buds,Audio,North,Priya Nair,1,155.33,155.33,UPI / Instant,Direct Consumer
+ORD-10438,2025-10-11,Pixel Studio Buds,Audio,South,Marcus Chen,2,149.24,298.48,Credit Card,Mid-Market
+ORD-10439,2025-10-12,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,828.25,828.25,Wire Transfer,SMB
+ORD-10440,2025-10-12,Pixel Studio Buds,Audio,North,Priya Nair,3,148.27,444.81,UPI / Instant,Mid-Market
+ORD-10441,2025-10-13,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,104.93,104.93,Wire Transfer,SMB
+ORD-10442,2025-10-13,Orbit Smart Watch,Wearables,North,Liam Carter,1,235.97,235.97,Wire Transfer,SMB
+ORD-10443,2025-10-13,Echo Home Speaker,Audio,North,Liam Carter,4,100.80,403.20,UPI / Instant,Enterprise
+ORD-10444,2025-10-14,Echo Home Speaker,Audio,South,Sofia Alvarez,1,96.86,96.86,UPI / Instant,SMB
+ORD-10445,2025-10-14,Pixel Studio Buds,Audio,East,Hannah Kim,4,147.29,589.16,Credit Card,SMB
+ORD-10446,2025-10-14,Flux USB-C Dock,Accessories,South,Marcus Chen,2,66.70,133.40,Corporate Invoice,Direct Consumer
+ORD-10447,2025-10-15,Orbit Smart Watch,Wearables,East,Daniel Ross,3,239.47,718.41,Credit Card,Mid-Market
+ORD-10448,2025-10-15,Pixel Studio Buds,Audio,South,Sofia Alvarez,3,143.33,429.99,Wire Transfer,SMB
+ORD-10449,2025-10-15,Nimbus 5G Phone,Mobile,North,Priya Nair,1,836.09,836.09,Wire Transfer,Mid-Market
+ORD-10450,2025-10-16,Echo Home Speaker,Audio,West,Noah Patel,2,104.28,208.56,Credit Card,Mid-Market
+ORD-10451,2025-10-16,Nimbus 5G Phone,Mobile,North,Liam Carter,1,779.67,779.67,Credit Card,Direct Consumer
+ORD-10452,2025-10-17,Flux USB-C Dock,Accessories,West,Noah Patel,4,73.03,292.12,UPI / Instant,Mid-Market
+ORD-10453,2025-10-17,Pixel Studio Buds,Audio,South,Marcus Chen,1,157.70,157.70,Wire Transfer,SMB
+ORD-10454,2025-10-18,Nimbus 5G Phone,Mobile,South,Kavya Iyer,2,766.25,1532.50,Credit Card,Enterprise
+ORD-10455,2025-10-18,Zen UltraWide Monitor,Displays,West,Elena Brooks,5,442.71,2213.55,Credit Card,SMB
+ORD-10456,2025-10-19,Flux USB-C Dock,Accessories,East,Daniel Ross,1,70.46,70.46,UPI / Instant,Mid-Market
+ORD-10457,2025-10-19,Echo Home Speaker,Audio,North,Aarav Mehta,1,100.05,100.05,UPI / Instant,Enterprise
+ORD-10458,2025-10-19,Aurora Pro Laptop,Hardware,East,Hannah Kim,2,1314.02,2628.04,Wire Transfer,Mid-Market
+ORD-10459,2025-10-20,Aurora Pro Laptop,Hardware,East,Hannah Kim,1,1250.43,1250.43,Corporate Invoice,Enterprise
+ORD-10460,2025-10-20,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,2,807.60,1615.20,UPI / Instant,Enterprise
+ORD-10461,2025-10-20,Pixel Studio Buds,Audio,South,Marcus Chen,3,144.63,433.89,Credit Card,SMB
+ORD-10462,2025-10-21,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,2,1286.03,2572.06,Corporate Invoice,Enterprise
+ORD-10463,2025-10-21,Nimbus 5G Phone,Mobile,South,Kavya Iyer,2,811.49,1622.98,Wire Transfer,Mid-Market
+ORD-10464,2025-10-22,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,258.88,258.88,Credit Card,SMB
+ORD-10465,2025-10-22,Orbit Smart Watch,Wearables,North,Aarav Mehta,2,252.26,504.52,Wire Transfer,Direct Consumer
+ORD-10466,2025-10-23,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,448.80,448.80,UPI / Instant,SMB
+ORD-10467,2025-10-23,Zen UltraWide Monitor,Displays,North,Aarav Mehta,2,470.92,941.84,Corporate Invoice,Enterprise
+ORD-10468,2025-10-23,Aurora Pro Laptop,Hardware,West,Noah Patel,2,1362.10,2724.20,UPI / Instant,Mid-Market
+ORD-10469,2025-10-24,Nimbus 5G Phone,Mobile,North,Aarav Mehta,3,832.77,2498.31,Wire Transfer,Direct Consumer
+ORD-10470,2025-10-24,Nimbus 5G Phone,Mobile,South,Kavya Iyer,3,836.42,2509.26,Credit Card,Direct Consumer
+ORD-10471,2025-10-24,Pixel Studio Buds,Audio,North,Priya Nair,4,157.14,628.56,Wire Transfer,Direct Consumer
+ORD-10472,2025-10-24,Aurora Pro Laptop,Hardware,South,Kavya Iyer,1,1283.45,1283.45,Corporate Invoice,Mid-Market
+ORD-10473,2025-10-25,Echo Home Speaker,Audio,South,Sofia Alvarez,4,95.04,380.16,UPI / Instant,SMB
+ORD-10474,2025-10-25,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,1,1363.10,1363.10,Corporate Invoice,Direct Consumer
+ORD-10475,2025-10-25,Pixel Studio Buds,Audio,North,Priya Nair,3,150.99,452.97,UPI / Instant,Mid-Market
+ORD-10476,2025-10-26,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,96.79,96.79,UPI / Instant,Direct Consumer
+ORD-10477,2025-10-26,Pixel Studio Buds,Audio,West,Noah Patel,2,151.11,302.22,Corporate Invoice,SMB
+ORD-10478,2025-10-27,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,830.30,830.30,Credit Card,Enterprise
+ORD-10479,2025-10-27,Flux USB-C Dock,Accessories,West,Elena Brooks,3,72.06,216.18,Credit Card,SMB
+ORD-10480,2025-10-28,Nimbus 5G Phone,Mobile,North,Liam Carter,1,812.74,812.74,Corporate Invoice,Direct Consumer
+ORD-10481,2025-10-28,Aurora Pro Laptop,Hardware,West,Noah Patel,1,1354.59,1354.59,Corporate Invoice,Mid-Market
+ORD-10482,2025-10-29,Pixel Studio Buds,Audio,North,Priya Nair,1,150.02,150.02,Credit Card,Direct Consumer
+ORD-10483,2025-10-29,Pixel Studio Buds,Audio,East,Daniel Ross,1,149.15,149.15,UPI / Instant,SMB
+ORD-10484,2025-10-29,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,3,467.55,1402.65,Wire Transfer,SMB
+ORD-10485,2025-10-30,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,1,427.31,427.31,UPI / Instant,Enterprise
+ORD-10486,2025-10-30,Zen UltraWide Monitor,Displays,South,Marcus Chen,2,442.21,884.42,Credit Card,Enterprise
+ORD-10487,2025-10-30,Nimbus 5G Phone,Mobile,North,Liam Carter,3,790.30,2370.90,Wire Transfer,SMB
+ORD-10488,2025-10-31,Flux USB-C Dock,Accessories,West,Elena Brooks,3,66.44,199.32,Wire Transfer,Enterprise
+ORD-10489,2025-10-31,Zen UltraWide Monitor,Displays,East,Daniel Ross,2,463.66,927.32,Corporate Invoice,Mid-Market
+ORD-10490,2025-11-01,Orbit Smart Watch,Wearables,East,Dev Kulkarni,2,235.51,471.02,Corporate Invoice,Direct Consumer
+ORD-10491,2025-11-01,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,2,431.42,862.84,UPI / Instant,Enterprise
+ORD-10492,2025-11-01,Pixel Studio Buds,Audio,South,Marcus Chen,2,146.94,293.88,UPI / Instant,Mid-Market
+ORD-10493,2025-11-02,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,1,69.85,69.85,Wire Transfer,Direct Consumer
+ORD-10494,2025-11-02,Orbit Smart Watch,Wearables,North,Liam Carter,4,252.96,1011.84,UPI / Instant,Enterprise
+ORD-10495,2025-11-02,Pixel Studio Buds,Audio,South,Sofia Alvarez,1,152.76,152.76,UPI / Instant,SMB
+ORD-10496,2025-11-03,Nimbus 5G Phone,Mobile,North,Priya Nair,2,806.94,1613.88,Corporate Invoice,SMB
+ORD-10497,2025-11-03,Echo Home Speaker,Audio,West,Elena Brooks,3,99.27,297.81,Credit Card,Mid-Market
+ORD-10498,2025-11-03,Aurora Pro Laptop,Hardware,North,Priya Nair,3,1246.15,3738.45,Wire Transfer,SMB
+ORD-10499,2025-11-04,Aurora Pro Laptop,Hardware,South,Kavya Iyer,3,1226.10,3678.30,Corporate Invoice,Enterprise
+ORD-10500,2025-11-04,Echo Home Speaker,Audio,South,Kavya Iyer,3,99.73,299.19,UPI / Instant,SMB
+ORD-10501,2025-11-05,Pixel Studio Buds,Audio,South,Kavya Iyer,4,146.99,587.96,Wire Transfer,Direct Consumer
+ORD-10502,2025-11-05,Aurora Pro Laptop,Hardware,South,Kavya Iyer,2,1342.79,2685.58,Corporate Invoice,Direct Consumer
+ORD-10503,2025-11-05,Echo Home Speaker,Audio,South,Sofia Alvarez,1,100.05,100.05,UPI / Instant,SMB
+ORD-10504,2025-11-06,Nimbus 5G Phone,Mobile,North,Liam Carter,1,843.34,843.34,Credit Card,Mid-Market
+ORD-10505,2025-11-06,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,467.64,467.64,Credit Card,Mid-Market
+ORD-10506,2025-11-06,Pixel Studio Buds,Audio,North,Aarav Mehta,4,150.73,602.92,Wire Transfer,Mid-Market
+ORD-10507,2025-11-07,Zen UltraWide Monitor,Displays,South,Marcus Chen,2,473.62,947.24,Credit Card,SMB
+ORD-10508,2025-11-07,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,772.27,772.27,UPI / Instant,SMB
+ORD-10509,2025-11-07,Nimbus 5G Phone,Mobile,North,Liam Carter,2,846.62,1693.24,Credit Card,Enterprise
+ORD-10510,2025-11-08,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,754.88,754.88,Wire Transfer,Mid-Market
+ORD-10511,2025-11-08,Pixel Studio Buds,Audio,North,Priya Nair,2,145.12,290.24,Wire Transfer,SMB
+ORD-10512,2025-11-08,Orbit Smart Watch,Wearables,West,Elena Brooks,4,239.81,959.24,Credit Card,Direct Consumer
+ORD-10513,2025-11-09,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,2,66.61,133.22,UPI / Instant,Direct Consumer
+ORD-10514,2025-11-09,Zen UltraWide Monitor,Displays,North,Liam Carter,3,469.40,1408.20,Corporate Invoice,SMB
+ORD-10515,2025-11-10,Pixel Studio Buds,Audio,North,Priya Nair,2,140.74,281.48,Credit Card,Enterprise
+ORD-10516,2025-11-10,Pixel Studio Buds,Audio,West,Noah Patel,3,156.35,469.05,Corporate Invoice,Mid-Market
+ORD-10517,2025-11-10,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,1,237.59,237.59,Credit Card,SMB
+ORD-10518,2025-11-11,Pixel Studio Buds,Audio,West,Noah Patel,3,146.46,439.38,Credit Card,Mid-Market
+ORD-10519,2025-11-11,Pixel Studio Buds,Audio,South,Marcus Chen,3,147.89,443.67,Corporate Invoice,Direct Consumer
+ORD-10520,2025-11-11,Aurora Pro Laptop,Hardware,North,Aarav Mehta,1,1282.01,1282.01,Wire Transfer,Direct Consumer
+ORD-10521,2025-11-12,Pixel Studio Buds,Audio,East,Daniel Ross,2,157.18,314.36,Credit Card,SMB
+ORD-10522,2025-11-12,Orbit Smart Watch,Wearables,North,Aarav Mehta,2,245.84,491.68,Credit Card,Mid-Market
+ORD-10523,2025-11-13,Echo Home Speaker,Audio,West,Elena Brooks,4,103.18,412.72,UPI / Instant,Enterprise
+ORD-10524,2025-11-13,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,1,815.39,815.39,Credit Card,Direct Consumer
+ORD-10525,2025-11-13,Flux USB-C Dock,Accessories,East,Hannah Kim,2,65.47,130.94,Credit Card,Mid-Market
+ORD-10526,2025-11-14,Orbit Smart Watch,Wearables,East,Hannah Kim,1,253.65,253.65,Credit Card,Mid-Market
+ORD-10527,2025-11-14,Aurora Pro Laptop,Hardware,North,Priya Nair,1,1317.14,1317.14,Wire Transfer,SMB
+ORD-10528,2025-11-15,Orbit Smart Watch,Wearables,South,Marcus Chen,1,243.42,243.42,UPI / Instant,SMB
+ORD-10529,2025-11-15,Pixel Studio Buds,Audio,North,Priya Nair,1,153.17,153.17,Corporate Invoice,Mid-Market
+ORD-10530,2025-11-16,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,2,758.92,1517.84,Wire Transfer,Direct Consumer
+ORD-10531,2025-11-16,Nimbus 5G Phone,Mobile,West,Elena Brooks,2,811.14,1622.28,Credit Card,Direct Consumer
+ORD-10532,2025-11-17,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,251.69,251.69,Credit Card,SMB
+ORD-10533,2025-11-17,Orbit Smart Watch,Wearables,East,Hannah Kim,2,238.50,477.00,Corporate Invoice,Mid-Market
+ORD-10534,2025-11-17,Pixel Studio Buds,Audio,South,Marcus Chen,1,149.02,149.02,Credit Card,Mid-Market
+ORD-10535,2025-11-18,Pixel Studio Buds,Audio,East,Daniel Ross,2,153.60,307.20,UPI / Instant,Mid-Market
+ORD-10536,2025-11-18,Nimbus 5G Phone,Mobile,East,Daniel Ross,3,765.08,2295.24,Corporate Invoice,Direct Consumer
+ORD-10537,2025-11-19,Pixel Studio Buds,Audio,North,Priya Nair,1,140.83,140.83,UPI / Instant,SMB
+ORD-10538,2025-11-19,Pixel Studio Buds,Audio,West,Elena Brooks,4,140.77,563.08,Wire Transfer,Enterprise
+ORD-10539,2025-11-20,Orbit Smart Watch,Wearables,North,Liam Carter,1,250.33,250.33,UPI / Instant,Mid-Market
+ORD-10540,2025-11-20,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,2,442.34,884.68,UPI / Instant,SMB
+ORD-10541,2025-11-20,Zen UltraWide Monitor,Displays,East,Hannah Kim,3,469.86,1409.58,Credit Card,SMB
+ORD-10542,2025-11-21,Nimbus 5G Phone,Mobile,North,Liam Carter,1,765.47,765.47,UPI / Instant,Mid-Market
+ORD-10543,2025-11-21,Pixel Studio Buds,Audio,North,Aarav Mehta,1,145.96,145.96,Credit Card,Mid-Market
+ORD-10544,2025-11-22,Nimbus 5G Phone,Mobile,North,Priya Nair,1,755.20,755.20,UPI / Instant,Enterprise
+ORD-10545,2025-11-22,Orbit Smart Watch,Wearables,East,Dev Kulkarni,1,241.78,241.78,UPI / Instant,SMB
+ORD-10546,2025-11-22,Zen UltraWide Monitor,Displays,East,Daniel Ross,1,460.83,460.83,Wire Transfer,Direct Consumer
+ORD-10547,2025-11-23,Orbit Smart Watch,Wearables,West,Elena Brooks,1,258.87,258.87,UPI / Instant,SMB
+ORD-10548,2025-11-23,Echo Home Speaker,Audio,North,Liam Carter,2,95.05,190.10,Wire Transfer,Direct Consumer
+ORD-10549,2025-11-24,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,1,1252.60,1252.60,Corporate Invoice,Direct Consumer
+ORD-10550,2025-11-24,Orbit Smart Watch,Wearables,North,Liam Carter,2,260.29,520.58,Credit Card,Enterprise
+ORD-10551,2025-11-24,Pixel Studio Buds,Audio,East,Daniel Ross,3,156.10,468.30,Corporate Invoice,SMB
+ORD-10552,2025-11-25,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,4,1296.21,5184.84,Corporate Invoice,Mid-Market
+ORD-10553,2025-11-25,Pixel Studio Buds,Audio,East,Daniel Ross,2,147.67,295.34,Wire Transfer,Mid-Market
+ORD-10554,2025-11-26,Echo Home Speaker,Audio,North,Liam Carter,1,95.31,95.31,Credit Card,SMB
+ORD-10555,2025-11-26,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1346.43,1346.43,Corporate Invoice,Mid-Market
+ORD-10556,2025-11-27,Pixel Studio Buds,Audio,North,Liam Carter,1,146.60,146.60,Wire Transfer,Direct Consumer
+ORD-10557,2025-11-27,Zen UltraWide Monitor,Displays,North,Liam Carter,3,448.06,1344.18,Wire Transfer,SMB
+ORD-10558,2025-11-28,Flux USB-C Dock,Accessories,West,Noah Patel,2,71.94,143.88,Credit Card,SMB
+ORD-10559,2025-11-28,Zen UltraWide Monitor,Displays,South,Kavya Iyer,4,443.64,1774.56,Wire Transfer,Direct Consumer
+ORD-10560,2025-11-28,Orbit Smart Watch,Wearables,South,Kavya Iyer,4,234.22,936.88,Credit Card,Direct Consumer
+ORD-10561,2025-11-28,Zen UltraWide Monitor,Displays,South,Kavya Iyer,2,442.04,884.08,Credit Card,SMB
+ORD-10562,2025-11-28,Flux USB-C Dock,Accessories,West,Noah Patel,5,72.84,364.20,Credit Card,Direct Consumer
+ORD-10563,2025-11-28,Echo Home Speaker,Audio,South,Marcus Chen,4,104.12,416.48,Wire Transfer,Enterprise
+ORD-10564,2025-11-28,Pixel Studio Buds,Audio,West,Noah Patel,2,152.11,304.22,Wire Transfer,Mid-Market
+ORD-10565,2025-11-28,Aurora Pro Laptop,Hardware,North,Priya Nair,5,1325.45,6627.25,Corporate Invoice,SMB
+ORD-10566,2025-11-28,Orbit Smart Watch,Wearables,South,Kavya Iyer,7,242.56,1697.92,Wire Transfer,Mid-Market
+ORD-10567,2025-11-28,Echo Home Speaker,Audio,North,Aarav Mehta,3,99.89,299.67,Wire Transfer,Enterprise
+ORD-10568,2025-11-28,Orbit Smart Watch,Wearables,West,Noah Patel,2,258.05,516.10,Wire Transfer,Direct Consumer
+ORD-10569,2025-11-28,Echo Home Speaker,Audio,West,Noah Patel,3,99.75,299.25,UPI / Instant,SMB
+ORD-10570,2025-11-28,Flux USB-C Dock,Accessories,West,Elena Brooks,5,68.85,344.25,Wire Transfer,Enterprise
+ORD-10571,2025-11-29,Flux USB-C Dock,Accessories,South,Kavya Iyer,3,68.27,204.81,Wire Transfer,SMB
+ORD-10572,2025-11-29,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,1,1283.25,1283.25,Wire Transfer,Enterprise
+ORD-10573,2025-11-29,Flux USB-C Dock,Accessories,West,Elena Brooks,1,69.61,69.61,UPI / Instant,Direct Consumer
+ORD-10574,2025-11-30,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,95.94,95.94,Wire Transfer,Enterprise
+ORD-10575,2025-11-30,Nimbus 5G Phone,Mobile,North,Liam Carter,1,825.74,825.74,Credit Card,Direct Consumer
+ORD-10576,2025-11-30,Pixel Studio Buds,Audio,South,Sofia Alvarez,1,155.38,155.38,Credit Card,Direct Consumer
+ORD-10577,2025-12-01,Nimbus 5G Phone,Mobile,East,Daniel Ross,3,798.12,2394.36,Wire Transfer,Mid-Market
+ORD-10578,2025-12-01,Pixel Studio Buds,Audio,North,Liam Carter,3,148.61,445.83,Credit Card,SMB
+ORD-10579,2025-12-02,Pixel Studio Buds,Audio,North,Aarav Mehta,2,148.29,296.58,Credit Card,Enterprise
+ORD-10580,2025-12-02,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,833.69,833.69,UPI / Instant,SMB
+ORD-10581,2025-12-03,Zen UltraWide Monitor,Displays,South,Marcus Chen,1,444.90,444.90,Corporate Invoice,SMB
+ORD-10582,2025-12-03,Zen UltraWide Monitor,Displays,East,Hannah Kim,1,452.85,452.85,UPI / Instant,Direct Consumer
+ORD-10583,2025-12-04,Pixel Studio Buds,Audio,West,Elena Brooks,1,154.36,154.36,UPI / Instant,Mid-Market
+ORD-10584,2025-12-04,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,5,1353.46,6767.30,Wire Transfer,SMB
+ORD-10585,2025-12-04,Nimbus 5G Phone,Mobile,West,Noah Patel,1,760.55,760.55,UPI / Instant,Enterprise
+ORD-10586,2025-12-05,Zen UltraWide Monitor,Displays,South,Marcus Chen,3,436.06,1308.18,Wire Transfer,SMB
+ORD-10587,2025-12-05,Flux USB-C Dock,Accessories,North,Aarav Mehta,1,67.77,67.77,UPI / Instant,SMB
+ORD-10588,2025-12-05,Pixel Studio Buds,Audio,West,Elena Brooks,1,152.10,152.10,Corporate Invoice,SMB
+ORD-10589,2025-12-06,Aurora Pro Laptop,Hardware,South,Marcus Chen,2,1243.64,2487.28,UPI / Instant,SMB
+ORD-10590,2025-12-06,Flux USB-C Dock,Accessories,West,Noah Patel,2,71.89,143.78,Credit Card,Enterprise
+ORD-10591,2025-12-06,Nimbus 5G Phone,Mobile,North,Liam Carter,1,776.71,776.71,Corporate Invoice,Mid-Market
+ORD-10592,2025-12-07,Echo Home Speaker,Audio,West,Noah Patel,2,98.41,196.82,UPI / Instant,Enterprise
+ORD-10593,2025-12-07,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,1,1337.02,1337.02,Credit Card,Enterprise
+ORD-10594,2025-12-08,Aurora Pro Laptop,Hardware,East,Hannah Kim,2,1225.17,2450.34,Corporate Invoice,SMB
+ORD-10595,2025-12-08,Flux USB-C Dock,Accessories,North,Liam Carter,1,70.28,70.28,Corporate Invoice,Mid-Market
+ORD-10596,2025-12-09,Nimbus 5G Phone,Mobile,South,Kavya Iyer,2,767.42,1534.84,Credit Card,SMB
+ORD-10597,2025-12-09,Echo Home Speaker,Audio,West,Elena Brooks,1,103.41,103.41,Wire Transfer,SMB
+ORD-10598,2025-12-10,Flux USB-C Dock,Accessories,West,Noah Patel,2,70.09,140.18,Corporate Invoice,SMB
+ORD-10599,2025-12-10,Orbit Smart Watch,Wearables,North,Priya Nair,2,240.85,481.70,Credit Card,Mid-Market
+ORD-10600,2025-12-11,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,823.77,1647.54,UPI / Instant,Mid-Market
+ORD-10601,2025-12-11,Zen UltraWide Monitor,Displays,North,Priya Nair,4,447.76,1791.04,Credit Card,SMB
+ORD-10602,2025-12-12,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,246.36,246.36,Corporate Invoice,Mid-Market
+ORD-10603,2025-12-12,Nimbus 5G Phone,Mobile,South,Marcus Chen,3,772.21,2316.63,Credit Card,Mid-Market
+ORD-10604,2025-12-12,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,3,816.70,2450.10,Wire Transfer,SMB
+ORD-10605,2025-12-13,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,778.83,778.83,Corporate Invoice,SMB
+ORD-10606,2025-12-13,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,765.65,765.65,Credit Card,Enterprise
+ORD-10607,2025-12-13,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1222.34,1222.34,Credit Card,Enterprise
+ORD-10608,2025-12-14,Nimbus 5G Phone,Mobile,North,Priya Nair,5,795.52,3977.60,Credit Card,Mid-Market
+ORD-10609,2025-12-14,Echo Home Speaker,Audio,East,Dev Kulkarni,1,97.72,97.72,Corporate Invoice,Enterprise
+ORD-10610,2025-12-15,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,1,824.71,824.71,UPI / Instant,Mid-Market
+ORD-10611,2025-12-15,Flux USB-C Dock,Accessories,North,Aarav Mehta,1,70.95,70.95,Credit Card,SMB
+ORD-10612,2025-12-15,Flux USB-C Dock,Accessories,West,Noah Patel,5,72.61,363.05,UPI / Instant,SMB
+ORD-10613,2025-12-16,Flux USB-C Dock,Accessories,West,Elena Brooks,2,67.33,134.66,Wire Transfer,Direct Consumer
+ORD-10614,2025-12-16,Echo Home Speaker,Audio,North,Aarav Mehta,1,98.22,98.22,Credit Card,Enterprise
+ORD-10615,2025-12-17,Aurora Pro Laptop,Hardware,South,Kavya Iyer,5,1311.64,6558.20,Corporate Invoice,SMB
+ORD-10616,2025-12-17,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,759.82,759.82,Wire Transfer,Direct Consumer
+ORD-10617,2025-12-18,Orbit Smart Watch,Wearables,North,Liam Carter,1,250.09,250.09,Credit Card,Enterprise
+ORD-10618,2025-12-18,Nimbus 5G Phone,Mobile,East,Daniel Ross,3,828.29,2484.87,Corporate Invoice,SMB
+ORD-10619,2025-12-18,Aurora Pro Laptop,Hardware,West,Noah Patel,1,1361.14,1361.14,Corporate Invoice,SMB
+ORD-10620,2025-12-19,Orbit Smart Watch,Wearables,West,Noah Patel,1,244.45,244.45,Corporate Invoice,Mid-Market
+ORD-10621,2025-12-19,Echo Home Speaker,Audio,East,Daniel Ross,1,99.37,99.37,Corporate Invoice,Mid-Market
+ORD-10622,2025-12-19,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,3,799.57,2398.71,UPI / Instant,Direct Consumer
+ORD-10623,2025-12-20,Zen UltraWide Monitor,Displays,South,Marcus Chen,2,457.53,915.06,Corporate Invoice,Enterprise
+ORD-10624,2025-12-20,Pixel Studio Buds,Audio,South,Kavya Iyer,2,145.83,291.66,Wire Transfer,Enterprise
+ORD-10625,2025-12-20,Orbit Smart Watch,Wearables,North,Aarav Mehta,1,234.99,234.99,Credit Card,Mid-Market
+ORD-10626,2025-12-21,Orbit Smart Watch,Wearables,East,Daniel Ross,2,252.70,505.40,Wire Transfer,Enterprise
+ORD-10627,2025-12-21,Nimbus 5G Phone,Mobile,South,Kavya Iyer,4,771.07,3084.28,Corporate Invoice,Direct Consumer
+ORD-10628,2025-12-22,Zen UltraWide Monitor,Displays,South,Marcus Chen,2,472.61,945.22,Corporate Invoice,Direct Consumer
+ORD-10629,2025-12-22,Pixel Studio Buds,Audio,North,Liam Carter,1,140.79,140.79,Credit Card,Direct Consumer
+ORD-10630,2025-12-22,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1334.10,1334.10,Corporate Invoice,Enterprise
+ORD-10631,2025-12-23,Nimbus 5G Phone,Mobile,South,Kavya Iyer,2,804.57,1609.14,Credit Card,SMB
+ORD-10632,2025-12-23,Orbit Smart Watch,Wearables,South,Sofia Alvarez,2,260.44,520.88,UPI / Instant,SMB
+ORD-10633,2025-12-24,Orbit Smart Watch,Wearables,South,Sofia Alvarez,5,247.30,1236.50,Wire Transfer,Direct Consumer
+ORD-10634,2025-12-24,Orbit Smart Watch,Wearables,East,Hannah Kim,1,252.98,252.98,Wire Transfer,SMB
+ORD-10635,2025-12-25,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,843.26,843.26,Corporate Invoice,Direct Consumer
+ORD-10636,2025-12-25,Aurora Pro Laptop,Hardware,North,Priya Nair,2,1301.74,2603.48,Wire Transfer,Enterprise
+ORD-10637,2025-12-25,Flux USB-C Dock,Accessories,North,Priya Nair,1,71.67,71.67,Wire Transfer,Direct Consumer
+ORD-10638,2025-12-26,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,1,244.69,244.69,UPI / Instant,Mid-Market
+ORD-10639,2025-12-26,Echo Home Speaker,Audio,North,Priya Nair,3,94.15,282.45,Corporate Invoice,SMB
+ORD-10640,2025-12-26,Nimbus 5G Phone,Mobile,North,Priya Nair,3,767.64,2302.92,Credit Card,SMB
+ORD-10641,2025-12-27,Pixel Studio Buds,Audio,West,Rohan Deshmukh,3,156.54,469.62,Wire Transfer,Mid-Market
+ORD-10642,2025-12-27,Echo Home Speaker,Audio,West,Rohan Deshmukh,3,95.75,287.25,Credit Card,SMB
+ORD-10643,2025-12-27,Orbit Smart Watch,Wearables,North,Liam Carter,1,250.19,250.19,UPI / Instant,Mid-Market
+ORD-10644,2025-12-28,Nimbus 5G Phone,Mobile,South,Marcus Chen,5,823.24,4116.20,Credit Card,Mid-Market
+ORD-10645,2025-12-28,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,1,796.68,796.68,Credit Card,SMB
+ORD-10646,2025-12-28,Nimbus 5G Phone,Mobile,West,Elena Brooks,3,763.56,2290.68,UPI / Instant,Mid-Market
+ORD-10647,2025-12-29,Zen UltraWide Monitor,Displays,West,Noah Patel,2,461.70,923.40,UPI / Instant,Mid-Market
+ORD-10648,2025-12-29,Nimbus 5G Phone,Mobile,West,Noah Patel,4,759.65,3038.60,Corporate Invoice,Mid-Market
+ORD-10649,2025-12-30,Nimbus 5G Phone,Mobile,South,Kavya Iyer,3,767.29,2301.87,Wire Transfer,SMB
+ORD-10650,2025-12-30,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,1,72.51,72.51,UPI / Instant,Enterprise
+ORD-10651,2025-12-31,Pixel Studio Buds,Audio,East,Dev Kulkarni,2,144.41,288.82,UPI / Instant,Direct Consumer
+ORD-10652,2025-12-31,Echo Home Speaker,Audio,North,Liam Carter,3,96.68,290.04,Corporate Invoice,Enterprise
+ORD-10653,2026-01-01,Orbit Smart Watch,Wearables,North,Liam Carter,3,250.46,751.38,UPI / Instant,SMB
+ORD-10654,2026-01-02,Zen UltraWide Monitor,Displays,East,Daniel Ross,1,431.24,431.24,Wire Transfer,Enterprise
+ORD-10655,2026-01-02,Pixel Studio Buds,Audio,North,Priya Nair,2,140.21,280.42,Corporate Invoice,SMB
+ORD-10656,2026-01-03,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,103.36,103.36,Corporate Invoice,Mid-Market
+ORD-10657,2026-01-03,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,4,448.17,1792.68,Credit Card,Enterprise
+ORD-10658,2026-01-04,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,1,471.75,471.75,Wire Transfer,Mid-Market
+ORD-10659,2026-01-04,Zen UltraWide Monitor,Displays,North,Priya Nair,2,441.21,882.42,Wire Transfer,Mid-Market
+ORD-10660,2026-01-05,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,245.63,245.63,Credit Card,Direct Consumer
+ORD-10661,2026-01-05,Flux USB-C Dock,Accessories,North,Priya Nair,4,70.30,281.20,Credit Card,SMB
+ORD-10662,2026-01-05,Orbit Smart Watch,Wearables,South,Sofia Alvarez,2,246.53,493.06,UPI / Instant,Mid-Market
+ORD-10663,2026-01-06,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,1,238.20,238.20,UPI / Instant,Direct Consumer
+ORD-10664,2026-01-07,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,156.31,156.31,UPI / Instant,SMB
+ORD-10665,2026-01-08,Nimbus 5G Phone,Mobile,North,Liam Carter,4,762.41,3049.64,Wire Transfer,Direct Consumer
+ORD-10666,2026-01-08,Nimbus 5G Phone,Mobile,North,Priya Nair,4,790.76,3163.04,Corporate Invoice,Mid-Market
+ORD-10667,2026-01-09,Echo Home Speaker,Audio,South,Sofia Alvarez,1,102.32,102.32,Credit Card,Enterprise
+ORD-10668,2026-01-09,Aurora Pro Laptop,Hardware,East,Daniel Ross,1,1309.45,1309.45,UPI / Instant,SMB
+ORD-10669,2026-01-09,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,796.76,1593.52,Corporate Invoice,SMB
+ORD-10670,2026-01-10,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,95.75,95.75,Corporate Invoice,SMB
+ORD-10671,2026-01-10,Aurora Pro Laptop,Hardware,North,Priya Nair,1,1325.71,1325.71,UPI / Instant,SMB
+ORD-10672,2026-01-11,Flux USB-C Dock,Accessories,East,Daniel Ross,2,67.55,135.10,Corporate Invoice,Direct Consumer
+ORD-10673,2026-01-12,Pixel Studio Buds,Audio,South,Marcus Chen,2,147.11,294.22,Credit Card,SMB
+ORD-10674,2026-01-12,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,3,435.30,1305.90,Corporate Invoice,Direct Consumer
+ORD-10675,2026-01-13,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,445.74,445.74,Wire Transfer,SMB
+ORD-10676,2026-01-14,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,837.70,1675.40,Corporate Invoice,Direct Consumer
+ORD-10677,2026-01-15,Pixel Studio Buds,Audio,North,Liam Carter,4,152.51,610.04,UPI / Instant,Mid-Market
+ORD-10678,2026-01-15,Nimbus 5G Phone,Mobile,North,Priya Nair,2,819.39,1638.78,UPI / Instant,Direct Consumer
+ORD-10679,2026-01-16,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,3,819.94,2459.82,Credit Card,Enterprise
+ORD-10680,2026-01-16,Pixel Studio Buds,Audio,South,Kavya Iyer,2,146.93,293.86,UPI / Instant,Mid-Market
+ORD-10681,2026-01-17,Pixel Studio Buds,Audio,East,Daniel Ross,3,155.48,466.44,UPI / Instant,Direct Consumer
+ORD-10682,2026-01-17,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,821.07,821.07,Corporate Invoice,Mid-Market
+ORD-10683,2026-01-18,Echo Home Speaker,Audio,East,Dev Kulkarni,2,96.07,192.14,Corporate Invoice,Mid-Market
+ORD-10684,2026-01-19,Pixel Studio Buds,Audio,South,Marcus Chen,1,150.59,150.59,Corporate Invoice,Mid-Market
+ORD-10685,2026-01-19,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,451.55,451.55,UPI / Instant,Enterprise
+ORD-10686,2026-01-20,Pixel Studio Buds,Audio,North,Aarav Mehta,2,155.04,310.08,Wire Transfer,Mid-Market
+ORD-10687,2026-01-21,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,2,1316.32,2632.64,UPI / Instant,Direct Consumer
+ORD-10688,2026-01-22,Zen UltraWide Monitor,Displays,North,Priya Nair,1,470.42,470.42,Credit Card,SMB
+ORD-10689,2026-01-22,Echo Home Speaker,Audio,North,Priya Nair,1,101.31,101.31,Wire Transfer,Mid-Market
+ORD-10690,2026-01-23,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,821.03,821.03,Credit Card,Mid-Market
+ORD-10691,2026-01-23,Pixel Studio Buds,Audio,East,Daniel Ross,1,150.95,150.95,Wire Transfer,Mid-Market
+ORD-10692,2026-01-24,Orbit Smart Watch,Wearables,East,Daniel Ross,2,249.59,499.18,Corporate Invoice,Mid-Market
+ORD-10693,2026-01-24,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,769.62,769.62,Credit Card,Enterprise
+ORD-10694,2026-01-25,Aurora Pro Laptop,Hardware,East,Daniel Ross,5,1285.60,6428.00,Wire Transfer,Mid-Market
+ORD-10695,2026-01-25,Pixel Studio Buds,Audio,North,Liam Carter,1,145.10,145.10,Credit Card,Mid-Market
+ORD-10696,2026-01-26,Nimbus 5G Phone,Mobile,North,Liam Carter,1,789.03,789.03,Credit Card,Direct Consumer
+ORD-10697,2026-01-26,Nimbus 5G Phone,Mobile,East,Daniel Ross,1,796.56,796.56,Credit Card,SMB
+ORD-10698,2026-01-27,Orbit Smart Watch,Wearables,East,Daniel Ross,4,247.88,991.52,Corporate Invoice,Direct Consumer
+ORD-10699,2026-01-27,Aurora Pro Laptop,Hardware,West,Noah Patel,2,1270.24,2540.48,Credit Card,Enterprise
+ORD-10700,2026-01-28,Pixel Studio Buds,Audio,East,Hannah Kim,1,142.73,142.73,Credit Card,Mid-Market
+ORD-10701,2026-01-28,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,2,443.05,886.10,Credit Card,Direct Consumer
+ORD-10702,2026-01-29,Pixel Studio Buds,Audio,North,Aarav Mehta,1,141.61,141.61,UPI / Instant,Mid-Market
+ORD-10703,2026-01-29,Echo Home Speaker,Audio,North,Liam Carter,1,94.39,94.39,Credit Card,SMB
+ORD-10704,2026-01-30,Zen UltraWide Monitor,Displays,North,Priya Nair,4,430.36,1721.44,Wire Transfer,Direct Consumer
+ORD-10705,2026-01-30,Pixel Studio Buds,Audio,West,Elena Brooks,1,155.65,155.65,UPI / Instant,Enterprise
+ORD-10706,2026-01-30,Aurora Pro Laptop,Hardware,West,Noah Patel,1,1269.54,1269.54,Credit Card,SMB
+ORD-10707,2026-01-31,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,1,1340.49,1340.49,Wire Transfer,Enterprise
+ORD-10708,2026-01-31,Pixel Studio Buds,Audio,South,Kavya Iyer,1,143.50,143.50,Wire Transfer,SMB
+ORD-10709,2026-02-01,Pixel Studio Buds,Audio,North,Aarav Mehta,1,140.33,140.33,Credit Card,Enterprise
+ORD-10710,2026-02-01,Zen UltraWide Monitor,Displays,North,Aarav Mehta,4,465.38,1861.52,UPI / Instant,Enterprise
+ORD-10711,2026-02-02,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,98.65,98.65,Credit Card,Enterprise
+ORD-10712,2026-02-03,Zen UltraWide Monitor,Displays,North,Liam Carter,4,455.98,1823.92,Corporate Invoice,SMB
+ORD-10713,2026-02-04,Echo Home Speaker,Audio,South,Sofia Alvarez,3,93.99,281.97,Corporate Invoice,SMB
+ORD-10714,2026-02-05,Pixel Studio Buds,Audio,South,Kavya Iyer,1,152.30,152.30,Corporate Invoice,Mid-Market
+ORD-10715,2026-02-06,Nimbus 5G Phone,Mobile,East,Hannah Kim,4,788.65,3154.60,Wire Transfer,SMB
+ORD-10716,2026-02-06,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,94.40,94.40,Corporate Invoice,Mid-Market
+ORD-10717,2026-02-06,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,799.76,1599.52,Corporate Invoice,Direct Consumer
+ORD-10718,2026-02-07,Nimbus 5G Phone,Mobile,South,Marcus Chen,2,789.49,1578.98,Corporate Invoice,Mid-Market
+ORD-10719,2026-02-07,Nimbus 5G Phone,Mobile,North,Priya Nair,1,783.73,783.73,Corporate Invoice,SMB
+ORD-10720,2026-02-07,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,2,431.39,862.78,Credit Card,SMB
+ORD-10721,2026-02-08,Echo Home Speaker,Audio,North,Liam Carter,1,99.65,99.65,Corporate Invoice,Enterprise
+ORD-10722,2026-02-08,Flux USB-C Dock,Accessories,North,Aarav Mehta,2,69.80,139.60,Corporate Invoice,Mid-Market
+ORD-10723,2026-02-09,Aurora Pro Laptop,Hardware,North,Aarav Mehta,4,1361.86,5447.44,Credit Card,SMB
+ORD-10724,2026-02-09,Pixel Studio Buds,Audio,West,Elena Brooks,1,150.39,150.39,UPI / Instant,Enterprise
+ORD-10725,2026-02-10,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,841.51,841.51,Corporate Invoice,SMB
+ORD-10726,2026-02-10,Echo Home Speaker,Audio,East,Daniel Ross,1,104.78,104.78,Corporate Invoice,Direct Consumer
+ORD-10727,2026-02-11,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,1,1308.36,1308.36,Wire Transfer,Enterprise
+ORD-10728,2026-02-11,Nimbus 5G Phone,Mobile,North,Priya Nair,2,788.86,1577.72,Wire Transfer,SMB
+ORD-10729,2026-02-12,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,432.20,432.20,Corporate Invoice,Direct Consumer
+ORD-10730,2026-02-12,Zen UltraWide Monitor,Displays,West,Elena Brooks,5,458.16,2290.80,UPI / Instant,Enterprise
+ORD-10731,2026-02-13,Nimbus 5G Phone,Mobile,East,Daniel Ross,1,846.00,846.00,Credit Card,Enterprise
+ORD-10732,2026-02-13,Pixel Studio Buds,Audio,East,Daniel Ross,2,147.67,295.34,UPI / Instant,Mid-Market
+ORD-10733,2026-02-14,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,100.24,100.24,Corporate Invoice,Direct Consumer
+ORD-10734,2026-02-14,Nimbus 5G Phone,Mobile,West,Elena Brooks,4,806.32,3225.28,Credit Card,Direct Consumer
+ORD-10735,2026-02-15,Pixel Studio Buds,Audio,North,Priya Nair,5,141.49,707.45,Wire Transfer,Mid-Market
+ORD-10736,2026-02-15,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,1,1319.37,1319.37,Credit Card,SMB
+ORD-10737,2026-02-16,Orbit Smart Watch,Wearables,South,Marcus Chen,2,234.38,468.76,Corporate Invoice,SMB
+ORD-10738,2026-02-16,Zen UltraWide Monitor,Displays,South,Marcus Chen,1,474.74,474.74,Wire Transfer,Mid-Market
+ORD-10739,2026-02-17,Flux USB-C Dock,Accessories,South,Sofia Alvarez,3,67.02,201.06,Corporate Invoice,SMB
+ORD-10740,2026-02-18,Pixel Studio Buds,Audio,North,Liam Carter,2,145.19,290.38,Credit Card,Enterprise
+ORD-10741,2026-02-18,Aurora Pro Laptop,Hardware,South,Marcus Chen,1,1264.86,1264.86,Wire Transfer,Enterprise
+ORD-10742,2026-02-19,Nimbus 5G Phone,Mobile,South,Kavya Iyer,2,786.51,1573.02,UPI / Instant,Mid-Market
+ORD-10743,2026-02-20,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,426.61,426.61,UPI / Instant,SMB
+ORD-10744,2026-02-20,Echo Home Speaker,Audio,East,Hannah Kim,3,95.89,287.67,Corporate Invoice,SMB
+ORD-10745,2026-02-20,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,776.41,776.41,Credit Card,Enterprise
+ORD-10746,2026-02-21,Zen UltraWide Monitor,Displays,West,Noah Patel,1,458.89,458.89,Corporate Invoice,Mid-Market
+ORD-10747,2026-02-21,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,1,827.51,827.51,Corporate Invoice,SMB
+ORD-10748,2026-02-22,Pixel Studio Buds,Audio,North,Liam Carter,2,157.16,314.32,Corporate Invoice,SMB
+ORD-10749,2026-02-22,Pixel Studio Buds,Audio,North,Priya Nair,1,141.82,141.82,Corporate Invoice,Mid-Market
+ORD-10750,2026-02-22,Pixel Studio Buds,Audio,North,Liam Carter,2,143.55,287.10,Wire Transfer,SMB
+ORD-10751,2026-02-23,Nimbus 5G Phone,Mobile,North,Aarav Mehta,3,752.21,2256.63,Credit Card,SMB
+ORD-10752,2026-02-23,Pixel Studio Buds,Audio,West,Noah Patel,1,143.51,143.51,Credit Card,SMB
+ORD-10753,2026-02-23,Aurora Pro Laptop,Hardware,South,Kavya Iyer,4,1320.52,5282.08,Credit Card,Enterprise
+ORD-10754,2026-02-24,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,2,474.17,948.34,Credit Card,SMB
+ORD-10755,2026-02-24,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,2,839.53,1679.06,Wire Transfer,SMB
+ORD-10756,2026-02-25,Pixel Studio Buds,Audio,South,Marcus Chen,1,141.38,141.38,Credit Card,Mid-Market
+ORD-10757,2026-02-25,Nimbus 5G Phone,Mobile,North,Priya Nair,1,757.71,757.71,UPI / Instant,SMB
+ORD-10758,2026-02-26,Zen UltraWide Monitor,Displays,North,Priya Nair,1,456.72,456.72,Corporate Invoice,SMB
+ORD-10759,2026-02-27,Aurora Pro Laptop,Hardware,West,Elena Brooks,3,1223.99,3671.97,Corporate Invoice,Enterprise
+ORD-10760,2026-02-27,Pixel Studio Buds,Audio,East,Daniel Ross,1,142.77,142.77,Wire Transfer,Direct Consumer
+ORD-10761,2026-02-28,Orbit Smart Watch,Wearables,East,Hannah Kim,1,246.13,246.13,Credit Card,SMB
+ORD-10762,2026-02-28,Aurora Pro Laptop,Hardware,East,Hannah Kim,1,1304.50,1304.50,Wire Transfer,Mid-Market
+ORD-10763,2026-03-01,Aurora Pro Laptop,Hardware,East,Daniel Ross,1,1304.40,1304.40,Wire Transfer,Enterprise
+ORD-10764,2026-03-02,Pixel Studio Buds,Audio,South,Kavya Iyer,2,157.36,314.72,UPI / Instant,Mid-Market
+ORD-10765,2026-03-02,Zen UltraWide Monitor,Displays,North,Liam Carter,1,426.63,426.63,Corporate Invoice,SMB
+ORD-10766,2026-03-03,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,788.34,788.34,Wire Transfer,Mid-Market
+ORD-10767,2026-03-04,Echo Home Speaker,Audio,East,Dev Kulkarni,1,93.73,93.73,Credit Card,Mid-Market
+ORD-10768,2026-03-04,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,816.07,816.07,UPI / Instant,SMB
+ORD-10769,2026-03-04,Nimbus 5G Phone,Mobile,North,Liam Carter,1,813.75,813.75,Corporate Invoice,Direct Consumer
+ORD-10770,2026-03-05,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,755.85,755.85,Wire Transfer,Direct Consumer
+ORD-10771,2026-03-05,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,1,1348.49,1348.49,Credit Card,Mid-Market
+ORD-10772,2026-03-06,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,831.21,831.21,Corporate Invoice,Mid-Market
+ORD-10773,2026-03-06,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,1,72.85,72.85,UPI / Instant,SMB
+ORD-10774,2026-03-06,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,1,256.70,256.70,UPI / Instant,SMB
+ORD-10775,2026-03-07,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,1,464.68,464.68,Corporate Invoice,SMB
+ORD-10776,2026-03-07,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,1,1365.43,1365.43,Wire Transfer,Mid-Market
+ORD-10777,2026-03-08,Pixel Studio Buds,Audio,South,Kavya Iyer,1,144.90,144.90,Corporate Invoice,Mid-Market
+ORD-10778,2026-03-08,Flux USB-C Dock,Accessories,South,Kavya Iyer,2,70.80,141.60,Credit Card,SMB
+ORD-10779,2026-03-09,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,845.66,845.66,Credit Card,SMB
+ORD-10780,2026-03-09,Echo Home Speaker,Audio,East,Daniel Ross,1,102.21,102.21,UPI / Instant,Mid-Market
+ORD-10781,2026-03-10,Pixel Studio Buds,Audio,South,Marcus Chen,2,142.92,285.84,Credit Card,Enterprise
+ORD-10782,2026-03-11,Nimbus 5G Phone,Mobile,North,Liam Carter,3,823.78,2471.34,Credit Card,Enterprise
+ORD-10783,2026-03-11,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,3,1296.67,3890.01,Credit Card,Enterprise
+ORD-10784,2026-03-12,Zen UltraWide Monitor,Displays,West,Elena Brooks,1,458.53,458.53,Wire Transfer,Mid-Market
+ORD-10785,2026-03-13,Nimbus 5G Phone,Mobile,North,Priya Nair,3,787.07,2361.21,UPI / Instant,Enterprise
+ORD-10786,2026-03-13,Orbit Smart Watch,Wearables,North,Priya Nair,1,261.79,261.79,Corporate Invoice,Enterprise
+ORD-10787,2026-03-14,Zen UltraWide Monitor,Displays,North,Priya Nair,5,432.96,2164.80,UPI / Instant,Enterprise
+ORD-10788,2026-03-14,Orbit Smart Watch,Wearables,North,Aarav Mehta,3,247.76,743.28,UPI / Instant,SMB
+ORD-10789,2026-03-15,Nimbus 5G Phone,Mobile,North,Liam Carter,4,837.89,3351.56,UPI / Instant,Enterprise
+ORD-10790,2026-03-16,Zen UltraWide Monitor,Displays,East,Daniel Ross,1,446.99,446.99,Credit Card,SMB
+ORD-10791,2026-03-16,Pixel Studio Buds,Audio,North,Priya Nair,1,144.04,144.04,UPI / Instant,Direct Consumer
+ORD-10792,2026-03-17,Zen UltraWide Monitor,Displays,North,Priya Nair,2,449.23,898.46,Corporate Invoice,SMB
+ORD-10793,2026-03-17,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,435.02,435.02,Credit Card,SMB
+ORD-10794,2026-03-17,Zen UltraWide Monitor,Displays,North,Priya Nair,1,456.95,456.95,Credit Card,Enterprise
+ORD-10795,2026-03-18,Nimbus 5G Phone,Mobile,West,Noah Patel,3,753.40,2260.20,Corporate Invoice,Mid-Market
+ORD-10796,2026-03-18,Aurora Pro Laptop,Hardware,South,Kavya Iyer,3,1278.80,3836.40,Corporate Invoice,SMB
+ORD-10797,2026-03-19,Orbit Smart Watch,Wearables,West,Noah Patel,1,235.04,235.04,Corporate Invoice,SMB
+ORD-10798,2026-03-20,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,3,236.48,709.44,Wire Transfer,SMB
+ORD-10799,2026-03-20,Aurora Pro Laptop,Hardware,East,Daniel Ross,1,1229.10,1229.10,Corporate Invoice,Mid-Market
+ORD-10800,2026-03-20,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,2,255.12,510.24,UPI / Instant,Enterprise
+ORD-10801,2026-03-21,Orbit Smart Watch,Wearables,South,Sofia Alvarez,4,251.39,1005.56,UPI / Instant,SMB
+ORD-10802,2026-03-21,Pixel Studio Buds,Audio,West,Elena Brooks,2,147.62,295.24,Credit Card,Enterprise
+ORD-10803,2026-03-22,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,450.72,450.72,Wire Transfer,Mid-Market
+ORD-10804,2026-03-22,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,3,472.75,1418.25,Credit Card,Enterprise
+ORD-10805,2026-03-23,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,1,1370.18,1370.18,Credit Card,Enterprise
+ORD-10806,2026-03-23,Aurora Pro Laptop,Hardware,North,Aarav Mehta,3,1302.22,3906.66,Credit Card,Mid-Market
+ORD-10807,2026-03-23,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,1,68.34,68.34,Credit Card,Mid-Market
+ORD-10808,2026-03-24,Echo Home Speaker,Audio,North,Liam Carter,2,97.95,195.90,Wire Transfer,SMB
+ORD-10809,2026-03-25,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,3,446.05,1338.15,Wire Transfer,SMB
+ORD-10810,2026-03-25,Echo Home Speaker,Audio,North,Priya Nair,1,97.48,97.48,Wire Transfer,SMB
+ORD-10811,2026-03-26,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,2,430.72,861.44,Wire Transfer,Enterprise
+ORD-10812,2026-03-27,Pixel Studio Buds,Audio,East,Dev Kulkarni,1,142.15,142.15,Wire Transfer,SMB
+ORD-10813,2026-03-27,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,2,423.93,847.86,Wire Transfer,Direct Consumer
+ORD-10814,2026-03-28,Zen UltraWide Monitor,Displays,East,Daniel Ross,1,471.65,471.65,Corporate Invoice,Direct Consumer
+ORD-10815,2026-03-28,Pixel Studio Buds,Audio,East,Hannah Kim,1,157.41,157.41,Wire Transfer,SMB
+ORD-10816,2026-03-29,Echo Home Speaker,Audio,East,Daniel Ross,2,102.56,205.12,Corporate Invoice,Mid-Market
+ORD-10817,2026-03-29,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,1,1306.94,1306.94,Wire Transfer,Enterprise
+ORD-10818,2026-03-30,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,812.55,812.55,UPI / Instant,SMB
+ORD-10819,2026-03-30,Pixel Studio Buds,Audio,North,Aarav Mehta,2,148.02,296.04,Credit Card,Direct Consumer
+ORD-10820,2026-03-31,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,4,471.01,1884.04,Wire Transfer,Mid-Market
+ORD-10821,2026-03-31,Pixel Studio Buds,Audio,West,Elena Brooks,1,145.15,145.15,Wire Transfer,Mid-Market
+ORD-10822,2026-04-01,Orbit Smart Watch,Wearables,North,Priya Nair,3,246.48,739.44,Corporate Invoice,Mid-Market
+ORD-10823,2026-04-01,Pixel Studio Buds,Audio,East,Hannah Kim,2,147.47,294.94,Credit Card,Enterprise
+ORD-10824,2026-04-02,Flux USB-C Dock,Accessories,West,Elena Brooks,1,72.81,72.81,Corporate Invoice,Enterprise
+ORD-10825,2026-04-02,Zen UltraWide Monitor,Displays,East,Hannah Kim,1,446.96,446.96,UPI / Instant,Enterprise
+ORD-10826,2026-04-03,Nimbus 5G Phone,Mobile,West,Elena Brooks,3,780.20,2340.60,Corporate Invoice,Mid-Market
+ORD-10827,2026-04-03,Pixel Studio Buds,Audio,North,Priya Nair,4,154.98,619.92,Corporate Invoice,Enterprise
+ORD-10828,2026-04-03,Pixel Studio Buds,Audio,North,Aarav Mehta,2,152.36,304.72,UPI / Instant,Enterprise
+ORD-10829,2026-04-04,Zen UltraWide Monitor,Displays,East,Daniel Ross,3,453.37,1360.11,Corporate Invoice,Direct Consumer
+ORD-10830,2026-04-04,Orbit Smart Watch,Wearables,West,Noah Patel,3,245.21,735.63,Credit Card,Direct Consumer
+ORD-10831,2026-04-04,Nimbus 5G Phone,Mobile,North,Priya Nair,1,817.53,817.53,Wire Transfer,Enterprise
+ORD-10832,2026-04-05,Zen UltraWide Monitor,Displays,East,Hannah Kim,1,437.77,437.77,Credit Card,SMB
+ORD-10833,2026-04-06,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,834.71,1669.42,Wire Transfer,Mid-Market
+ORD-10834,2026-04-06,Pixel Studio Buds,Audio,West,Noah Patel,2,154.78,309.56,Credit Card,Enterprise
+ORD-10835,2026-04-07,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,142.82,142.82,UPI / Instant,Direct Consumer
+ORD-10836,2026-04-07,Pixel Studio Buds,Audio,West,Noah Patel,3,149.46,448.38,Credit Card,Mid-Market
+ORD-10837,2026-04-08,Aurora Pro Laptop,Hardware,North,Aarav Mehta,1,1269.63,1269.63,Wire Transfer,Enterprise
+ORD-10838,2026-04-08,Zen UltraWide Monitor,Displays,East,Daniel Ross,3,440.49,1321.47,Wire Transfer,Enterprise
+ORD-10839,2026-04-08,Echo Home Speaker,Audio,North,Liam Carter,1,95.75,95.75,UPI / Instant,Enterprise
+ORD-10840,2026-04-09,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,463.80,463.80,Corporate Invoice,Enterprise
+ORD-10841,2026-04-09,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,2,1294.18,2588.36,Wire Transfer,Enterprise
+ORD-10842,2026-04-09,Nimbus 5G Phone,Mobile,North,Aarav Mehta,3,839.28,2517.84,UPI / Instant,SMB
+ORD-10843,2026-04-10,Pixel Studio Buds,Audio,North,Aarav Mehta,3,156.90,470.70,Wire Transfer,Mid-Market
+ORD-10844,2026-04-10,Echo Home Speaker,Audio,South,Sofia Alvarez,1,99.83,99.83,Credit Card,Direct Consumer
+ORD-10845,2026-04-11,Orbit Smart Watch,Wearables,South,Marcus Chen,1,256.59,256.59,Credit Card,Direct Consumer
+ORD-10846,2026-04-11,Aurora Pro Laptop,Hardware,North,Liam Carter,3,1295.06,3885.18,UPI / Instant,Mid-Market
+ORD-10847,2026-04-11,Flux USB-C Dock,Accessories,North,Priya Nair,5,68.37,341.85,UPI / Instant,Mid-Market
+ORD-10848,2026-04-12,Nimbus 5G Phone,Mobile,West,Noah Patel,1,824.15,824.15,Wire Transfer,SMB
+ORD-10849,2026-04-12,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,1,1292.29,1292.29,Wire Transfer,SMB
+ORD-10850,2026-04-13,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,757.73,757.73,Corporate Invoice,Direct Consumer
+ORD-10851,2026-04-13,Zen UltraWide Monitor,Displays,North,Liam Carter,2,427.73,855.46,Corporate Invoice,SMB
+ORD-10852,2026-04-14,Aurora Pro Laptop,Hardware,West,Noah Patel,2,1236.92,2473.84,UPI / Instant,Enterprise
+ORD-10853,2026-04-14,Flux USB-C Dock,Accessories,West,Noah Patel,3,68.21,204.63,UPI / Instant,Direct Consumer
+ORD-10854,2026-04-15,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,823.57,1647.14,Corporate Invoice,Mid-Market
+ORD-10855,2026-04-15,Pixel Studio Buds,Audio,East,Hannah Kim,2,142.70,285.40,Corporate Invoice,Enterprise
+ORD-10856,2026-04-16,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,461.81,461.81,Credit Card,Mid-Market
+ORD-10857,2026-04-17,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,810.69,810.69,Credit Card,SMB
+ORD-10858,2026-04-17,Pixel Studio Buds,Audio,West,Elena Brooks,3,143.67,431.01,Corporate Invoice,Mid-Market
+ORD-10859,2026-04-18,Nimbus 5G Phone,Mobile,East,Daniel Ross,1,824.31,824.31,Corporate Invoice,Direct Consumer
+ORD-10860,2026-04-18,Aurora Pro Laptop,Hardware,West,Elena Brooks,1,1226.67,1226.67,UPI / Instant,SMB
+ORD-10861,2026-04-19,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,781.02,781.02,Corporate Invoice,Mid-Market
+ORD-10862,2026-04-19,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,2,1305.14,2610.28,Corporate Invoice,Mid-Market
+ORD-10863,2026-04-19,Echo Home Speaker,Audio,West,Elena Brooks,1,100.08,100.08,Corporate Invoice,SMB
+ORD-10864,2026-04-20,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,2,65.92,131.84,Wire Transfer,Mid-Market
+ORD-10865,2026-04-20,Pixel Studio Buds,Audio,North,Liam Carter,1,141.80,141.80,Wire Transfer,Direct Consumer
+ORD-10866,2026-04-21,Aurora Pro Laptop,Hardware,North,Aarav Mehta,2,1313.42,2626.84,Credit Card,Direct Consumer
+ORD-10867,2026-04-21,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1292.91,1292.91,Corporate Invoice,SMB
+ORD-10868,2026-04-22,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,781.41,781.41,Corporate Invoice,Mid-Market
+ORD-10869,2026-04-22,Aurora Pro Laptop,Hardware,West,Noah Patel,2,1273.43,2546.86,Wire Transfer,Enterprise
+ORD-10870,2026-04-22,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,2,832.30,1664.60,Credit Card,Direct Consumer
+ORD-10871,2026-04-23,Nimbus 5G Phone,Mobile,North,Liam Carter,1,772.72,772.72,Credit Card,SMB
+ORD-10872,2026-04-23,Orbit Smart Watch,Wearables,South,Marcus Chen,1,258.00,258.00,Corporate Invoice,Mid-Market
+ORD-10873,2026-04-24,Aurora Pro Laptop,Hardware,East,Daniel Ross,3,1288.54,3865.62,Wire Transfer,Enterprise
+ORD-10874,2026-04-24,Zen UltraWide Monitor,Displays,South,Marcus Chen,2,451.56,903.12,Credit Card,SMB
+ORD-10875,2026-04-25,Nimbus 5G Phone,Mobile,West,Noah Patel,5,822.22,4111.10,Corporate Invoice,Mid-Market
+ORD-10876,2026-04-25,Orbit Smart Watch,Wearables,South,Marcus Chen,4,255.77,1023.08,Credit Card,SMB
+ORD-10877,2026-04-26,Nimbus 5G Phone,Mobile,North,Liam Carter,3,831.99,2495.97,Corporate Invoice,Mid-Market
+ORD-10878,2026-04-26,Echo Home Speaker,Audio,North,Aarav Mehta,3,96.23,288.69,Wire Transfer,SMB
+ORD-10879,2026-04-27,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,1,234.89,234.89,Wire Transfer,Mid-Market
+ORD-10880,2026-04-28,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,436.75,436.75,Credit Card,Mid-Market
+ORD-10881,2026-04-28,Pixel Studio Buds,Audio,South,Kavya Iyer,2,140.82,281.64,Corporate Invoice,SMB
+ORD-10882,2026-04-29,Echo Home Speaker,Audio,North,Priya Nair,3,103.76,311.28,Corporate Invoice,Direct Consumer
+ORD-10883,2026-04-30,Echo Home Speaker,Audio,West,Noah Patel,3,95.86,287.58,Credit Card,SMB
+ORD-10884,2026-04-30,Echo Home Speaker,Audio,East,Daniel Ross,1,103.57,103.57,UPI / Instant,SMB
+ORD-10885,2026-05-01,Nimbus 5G Phone,Mobile,East,Daniel Ross,1,822.81,822.81,UPI / Instant,Direct Consumer
+ORD-10886,2026-05-01,Nimbus 5G Phone,Mobile,North,Aarav Mehta,5,793.20,3966.00,Wire Transfer,Direct Consumer
+ORD-10887,2026-05-01,Aurora Pro Laptop,Hardware,West,Noah Patel,4,1270.39,5081.56,Corporate Invoice,Mid-Market
+ORD-10888,2026-05-02,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,819.68,819.68,Wire Transfer,Enterprise
+ORD-10889,2026-05-02,Flux USB-C Dock,Accessories,South,Sofia Alvarez,2,72.65,145.30,UPI / Instant,Mid-Market
+ORD-10890,2026-05-03,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,259.96,259.96,Corporate Invoice,Mid-Market
+ORD-10891,2026-05-03,Echo Home Speaker,Audio,West,Elena Brooks,1,104.18,104.18,UPI / Instant,Mid-Market
+ORD-10892,2026-05-04,Nimbus 5G Phone,Mobile,West,Elena Brooks,3,824.58,2473.74,Corporate Invoice,SMB
+ORD-10893,2026-05-04,Nimbus 5G Phone,Mobile,North,Priya Nair,1,790.65,790.65,Wire Transfer,SMB
+ORD-10894,2026-05-04,Echo Home Speaker,Audio,East,Dev Kulkarni,2,99.08,198.16,Wire Transfer,Mid-Market
+ORD-10895,2026-05-05,Orbit Smart Watch,Wearables,West,Noah Patel,1,235.62,235.62,UPI / Instant,SMB
+ORD-10896,2026-05-05,Pixel Studio Buds,Audio,North,Priya Nair,1,145.52,145.52,Credit Card,Enterprise
+ORD-10897,2026-05-06,Pixel Studio Buds,Audio,South,Sofia Alvarez,3,155.20,465.60,Corporate Invoice,SMB
+ORD-10898,2026-05-07,Zen UltraWide Monitor,Displays,South,Marcus Chen,1,454.01,454.01,Wire Transfer,SMB
+ORD-10899,2026-05-07,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,1,787.24,787.24,UPI / Instant,Enterprise
+ORD-10900,2026-05-08,Orbit Smart Watch,Wearables,South,Kavya Iyer,4,263.17,1052.68,UPI / Instant,Mid-Market
+ORD-10901,2026-05-08,Echo Home Speaker,Audio,North,Liam Carter,1,96.15,96.15,Credit Card,Direct Consumer
+ORD-10902,2026-05-09,Orbit Smart Watch,Wearables,North,Liam Carter,1,261.55,261.55,Corporate Invoice,Direct Consumer
+ORD-10903,2026-05-09,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,468.50,468.50,Wire Transfer,Mid-Market
+ORD-10904,2026-05-10,Aurora Pro Laptop,Hardware,East,Daniel Ross,1,1349.52,1349.52,UPI / Instant,Mid-Market
+ORD-10905,2026-05-10,Zen UltraWide Monitor,Displays,North,Priya Nair,5,434.75,2173.75,Corporate Invoice,Direct Consumer
+ORD-10906,2026-05-11,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,155.64,155.64,Corporate Invoice,SMB
+ORD-10907,2026-05-11,Pixel Studio Buds,Audio,South,Sofia Alvarez,2,141.37,282.74,Credit Card,Enterprise
+ORD-10908,2026-05-12,Zen UltraWide Monitor,Displays,West,Noah Patel,4,474.17,1896.68,Credit Card,Enterprise
+ORD-10909,2026-05-12,Orbit Smart Watch,Wearables,West,Elena Brooks,2,238.01,476.02,Credit Card,SMB
+ORD-10910,2026-05-12,Nimbus 5G Phone,Mobile,West,Elena Brooks,3,763.71,2291.13,Wire Transfer,SMB
+ORD-10911,2026-05-13,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,844.39,1688.78,Wire Transfer,SMB
+ORD-10912,2026-05-13,Flux USB-C Dock,Accessories,North,Priya Nair,2,71.17,142.34,Wire Transfer,SMB
+ORD-10913,2026-05-14,Nimbus 5G Phone,Mobile,South,Marcus Chen,3,765.56,2296.68,Corporate Invoice,Enterprise
+ORD-10914,2026-05-14,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,766.74,766.74,Corporate Invoice,Mid-Market
+ORD-10915,2026-05-15,Flux USB-C Dock,Accessories,North,Priya Nair,5,69.50,347.50,Corporate Invoice,Mid-Market
+ORD-10916,2026-05-15,Echo Home Speaker,Audio,East,Dev Kulkarni,1,95.48,95.48,Wire Transfer,Enterprise
+ORD-10917,2026-05-15,Nimbus 5G Phone,Mobile,West,Elena Brooks,2,814.64,1629.28,UPI / Instant,SMB
+ORD-10918,2026-05-16,Orbit Smart Watch,Wearables,West,Elena Brooks,4,241.42,965.68,Corporate Invoice,SMB
+ORD-10919,2026-05-16,Echo Home Speaker,Audio,North,Liam Carter,5,94.51,472.55,Wire Transfer,SMB
+ORD-10920,2026-05-16,Flux USB-C Dock,Accessories,East,Dev Kulkarni,1,68.67,68.67,Corporate Invoice,Mid-Market
+ORD-10921,2026-05-17,Orbit Smart Watch,Wearables,North,Aarav Mehta,2,262.47,524.94,Wire Transfer,Direct Consumer
+ORD-10922,2026-05-17,Flux USB-C Dock,Accessories,East,Daniel Ross,1,72.01,72.01,Wire Transfer,Mid-Market
+ORD-10923,2026-05-17,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1283.23,1283.23,UPI / Instant,Mid-Market
+ORD-10924,2026-05-18,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,464.06,464.06,Wire Transfer,SMB
+ORD-10925,2026-05-18,Flux USB-C Dock,Accessories,North,Priya Nair,2,68.44,136.88,Wire Transfer,Direct Consumer
+ORD-10926,2026-05-19,Zen UltraWide Monitor,Displays,North,Priya Nair,2,448.44,896.88,Corporate Invoice,Mid-Market
+ORD-10927,2026-05-19,Orbit Smart Watch,Wearables,West,Elena Brooks,3,252.40,757.20,Corporate Invoice,SMB
+ORD-10928,2026-05-20,Orbit Smart Watch,Wearables,East,Daniel Ross,1,254.56,254.56,UPI / Instant,Direct Consumer
+ORD-10929,2026-05-21,Pixel Studio Buds,Audio,North,Priya Nair,1,156.28,156.28,Corporate Invoice,Mid-Market
+ORD-10930,2026-05-21,Flux USB-C Dock,Accessories,South,Marcus Chen,3,69.19,207.57,Wire Transfer,SMB
+ORD-10931,2026-05-22,Echo Home Speaker,Audio,West,Noah Patel,1,94.18,94.18,Wire Transfer,Mid-Market
+ORD-10932,2026-05-22,Orbit Smart Watch,Wearables,South,Kavya Iyer,1,253.83,253.83,UPI / Instant,SMB
+ORD-10933,2026-05-23,Aurora Pro Laptop,Hardware,West,Noah Patel,1,1312.59,1312.59,Corporate Invoice,SMB
+ORD-10934,2026-05-23,Zen UltraWide Monitor,Displays,South,Marcus Chen,5,469.01,2345.05,UPI / Instant,Enterprise
+ORD-10935,2026-05-23,Aurora Pro Laptop,Hardware,East,Hannah Kim,3,1237.63,3712.89,Credit Card,Enterprise
+ORD-10936,2026-05-24,Nimbus 5G Phone,Mobile,West,Noah Patel,1,814.12,814.12,Corporate Invoice,Mid-Market
+ORD-10937,2026-05-25,Orbit Smart Watch,Wearables,South,Sofia Alvarez,2,258.10,516.20,Credit Card,Enterprise
+ORD-10938,2026-05-25,Aurora Pro Laptop,Hardware,North,Aarav Mehta,2,1250.40,2500.80,Credit Card,Enterprise
+ORD-10939,2026-05-26,Pixel Studio Buds,Audio,West,Noah Patel,3,149.69,449.07,Credit Card,Mid-Market
+ORD-10940,2026-05-26,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,470.68,470.68,Corporate Invoice,Direct Consumer
+ORD-10941,2026-05-27,Echo Home Speaker,Audio,West,Rohan Deshmukh,1,102.91,102.91,Corporate Invoice,Enterprise
+ORD-10942,2026-05-27,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,1,1285.86,1285.86,Corporate Invoice,SMB
+ORD-10943,2026-05-28,Orbit Smart Watch,Wearables,North,Priya Nair,1,249.40,249.40,Corporate Invoice,Mid-Market
+ORD-10944,2026-05-28,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1230.96,1230.96,Corporate Invoice,Direct Consumer
+ORD-10945,2026-05-29,Orbit Smart Watch,Wearables,South,Marcus Chen,2,234.68,469.36,Wire Transfer,SMB
+ORD-10946,2026-05-29,Zen UltraWide Monitor,Displays,West,Noah Patel,1,471.04,471.04,Wire Transfer,Direct Consumer
+ORD-10947,2026-05-30,Pixel Studio Buds,Audio,West,Elena Brooks,2,147.04,294.08,Corporate Invoice,Direct Consumer
+ORD-10948,2026-05-30,Pixel Studio Buds,Audio,South,Marcus Chen,3,155.16,465.48,UPI / Instant,Mid-Market
+ORD-10949,2026-05-30,Pixel Studio Buds,Audio,South,Kavya Iyer,1,142.85,142.85,Corporate Invoice,Enterprise
+ORD-10950,2026-05-31,Flux USB-C Dock,Accessories,North,Aarav Mehta,2,73.13,146.26,Wire Transfer,Direct Consumer
+ORD-10951,2026-05-31,Zen UltraWide Monitor,Displays,North,Liam Carter,1,425.49,425.49,Corporate Invoice,Enterprise
+ORD-10952,2026-06-01,Orbit Smart Watch,Wearables,West,Elena Brooks,3,257.05,771.15,Wire Transfer,Direct Consumer
+ORD-10953,2026-06-02,Echo Home Speaker,Audio,South,Kavya Iyer,2,104.07,208.14,Corporate Invoice,SMB
+ORD-10954,2026-06-02,Flux USB-C Dock,Accessories,South,Kavya Iyer,3,69.91,209.73,Credit Card,Direct Consumer
+ORD-10955,2026-06-02,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1253.08,1253.08,Wire Transfer,Enterprise
+ORD-10956,2026-06-03,Zen UltraWide Monitor,Displays,West,Noah Patel,3,430.37,1291.11,Wire Transfer,Mid-Market
+ORD-10957,2026-06-03,Aurora Pro Laptop,Hardware,East,Hannah Kim,5,1340.97,6704.85,Credit Card,Mid-Market
+ORD-10958,2026-06-04,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,1,819.63,819.63,Corporate Invoice,Mid-Market
+ORD-10959,2026-06-04,Pixel Studio Buds,Audio,North,Liam Carter,1,144.14,144.14,Corporate Invoice,Mid-Market
+ORD-10960,2026-06-05,Zen UltraWide Monitor,Displays,East,Daniel Ross,1,423.66,423.66,UPI / Instant,SMB
+ORD-10961,2026-06-05,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,145.69,145.69,UPI / Instant,Mid-Market
+ORD-10962,2026-06-06,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,4,1230.07,4920.28,Wire Transfer,Mid-Market
+ORD-10963,2026-06-06,Echo Home Speaker,Audio,South,Marcus Chen,2,96.79,193.58,Wire Transfer,Enterprise
+ORD-10964,2026-06-07,Orbit Smart Watch,Wearables,East,Daniel Ross,1,253.30,253.30,Corporate Invoice,SMB
+ORD-10965,2026-06-07,Echo Home Speaker,Audio,South,Marcus Chen,3,103.53,310.59,Credit Card,Enterprise
+ORD-10966,2026-06-08,Pixel Studio Buds,Audio,South,Kavya Iyer,2,149.73,299.46,UPI / Instant,Enterprise
+ORD-10967,2026-06-08,Orbit Smart Watch,Wearables,West,Noah Patel,1,234.89,234.89,Wire Transfer,Mid-Market
+ORD-10968,2026-06-09,Pixel Studio Buds,Audio,East,Dev Kulkarni,2,155.11,310.22,Wire Transfer,SMB
+ORD-10969,2026-06-09,Zen UltraWide Monitor,Displays,North,Liam Carter,4,446.24,1784.96,Credit Card,Mid-Market
+ORD-10970,2026-06-10,Pixel Studio Buds,Audio,East,Daniel Ross,2,156.82,313.64,UPI / Instant,Mid-Market
+ORD-10971,2026-06-10,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,764.48,1528.96,Corporate Invoice,SMB
+ORD-10972,2026-06-10,Nimbus 5G Phone,Mobile,West,Noah Patel,1,825.71,825.71,Corporate Invoice,Enterprise
+ORD-10973,2026-06-11,Echo Home Speaker,Audio,North,Aarav Mehta,1,94.61,94.61,UPI / Instant,Mid-Market
+ORD-10974,2026-06-11,Zen UltraWide Monitor,Displays,West,Noah Patel,2,464.02,928.04,Wire Transfer,SMB
+ORD-10975,2026-06-12,Flux USB-C Dock,Accessories,South,Marcus Chen,2,68.31,136.62,UPI / Instant,Enterprise
+ORD-10976,2026-06-12,Aurora Pro Laptop,Hardware,South,Kavya Iyer,5,1301.06,6505.30,Credit Card,SMB
+ORD-10977,2026-06-12,Zen UltraWide Monitor,Displays,North,Aarav Mehta,4,441.96,1767.84,Credit Card,SMB
+ORD-10978,2026-06-13,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,2,1239.41,2478.82,Wire Transfer,Direct Consumer
+ORD-10979,2026-06-13,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,1,807.59,807.59,Credit Card,Direct Consumer
+ORD-10980,2026-06-14,Nimbus 5G Phone,Mobile,North,Liam Carter,2,762.79,1525.58,Wire Transfer,Enterprise
+ORD-10981,2026-06-14,Aurora Pro Laptop,Hardware,West,Elena Brooks,2,1361.40,2722.80,Corporate Invoice,Mid-Market
+ORD-10982,2026-06-15,Orbit Smart Watch,Wearables,South,Sofia Alvarez,4,254.00,1016.00,UPI / Instant,Direct Consumer
+ORD-10983,2026-06-15,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,4,773.38,3093.52,Corporate Invoice,Mid-Market
+ORD-10984,2026-06-15,Aurora Pro Laptop,Hardware,South,Marcus Chen,5,1234.86,6174.30,UPI / Instant,SMB
+ORD-10985,2026-06-15,Orbit Smart Watch,Wearables,South,Sofia Alvarez,4,237.76,951.04,Credit Card,Enterprise
+ORD-10986,2026-06-15,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,7,239.72,1678.04,Corporate Invoice,SMB
+ORD-10987,2026-06-15,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,2,1263.92,2527.84,UPI / Instant,Mid-Market
+ORD-10988,2026-06-15,Pixel Studio Buds,Audio,East,Hannah Kim,4,150.91,603.64,Corporate Invoice,SMB
+ORD-10989,2026-06-15,Zen UltraWide Monitor,Displays,East,Hannah Kim,3,423.36,1270.08,Wire Transfer,Mid-Market
+ORD-10990,2026-06-15,Aurora Pro Laptop,Hardware,East,Daniel Ross,2,1249.53,2499.06,Credit Card,Enterprise
+ORD-10991,2026-06-16,Pixel Studio Buds,Audio,North,Priya Nair,1,152.81,152.81,Wire Transfer,Mid-Market
+ORD-10992,2026-06-16,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,841.34,841.34,Credit Card,Enterprise
+ORD-10993,2026-06-16,Nimbus 5G Phone,Mobile,South,Kavya Iyer,2,823.20,1646.40,Corporate Invoice,Direct Consumer
+ORD-10994,2026-06-17,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,2,790.13,1580.26,UPI / Instant,Direct Consumer
+ORD-10995,2026-06-17,Aurora Pro Laptop,Hardware,West,Noah Patel,2,1259.46,2518.92,UPI / Instant,Mid-Market
+ORD-10996,2026-06-18,Aurora Pro Laptop,Hardware,South,Kavya Iyer,3,1243.25,3729.75,UPI / Instant,SMB
+ORD-10997,2026-06-18,Orbit Smart Watch,Wearables,West,Noah Patel,1,234.09,234.09,Corporate Invoice,Direct Consumer
+ORD-10998,2026-06-19,Pixel Studio Buds,Audio,North,Aarav Mehta,4,148.68,594.72,Wire Transfer,Direct Consumer
+ORD-10999,2026-06-19,Zen UltraWide Monitor,Displays,West,Noah Patel,1,467.36,467.36,Wire Transfer,Enterprise
+ORD-11000,2026-06-19,Pixel Studio Buds,Audio,West,Elena Brooks,1,152.55,152.55,UPI / Instant,SMB
+ORD-11001,2026-06-20,Echo Home Speaker,Audio,North,Liam Carter,4,96.84,387.36,Wire Transfer,SMB
+ORD-11002,2026-06-20,Flux USB-C Dock,Accessories,South,Marcus Chen,1,73.00,73.00,Wire Transfer,Enterprise
+ORD-11003,2026-06-20,Flux USB-C Dock,Accessories,West,Noah Patel,1,72.50,72.50,Corporate Invoice,Enterprise
+ORD-11004,2026-06-21,Nimbus 5G Phone,Mobile,West,Noah Patel,2,824.17,1648.34,Credit Card,SMB
+ORD-11005,2026-06-22,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1240.30,1240.30,Corporate Invoice,Direct Consumer
+ORD-11006,2026-06-22,Zen UltraWide Monitor,Displays,North,Liam Carter,5,428.78,2143.90,Wire Transfer,Direct Consumer
+ORD-11007,2026-06-23,Nimbus 5G Phone,Mobile,North,Priya Nair,2,819.06,1638.12,UPI / Instant,Enterprise
+ORD-11008,2026-06-23,Orbit Smart Watch,Wearables,North,Liam Carter,1,263.35,263.35,Wire Transfer,Enterprise
+ORD-11009,2026-06-24,Pixel Studio Buds,Audio,South,Kavya Iyer,1,154.74,154.74,Corporate Invoice,Enterprise
+ORD-11010,2026-06-24,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,2,814.33,1628.66,UPI / Instant,Enterprise
+ORD-11011,2026-06-25,Aurora Pro Laptop,Hardware,North,Liam Carter,3,1358.39,4075.17,Wire Transfer,Enterprise
+ORD-11012,2026-06-26,Flux USB-C Dock,Accessories,South,Sofia Alvarez,2,70.50,141.00,Corporate Invoice,Enterprise
+ORD-11013,2026-06-26,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,1,472.64,472.64,Corporate Invoice,Direct Consumer
+ORD-11014,2026-06-26,Zen UltraWide Monitor,Displays,North,Liam Carter,1,441.54,441.54,Credit Card,Direct Consumer
+ORD-11015,2026-06-27,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,788.63,788.63,Wire Transfer,Enterprise
+ORD-11016,2026-06-27,Orbit Smart Watch,Wearables,North,Liam Carter,1,254.66,254.66,Credit Card,Direct Consumer
+ORD-11017,2026-06-28,Nimbus 5G Phone,Mobile,North,Liam Carter,1,797.08,797.08,Credit Card,SMB
+ORD-11018,2026-06-29,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,842.99,842.99,Credit Card,Direct Consumer
+ORD-11019,2026-06-29,Orbit Smart Watch,Wearables,North,Aarav Mehta,3,252.57,757.71,Credit Card,SMB
+ORD-11020,2026-06-30,Aurora Pro Laptop,Hardware,North,Aarav Mehta,1,1359.81,1359.81,Credit Card,SMB
+ORD-11021,2026-06-30,Aurora Pro Laptop,Hardware,South,Kavya Iyer,1,1318.67,1318.67,Credit Card,Enterprise
+ORD-11022,2026-07-01,Aurora Pro Laptop,Hardware,East,Hannah Kim,1,1338.28,1338.28,UPI / Instant,Direct Consumer
+ORD-11023,2026-07-02,Orbit Smart Watch,Wearables,West,Elena Brooks,3,260.35,781.05,Credit Card,Mid-Market
+ORD-11024,2026-07-02,Flux USB-C Dock,Accessories,South,Marcus Chen,2,69.73,139.46,Credit Card,Enterprise
+ORD-11025,2026-07-03,Aurora Pro Laptop,Hardware,South,Kavya Iyer,4,1240.70,4962.80,Wire Transfer,Mid-Market
+ORD-11026,2026-07-03,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,465.00,465.00,Credit Card,Enterprise
+ORD-11027,2026-07-03,Orbit Smart Watch,Wearables,West,Noah Patel,3,243.36,730.08,UPI / Instant,Enterprise
+ORD-11028,2026-07-04,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,2,814.12,1628.24,UPI / Instant,Enterprise
+ORD-11029,2026-07-04,Orbit Smart Watch,Wearables,East,Dev Kulkarni,1,239.90,239.90,UPI / Instant,SMB
+ORD-11030,2026-07-05,Aurora Pro Laptop,Hardware,North,Priya Nair,2,1374.12,2748.24,Wire Transfer,Direct Consumer
+ORD-11031,2026-07-05,Orbit Smart Watch,Wearables,West,Elena Brooks,1,238.91,238.91,Corporate Invoice,Direct Consumer
+ORD-11032,2026-07-06,Zen UltraWide Monitor,Displays,East,Daniel Ross,1,434.47,434.47,UPI / Instant,Mid-Market
+ORD-11033,2026-07-06,Pixel Studio Buds,Audio,East,Hannah Kim,3,146.78,440.34,Corporate Invoice,Enterprise
+ORD-11034,2026-07-06,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,1,69.45,69.45,UPI / Instant,Mid-Market
+ORD-11035,2026-07-07,Orbit Smart Watch,Wearables,South,Kavya Iyer,5,240.01,1200.05,Wire Transfer,Enterprise
+ORD-11036,2026-07-08,Pixel Studio Buds,Audio,West,Noah Patel,1,143.56,143.56,UPI / Instant,Direct Consumer
+ORD-11037,2026-07-08,Echo Home Speaker,Audio,North,Liam Carter,1,100.84,100.84,Credit Card,Mid-Market
+ORD-11038,2026-07-08,Nimbus 5G Phone,Mobile,West,Elena Brooks,3,814.43,2443.29,Corporate Invoice,Direct Consumer
+ORD-11039,2026-07-09,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,1,787.32,787.32,Wire Transfer,Mid-Market
+ORD-11040,2026-07-10,Orbit Smart Watch,Wearables,East,Daniel Ross,2,259.59,519.18,Wire Transfer,SMB
+ORD-11041,2026-07-10,Nimbus 5G Phone,Mobile,North,Priya Nair,3,832.70,2498.10,Corporate Invoice,Enterprise
+ORD-11042,2026-07-11,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,442.97,442.97,Wire Transfer,Mid-Market
+ORD-11043,2026-07-11,Zen UltraWide Monitor,Displays,West,Elena Brooks,2,448.10,896.20,Corporate Invoice,Mid-Market
+ORD-11044,2026-07-12,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,240.62,240.62,UPI / Instant,Mid-Market
+ORD-11045,2026-07-12,Nimbus 5G Phone,Mobile,North,Priya Nair,4,805.84,3223.36,Wire Transfer,Mid-Market
+ORD-11046,2026-07-13,Pixel Studio Buds,Audio,North,Liam Carter,1,150.50,150.50,Corporate Invoice,SMB
+ORD-11047,2026-07-14,Zen UltraWide Monitor,Displays,West,Elena Brooks,3,439.14,1317.42,Corporate Invoice,Enterprise
+ORD-11048,2026-07-14,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,426.50,426.50,Credit Card,SMB
+ORD-11049,2026-07-15,Aurora Pro Laptop,Hardware,North,Aarav Mehta,2,1273.09,2546.18,Wire Transfer,Mid-Market
+ORD-11050,2026-07-15,Pixel Studio Buds,Audio,South,Marcus Chen,1,150.86,150.86,UPI / Instant,Direct Consumer
+ORD-11051,2026-07-15,Pixel Studio Buds,Audio,South,Marcus Chen,1,145.41,145.41,Wire Transfer,SMB
+ORD-11052,2026-07-16,Zen UltraWide Monitor,Displays,West,Noah Patel,1,457.30,457.30,UPI / Instant,Direct Consumer
+ORD-11053,2026-07-16,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,800.52,800.52,Corporate Invoice,SMB
+ORD-11054,2026-07-17,Pixel Studio Buds,Audio,North,Aarav Mehta,1,156.90,156.90,Corporate Invoice,Enterprise
+ORD-11055,2026-07-17,Zen UltraWide Monitor,Displays,West,Elena Brooks,1,469.14,469.14,Wire Transfer,Direct Consumer
+ORD-11056,2026-07-18,Echo Home Speaker,Audio,East,Hannah Kim,1,98.12,98.12,Corporate Invoice,SMB
+ORD-11057,2026-07-18,Pixel Studio Buds,Audio,North,Liam Carter,1,154.10,154.10,UPI / Instant,Enterprise
+ORD-11058,2026-07-19,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,4,806.08,3224.32,Corporate Invoice,Direct Consumer
+ORD-11059,2026-07-19,Nimbus 5G Phone,Mobile,West,Noah Patel,1,796.58,796.58,Wire Transfer,SMB
+ORD-11060,2026-07-19,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,1,458.42,458.42,UPI / Instant,Enterprise
+ORD-11061,2026-07-20,Zen UltraWide Monitor,Displays,North,Aarav Mehta,4,442.85,1771.40,UPI / Instant,Mid-Market
+ORD-11062,2026-07-20,Pixel Studio Buds,Audio,North,Aarav Mehta,1,140.26,140.26,Wire Transfer,Direct Consumer
+ORD-11063,2026-07-21,Nimbus 5G Phone,Mobile,North,Liam Carter,1,822.31,822.31,Corporate Invoice,Direct Consumer
+ORD-11064,2026-07-21,Echo Home Speaker,Audio,North,Aarav Mehta,1,102.78,102.78,Corporate Invoice,Enterprise
+ORD-11065,2026-07-22,Nimbus 5G Phone,Mobile,North,Liam Carter,2,777.47,1554.94,Credit Card,Direct Consumer
+ORD-11066,2026-07-22,Zen UltraWide Monitor,Displays,East,Daniel Ross,3,450.39,1351.17,Corporate Invoice,Mid-Market
+ORD-11067,2026-07-23,Pixel Studio Buds,Audio,North,Priya Nair,1,155.13,155.13,Wire Transfer,Mid-Market
+ORD-11068,2026-07-23,Echo Home Speaker,Audio,East,Hannah Kim,1,103.75,103.75,Corporate Invoice,Mid-Market
+ORD-11069,2026-07-24,Nimbus 5G Phone,Mobile,West,Elena Brooks,2,755.25,1510.50,UPI / Instant,Mid-Market
+ORD-11070,2026-07-24,Orbit Smart Watch,Wearables,North,Aarav Mehta,2,255.65,511.30,UPI / Instant,Direct Consumer
+ORD-11071,2026-07-24,Zen UltraWide Monitor,Displays,South,Kavya Iyer,5,426.18,2130.90,Credit Card,SMB
+ORD-11072,2026-07-25,Zen UltraWide Monitor,Displays,North,Aarav Mehta,2,446.96,893.92,Credit Card,SMB
+ORD-11073,2026-07-25,Pixel Studio Buds,Audio,West,Elena Brooks,3,155.36,466.08,Corporate Invoice,Enterprise
+ORD-11074,2026-07-25,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,822.84,822.84,Corporate Invoice,Mid-Market
+ORD-11075,2026-07-26,Pixel Studio Buds,Audio,South,Marcus Chen,1,154.73,154.73,UPI / Instant,Enterprise
+ORD-11076,2026-07-27,Aurora Pro Laptop,Hardware,North,Liam Carter,3,1247.32,3741.96,Credit Card,SMB
+ORD-11077,2026-07-28,Zen UltraWide Monitor,Displays,North,Aarav Mehta,4,450.74,1802.96,Corporate Invoice,SMB
+ORD-11078,2026-07-29,Echo Home Speaker,Audio,South,Sofia Alvarez,2,94.28,188.56,Wire Transfer,Mid-Market
+ORD-11079,2026-07-29,Orbit Smart Watch,Wearables,North,Priya Nair,3,261.81,785.43,Wire Transfer,Direct Consumer
+ORD-11080,2026-07-29,Nimbus 5G Phone,Mobile,North,Aarav Mehta,5,783.38,3916.90,UPI / Instant,SMB
+ORD-11081,2026-07-30,Flux USB-C Dock,Accessories,North,Liam Carter,1,66.24,66.24,Corporate Invoice,SMB
+ORD-11082,2026-07-31,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,803.00,803.00,Corporate Invoice,Enterprise
+ORD-11083,2026-07-31,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,1,813.76,813.76,Credit Card,Mid-Market
+ORD-11084,2026-07-31,Zen UltraWide Monitor,Displays,North,Priya Nair,2,441.94,883.88,Credit Card,Direct Consumer
+ORD-11085,2026-08-01,Pixel Studio Buds,Audio,West,Rohan Deshmukh,2,154.21,308.42,UPI / Instant,Mid-Market
+ORD-11086,2026-08-01,Aurora Pro Laptop,Hardware,West,Noah Patel,2,1326.73,2653.46,UPI / Instant,Mid-Market
+ORD-11087,2026-08-02,Echo Home Speaker,Audio,North,Liam Carter,2,97.04,194.08,Corporate Invoice,Mid-Market
+ORD-11088,2026-08-02,Pixel Studio Buds,Audio,North,Liam Carter,2,140.30,280.60,Credit Card,SMB
+ORD-11089,2026-08-03,Nimbus 5G Phone,Mobile,South,Kavya Iyer,2,756.81,1513.62,Wire Transfer,Mid-Market
+ORD-11090,2026-08-03,Nimbus 5G Phone,Mobile,West,Noah Patel,1,839.60,839.60,Corporate Invoice,SMB
+ORD-11091,2026-08-03,Nimbus 5G Phone,Mobile,North,Liam Carter,3,754.86,2264.58,Corporate Invoice,SMB
+ORD-11092,2026-08-04,Aurora Pro Laptop,Hardware,East,Hannah Kim,1,1253.14,1253.14,Credit Card,Direct Consumer
+ORD-11093,2026-08-04,Pixel Studio Buds,Audio,North,Liam Carter,2,144.04,288.08,Corporate Invoice,SMB
+ORD-11094,2026-08-05,Orbit Smart Watch,Wearables,North,Priya Nair,1,239.81,239.81,UPI / Instant,Direct Consumer
+ORD-11095,2026-08-05,Aurora Pro Laptop,Hardware,North,Liam Carter,3,1366.31,4098.93,UPI / Instant,SMB
+ORD-11096,2026-08-06,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,431.57,431.57,UPI / Instant,Mid-Market
+ORD-11097,2026-08-06,Orbit Smart Watch,Wearables,East,Dev Kulkarni,1,257.40,257.40,Credit Card,Direct Consumer
+ORD-11098,2026-08-07,Zen UltraWide Monitor,Displays,West,Elena Brooks,2,461.66,923.32,UPI / Instant,Direct Consumer
+ORD-11099,2026-08-07,Pixel Studio Buds,Audio,North,Priya Nair,1,141.55,141.55,Wire Transfer,SMB
+ORD-11100,2026-08-08,Pixel Studio Buds,Audio,North,Priya Nair,1,145.12,145.12,Corporate Invoice,Enterprise
+ORD-11101,2026-08-08,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,4,1221.71,4886.84,Wire Transfer,Mid-Market
+ORD-11102,2026-08-09,Flux USB-C Dock,Accessories,East,Hannah Kim,1,67.41,67.41,Credit Card,Mid-Market
+ORD-11103,2026-08-09,Aurora Pro Laptop,Hardware,East,Hannah Kim,4,1246.37,4985.48,Corporate Invoice,Direct Consumer
+ORD-11104,2026-08-09,Pixel Studio Buds,Audio,South,Marcus Chen,2,148.80,297.60,Wire Transfer,SMB
+ORD-11105,2026-08-10,Flux USB-C Dock,Accessories,South,Kavya Iyer,1,72.49,72.49,Wire Transfer,SMB
+ORD-11106,2026-08-10,Pixel Studio Buds,Audio,South,Sofia Alvarez,1,150.89,150.89,UPI / Instant,Mid-Market
+ORD-11107,2026-08-11,Flux USB-C Dock,Accessories,East,Dev Kulkarni,1,65.62,65.62,Corporate Invoice,Mid-Market
+ORD-11108,2026-08-11,Orbit Smart Watch,Wearables,East,Daniel Ross,4,260.24,1040.96,UPI / Instant,Direct Consumer
+ORD-11109,2026-08-12,Nimbus 5G Phone,Mobile,East,Daniel Ross,4,807.25,3229.00,Corporate Invoice,SMB
+ORD-11110,2026-08-12,Flux USB-C Dock,Accessories,East,Dev Kulkarni,2,71.29,142.58,Wire Transfer,Direct Consumer
+ORD-11111,2026-08-13,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,845.70,845.70,Corporate Invoice,Enterprise
+ORD-11112,2026-08-13,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,1,1266.01,1266.01,Corporate Invoice,Enterprise
+ORD-11113,2026-08-14,Pixel Studio Buds,Audio,North,Aarav Mehta,2,142.03,284.06,UPI / Instant,Enterprise
+ORD-11114,2026-08-14,Aurora Pro Laptop,Hardware,North,Aarav Mehta,1,1361.71,1361.71,Corporate Invoice,Mid-Market
+ORD-11115,2026-08-15,Aurora Pro Laptop,Hardware,South,Kavya Iyer,1,1279.94,1279.94,Wire Transfer,Enterprise
+ORD-11116,2026-08-15,Aurora Pro Laptop,Hardware,North,Priya Nair,2,1236.77,2473.54,Credit Card,Mid-Market
+ORD-11117,2026-08-15,Flux USB-C Dock,Accessories,South,Kavya Iyer,1,69.18,69.18,Credit Card,Mid-Market
+ORD-11118,2026-08-16,Flux USB-C Dock,Accessories,North,Priya Nair,1,67.65,67.65,Corporate Invoice,Mid-Market
+ORD-11119,2026-08-16,Pixel Studio Buds,Audio,West,Elena Brooks,3,156.88,470.64,Corporate Invoice,Mid-Market
+ORD-11120,2026-08-17,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,468.96,468.96,Corporate Invoice,SMB
+ORD-11121,2026-08-18,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,1,1330.06,1330.06,UPI / Instant,Mid-Market
+ORD-11122,2026-08-18,Orbit Smart Watch,Wearables,South,Marcus Chen,2,253.79,507.58,Credit Card,Direct Consumer
+ORD-11123,2026-08-18,Flux USB-C Dock,Accessories,South,Kavya Iyer,2,72.09,144.18,Wire Transfer,SMB
+ORD-11124,2026-08-19,Zen UltraWide Monitor,Displays,South,Kavya Iyer,1,472.66,472.66,Corporate Invoice,Direct Consumer
+ORD-11125,2026-08-19,Echo Home Speaker,Audio,East,Daniel Ross,1,100.27,100.27,UPI / Instant,Direct Consumer
+ORD-11126,2026-08-20,Pixel Studio Buds,Audio,South,Kavya Iyer,1,154.31,154.31,Wire Transfer,Direct Consumer
+ORD-11127,2026-08-20,Flux USB-C Dock,Accessories,East,Hannah Kim,1,68.56,68.56,Credit Card,Mid-Market
+ORD-11128,2026-08-20,Orbit Smart Watch,Wearables,North,Aarav Mehta,3,253.77,761.31,Credit Card,Enterprise
+ORD-11129,2026-08-21,Aurora Pro Laptop,Hardware,East,Hannah Kim,4,1340.51,5362.04,UPI / Instant,SMB
+ORD-11130,2026-08-21,Pixel Studio Buds,Audio,East,Daniel Ross,1,142.49,142.49,Corporate Invoice,Enterprise
+ORD-11131,2026-08-21,Pixel Studio Buds,Audio,East,Daniel Ross,3,150.80,452.40,Wire Transfer,Mid-Market
+ORD-11132,2026-08-22,Pixel Studio Buds,Audio,West,Noah Patel,3,157.34,472.02,Corporate Invoice,Direct Consumer
+ORD-11133,2026-08-22,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,783.68,783.68,UPI / Instant,SMB
+ORD-11134,2026-08-22,Aurora Pro Laptop,Hardware,West,Elena Brooks,4,1310.99,5243.96,Credit Card,Mid-Market
+ORD-11135,2026-08-23,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,786.06,786.06,UPI / Instant,SMB
+ORD-11136,2026-08-23,Orbit Smart Watch,Wearables,North,Priya Nair,1,259.53,259.53,Wire Transfer,Enterprise
+ORD-11137,2026-08-24,Echo Home Speaker,Audio,West,Elena Brooks,1,96.43,96.43,Credit Card,SMB
+ORD-11138,2026-08-24,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,1,832.33,832.33,Corporate Invoice,SMB
+ORD-11139,2026-08-24,Nimbus 5G Phone,Mobile,North,Priya Nair,1,828.74,828.74,UPI / Instant,Direct Consumer
+ORD-11140,2026-08-25,Pixel Studio Buds,Audio,South,Sofia Alvarez,2,156.57,313.14,UPI / Instant,Direct Consumer
+ORD-11141,2026-08-25,Pixel Studio Buds,Audio,North,Liam Carter,4,142.91,571.64,Credit Card,SMB
+ORD-11142,2026-08-26,Pixel Studio Buds,Audio,East,Hannah Kim,1,149.50,149.50,Wire Transfer,Mid-Market
+ORD-11143,2026-08-26,Flux USB-C Dock,Accessories,South,Sofia Alvarez,1,65.94,65.94,Credit Card,Direct Consumer
+ORD-11144,2026-08-27,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,448.05,448.05,UPI / Instant,Enterprise
+ORD-11145,2026-08-27,Pixel Studio Buds,Audio,North,Liam Carter,1,153.04,153.04,Credit Card,SMB
+ORD-11146,2026-08-28,Nimbus 5G Phone,Mobile,East,Hannah Kim,2,767.19,1534.38,Credit Card,Enterprise
+ORD-11147,2026-08-28,Flux USB-C Dock,Accessories,North,Aarav Mehta,1,69.13,69.13,Wire Transfer,SMB
+ORD-11148,2026-08-28,Flux USB-C Dock,Accessories,South,Marcus Chen,1,65.84,65.84,Corporate Invoice,Mid-Market
+ORD-11149,2026-08-29,Flux USB-C Dock,Accessories,South,Marcus Chen,3,73.07,219.21,Credit Card,SMB
+ORD-11150,2026-08-29,Echo Home Speaker,Audio,South,Marcus Chen,2,98.35,196.70,Credit Card,Enterprise
+ORD-11151,2026-08-29,Aurora Pro Laptop,Hardware,West,Noah Patel,4,1256.12,5024.48,Corporate Invoice,Mid-Market
+ORD-11152,2026-08-30,Pixel Studio Buds,Audio,North,Priya Nair,5,152.62,763.10,Wire Transfer,SMB
+ORD-11153,2026-08-30,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1347.77,1347.77,Credit Card,Mid-Market
+ORD-11154,2026-08-30,Echo Home Speaker,Audio,South,Sofia Alvarez,2,99.22,198.44,Credit Card,SMB
+ORD-11155,2026-08-31,Pixel Studio Buds,Audio,North,Liam Carter,2,140.16,280.32,Corporate Invoice,Direct Consumer
+ORD-11156,2026-08-31,Aurora Pro Laptop,Hardware,North,Aarav Mehta,2,1234.75,2469.50,Wire Transfer,Direct Consumer
+ORD-11157,2026-09-01,Flux USB-C Dock,Accessories,West,Elena Brooks,5,66.28,331.40,Credit Card,Mid-Market
+ORD-11158,2026-09-02,Flux USB-C Dock,Accessories,East,Hannah Kim,2,68.54,137.08,Corporate Invoice,SMB
+ORD-11159,2026-09-03,Flux USB-C Dock,Accessories,West,Noah Patel,2,70.56,141.12,Credit Card,Mid-Market
+ORD-11160,2026-09-03,Nimbus 5G Phone,Mobile,North,Aarav Mehta,4,808.79,3235.16,UPI / Instant,SMB
+ORD-11161,2026-09-04,Pixel Studio Buds,Audio,West,Noah Patel,1,146.89,146.89,UPI / Instant,Mid-Market
+ORD-11162,2026-09-04,Aurora Pro Laptop,Hardware,North,Priya Nair,4,1243.39,4973.56,UPI / Instant,Enterprise
+ORD-11163,2026-09-05,Flux USB-C Dock,Accessories,South,Kavya Iyer,2,69.53,139.06,UPI / Instant,Mid-Market
+ORD-11164,2026-09-05,Nimbus 5G Phone,Mobile,East,Hannah Kim,1,843.49,843.49,UPI / Instant,Enterprise
+ORD-11165,2026-09-05,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1272.40,1272.40,Credit Card,Mid-Market
+ORD-11166,2026-09-06,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,1,760.45,760.45,UPI / Instant,Mid-Market
+ORD-11167,2026-09-06,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,2,1357.53,2715.06,Corporate Invoice,Enterprise
+ORD-11168,2026-09-07,Orbit Smart Watch,Wearables,North,Priya Nair,2,260.85,521.70,UPI / Instant,Mid-Market
+ORD-11169,2026-09-07,Pixel Studio Buds,Audio,North,Liam Carter,2,154.16,308.32,Corporate Invoice,Mid-Market
+ORD-11170,2026-09-08,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,2,1243.30,2486.60,Wire Transfer,Enterprise
+ORD-11171,2026-09-09,Flux USB-C Dock,Accessories,South,Kavya Iyer,2,68.32,136.64,Corporate Invoice,Enterprise
+ORD-11172,2026-09-09,Flux USB-C Dock,Accessories,South,Sofia Alvarez,1,72.75,72.75,UPI / Instant,Mid-Market
+ORD-11173,2026-09-09,Echo Home Speaker,Audio,East,Hannah Kim,3,103.10,309.30,Credit Card,Enterprise
+ORD-11174,2026-09-10,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,3,1307.44,3922.32,Corporate Invoice,Direct Consumer
+ORD-11175,2026-09-10,Aurora Pro Laptop,Hardware,East,Daniel Ross,2,1334.98,2669.96,Corporate Invoice,Mid-Market
+ORD-11176,2026-09-11,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,151.08,151.08,Credit Card,SMB
+ORD-11177,2026-09-11,Pixel Studio Buds,Audio,South,Kavya Iyer,5,151.88,759.40,Credit Card,SMB
+ORD-11178,2026-09-11,Flux USB-C Dock,Accessories,South,Sofia Alvarez,4,66.31,265.24,Wire Transfer,Direct Consumer
+ORD-11179,2026-09-12,Flux USB-C Dock,Accessories,West,Elena Brooks,1,72.89,72.89,Wire Transfer,Direct Consumer
+ORD-11180,2026-09-12,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,1,797.38,797.38,Wire Transfer,Enterprise
+ORD-11181,2026-09-12,Pixel Studio Buds,Audio,West,Rohan Deshmukh,4,156.67,626.68,Credit Card,Direct Consumer
+ORD-11182,2026-09-13,Echo Home Speaker,Audio,North,Aarav Mehta,2,96.96,193.92,Wire Transfer,Enterprise
+ORD-11183,2026-09-13,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,760.78,760.78,Corporate Invoice,Enterprise
+ORD-11184,2026-09-13,Orbit Smart Watch,Wearables,East,Hannah Kim,1,248.62,248.62,UPI / Instant,SMB
+ORD-11185,2026-09-14,Zen UltraWide Monitor,Displays,West,Elena Brooks,1,431.88,431.88,Wire Transfer,Enterprise
+ORD-11186,2026-09-14,Zen UltraWide Monitor,Displays,East,Dev Kulkarni,1,462.31,462.31,Credit Card,Mid-Market
+ORD-11187,2026-09-15,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,791.43,791.43,Wire Transfer,Direct Consumer
+ORD-11188,2026-09-15,Nimbus 5G Phone,Mobile,North,Priya Nair,4,845.30,3381.20,Credit Card,Mid-Market
+ORD-11189,2026-09-15,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,256.50,256.50,Corporate Invoice,SMB
+ORD-11190,2026-09-16,Echo Home Speaker,Audio,West,Rohan Deshmukh,4,102.48,409.92,UPI / Instant,Enterprise
+ORD-11191,2026-09-16,Orbit Smart Watch,Wearables,South,Kavya Iyer,1,258.86,258.86,Corporate Invoice,Direct Consumer
+ORD-11192,2026-09-16,Pixel Studio Buds,Audio,West,Elena Brooks,1,141.54,141.54,Corporate Invoice,Mid-Market
+ORD-11193,2026-09-17,Orbit Smart Watch,Wearables,North,Aarav Mehta,3,263.77,791.31,UPI / Instant,SMB
+ORD-11194,2026-09-17,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,2,449.13,898.26,UPI / Instant,Enterprise
+ORD-11195,2026-09-18,Orbit Smart Watch,Wearables,North,Aarav Mehta,1,235.21,235.21,UPI / Instant,Direct Consumer
+ORD-11196,2026-09-18,Zen UltraWide Monitor,Displays,South,Kavya Iyer,3,442.55,1327.65,Wire Transfer,SMB
+ORD-11197,2026-09-18,Flux USB-C Dock,Accessories,North,Priya Nair,1,69.08,69.08,Credit Card,Mid-Market
+ORD-11198,2026-09-19,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,836.88,836.88,UPI / Instant,Enterprise
+ORD-11199,2026-09-19,Aurora Pro Laptop,Hardware,South,Kavya Iyer,1,1264.73,1264.73,Credit Card,Mid-Market
+ORD-11200,2026-09-20,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,422.80,422.80,UPI / Instant,Mid-Market
+ORD-11201,2026-09-20,Pixel Studio Buds,Audio,West,Noah Patel,2,146.70,293.40,Wire Transfer,Enterprise
+ORD-11202,2026-09-21,Echo Home Speaker,Audio,North,Liam Carter,2,93.55,187.10,UPI / Instant,Enterprise
+ORD-11203,2026-09-21,Zen UltraWide Monitor,Displays,North,Liam Carter,2,438.30,876.60,Corporate Invoice,Direct Consumer
+ORD-11204,2026-09-22,Pixel Studio Buds,Audio,North,Aarav Mehta,1,152.78,152.78,Wire Transfer,Direct Consumer
+ORD-11205,2026-09-22,Zen UltraWide Monitor,Displays,South,Marcus Chen,1,444.64,444.64,Credit Card,Enterprise
+ORD-11206,2026-09-23,Flux USB-C Dock,Accessories,North,Liam Carter,1,72.91,72.91,UPI / Instant,SMB
+ORD-11207,2026-09-23,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,5,430.98,2154.90,Corporate Invoice,SMB
+ORD-11208,2026-09-24,Orbit Smart Watch,Wearables,North,Aarav Mehta,1,240.57,240.57,Credit Card,Direct Consumer
+ORD-11209,2026-09-24,Pixel Studio Buds,Audio,West,Noah Patel,2,144.69,289.38,UPI / Instant,Mid-Market
+ORD-11210,2026-09-25,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1227.15,1227.15,UPI / Instant,Direct Consumer
+ORD-11211,2026-09-25,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,774.93,1549.86,UPI / Instant,SMB
+ORD-11212,2026-09-26,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,841.80,841.80,Wire Transfer,SMB
+ORD-11213,2026-09-26,Zen UltraWide Monitor,Displays,South,Marcus Chen,5,455.79,2278.95,Credit Card,Direct Consumer
+ORD-11214,2026-09-27,Flux USB-C Dock,Accessories,North,Aarav Mehta,2,72.96,145.92,Credit Card,SMB
+ORD-11215,2026-09-27,Pixel Studio Buds,Audio,East,Hannah Kim,3,151.40,454.20,UPI / Instant,Direct Consumer
+ORD-11216,2026-09-28,Nimbus 5G Phone,Mobile,West,Elena Brooks,1,773.28,773.28,Corporate Invoice,Mid-Market
+ORD-11217,2026-09-28,Echo Home Speaker,Audio,North,Aarav Mehta,1,102.75,102.75,UPI / Instant,Enterprise
+ORD-11218,2026-09-29,Pixel Studio Buds,Audio,South,Kavya Iyer,1,155.89,155.89,Corporate Invoice,SMB
+ORD-11219,2026-09-29,Nimbus 5G Phone,Mobile,North,Priya Nair,1,838.23,838.23,Corporate Invoice,Enterprise
+ORD-11220,2026-09-30,Pixel Studio Buds,Audio,South,Sofia Alvarez,1,146.93,146.93,Credit Card,Direct Consumer
+ORD-11221,2026-09-30,Pixel Studio Buds,Audio,South,Kavya Iyer,1,153.83,153.83,Wire Transfer,Enterprise
+ORD-11222,2026-10-01,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,2,1348.61,2697.22,Credit Card,Enterprise
+ORD-11223,2026-10-01,Zen UltraWide Monitor,Displays,West,Elena Brooks,3,438.62,1315.86,Corporate Invoice,Enterprise
+ORD-11224,2026-10-01,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,2,1224.37,2448.74,Credit Card,Enterprise
+ORD-11225,2026-10-02,Orbit Smart Watch,Wearables,East,Dev Kulkarni,1,240.76,240.76,UPI / Instant,Mid-Market
+ORD-11226,2026-10-02,Nimbus 5G Phone,Mobile,South,Kavya Iyer,4,816.68,3266.72,Credit Card,Mid-Market
+ORD-11227,2026-10-02,Flux USB-C Dock,Accessories,North,Priya Nair,1,69.96,69.96,Credit Card,Mid-Market
+ORD-11228,2026-10-03,Aurora Pro Laptop,Hardware,North,Aarav Mehta,1,1303.75,1303.75,UPI / Instant,SMB
+ORD-11229,2026-10-03,Nimbus 5G Phone,Mobile,South,Marcus Chen,2,778.58,1557.16,Credit Card,Mid-Market
+ORD-11230,2026-10-03,Zen UltraWide Monitor,Displays,West,Elena Brooks,3,460.39,1381.17,Credit Card,SMB
+ORD-11231,2026-10-03,Echo Home Speaker,Audio,East,Daniel Ross,1,94.82,94.82,Corporate Invoice,SMB
+ORD-11232,2026-10-04,Zen UltraWide Monitor,Displays,North,Liam Carter,1,461.22,461.22,UPI / Instant,Enterprise
+ORD-11233,2026-10-04,Flux USB-C Dock,Accessories,North,Priya Nair,1,68.95,68.95,Corporate Invoice,SMB
+ORD-11234,2026-10-04,Zen UltraWide Monitor,Displays,South,Marcus Chen,1,472.92,472.92,UPI / Instant,Mid-Market
+ORD-11235,2026-10-05,Orbit Smart Watch,Wearables,West,Noah Patel,3,245.55,736.65,Corporate Invoice,SMB
+ORD-11236,2026-10-05,Pixel Studio Buds,Audio,South,Kavya Iyer,2,144.27,288.54,Credit Card,Enterprise
+ORD-11237,2026-10-05,Echo Home Speaker,Audio,West,Elena Brooks,4,104.00,416.00,Credit Card,Direct Consumer
+ORD-11238,2026-10-06,Echo Home Speaker,Audio,South,Kavya Iyer,1,94.77,94.77,Corporate Invoice,Mid-Market
+ORD-11239,2026-10-06,Echo Home Speaker,Audio,North,Aarav Mehta,1,101.33,101.33,UPI / Instant,Mid-Market
+ORD-11240,2026-10-06,Aurora Pro Laptop,Hardware,East,Hannah Kim,1,1237.58,1237.58,Credit Card,Mid-Market
+ORD-11241,2026-10-07,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,758.45,758.45,Corporate Invoice,Enterprise
+ORD-11242,2026-10-07,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,842.03,1684.06,Corporate Invoice,Mid-Market
+ORD-11243,2026-10-07,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,761.73,761.73,Credit Card,Direct Consumer
+ORD-11244,2026-10-08,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,147.63,147.63,Corporate Invoice,SMB
+ORD-11245,2026-10-08,Echo Home Speaker,Audio,East,Daniel Ross,1,95.76,95.76,UPI / Instant,Mid-Market
+ORD-11246,2026-10-09,Zen UltraWide Monitor,Displays,East,Daniel Ross,1,455.41,455.41,UPI / Instant,Mid-Market
+ORD-11247,2026-10-09,Echo Home Speaker,Audio,East,Daniel Ross,3,102.76,308.28,Corporate Invoice,Mid-Market
+ORD-11248,2026-10-09,Pixel Studio Buds,Audio,West,Elena Brooks,1,154.42,154.42,Corporate Invoice,Enterprise
+ORD-11249,2026-10-10,Aurora Pro Laptop,Hardware,South,Marcus Chen,1,1265.05,1265.05,Credit Card,Enterprise
+ORD-11250,2026-10-10,Orbit Smart Watch,Wearables,South,Marcus Chen,1,240.09,240.09,Credit Card,Mid-Market
+ORD-11251,2026-10-10,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,2,1344.24,2688.48,Credit Card,Enterprise
+ORD-11252,2026-10-11,Nimbus 5G Phone,Mobile,East,Hannah Kim,4,799.02,3196.08,Wire Transfer,SMB
+ORD-11253,2026-10-11,Pixel Studio Buds,Audio,East,Daniel Ross,2,145.98,291.96,Credit Card,SMB
+ORD-11254,2026-10-12,Aurora Pro Laptop,Hardware,South,Marcus Chen,2,1353.87,2707.74,Wire Transfer,Enterprise
+ORD-11255,2026-10-12,Pixel Studio Buds,Audio,North,Liam Carter,1,152.91,152.91,UPI / Instant,Direct Consumer
+ORD-11256,2026-10-12,Pixel Studio Buds,Audio,South,Kavya Iyer,5,149.03,745.15,Wire Transfer,Mid-Market
+ORD-11257,2026-10-13,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,819.40,819.40,Corporate Invoice,Mid-Market
+ORD-11258,2026-10-13,Flux USB-C Dock,Accessories,South,Kavya Iyer,2,73.09,146.18,Credit Card,Direct Consumer
+ORD-11259,2026-10-14,Echo Home Speaker,Audio,West,Rohan Deshmukh,2,98.46,196.92,UPI / Instant,Direct Consumer
+ORD-11260,2026-10-14,Nimbus 5G Phone,Mobile,North,Priya Nair,1,757.88,757.88,Corporate Invoice,Mid-Market
+ORD-11261,2026-10-15,Nimbus 5G Phone,Mobile,East,Daniel Ross,4,841.17,3364.68,Corporate Invoice,Enterprise
+ORD-11262,2026-10-15,Echo Home Speaker,Audio,West,Noah Patel,4,94.59,378.36,Wire Transfer,SMB
+ORD-11263,2026-10-15,Orbit Smart Watch,Wearables,North,Aarav Mehta,2,249.18,498.36,Wire Transfer,Direct Consumer
+ORD-11264,2026-10-16,Aurora Pro Laptop,Hardware,East,Dev Kulkarni,3,1259.22,3777.66,Credit Card,Enterprise
+ORD-11265,2026-10-16,Aurora Pro Laptop,Hardware,West,Noah Patel,1,1232.44,1232.44,Corporate Invoice,Direct Consumer
+ORD-11266,2026-10-16,Pixel Studio Buds,Audio,West,Elena Brooks,2,156.15,312.30,Corporate Invoice,Enterprise
+ORD-11267,2026-10-16,Nimbus 5G Phone,Mobile,North,Priya Nair,3,770.19,2310.57,Wire Transfer,Enterprise
+ORD-11268,2026-10-17,Orbit Smart Watch,Wearables,North,Liam Carter,1,242.38,242.38,Credit Card,SMB
+ORD-11269,2026-10-17,Flux USB-C Dock,Accessories,North,Aarav Mehta,1,65.12,65.12,Corporate Invoice,Enterprise
+ORD-11270,2026-10-17,Pixel Studio Buds,Audio,South,Marcus Chen,1,143.84,143.84,Credit Card,Direct Consumer
+ORD-11271,2026-10-18,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,777.32,777.32,Credit Card,Mid-Market
+ORD-11272,2026-10-18,Pixel Studio Buds,Audio,East,Daniel Ross,1,156.03,156.03,UPI / Instant,Direct Consumer
+ORD-11273,2026-10-18,Aurora Pro Laptop,Hardware,East,Hannah Kim,5,1267.34,6336.70,UPI / Instant,Mid-Market
+ORD-11274,2026-10-19,Zen UltraWide Monitor,Displays,South,Kavya Iyer,5,445.59,2227.95,Corporate Invoice,Direct Consumer
+ORD-11275,2026-10-19,Orbit Smart Watch,Wearables,East,Dev Kulkarni,1,254.02,254.02,UPI / Instant,Mid-Market
+ORD-11276,2026-10-19,Flux USB-C Dock,Accessories,East,Daniel Ross,3,70.93,212.79,Credit Card,Enterprise
+ORD-11277,2026-10-20,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,3,815.68,2447.04,Wire Transfer,SMB
+ORD-11278,2026-10-20,Aurora Pro Laptop,Hardware,West,Rohan Deshmukh,2,1320.65,2641.30,Credit Card,Enterprise
+ORD-11279,2026-10-20,Pixel Studio Buds,Audio,North,Liam Carter,2,143.03,286.06,Corporate Invoice,Enterprise
+ORD-11280,2026-10-21,Nimbus 5G Phone,Mobile,South,Kavya Iyer,1,785.94,785.94,Wire Transfer,Direct Consumer
+ORD-11281,2026-10-21,Orbit Smart Watch,Wearables,East,Daniel Ross,2,263.91,527.82,Corporate Invoice,Mid-Market
+ORD-11282,2026-10-22,Orbit Smart Watch,Wearables,West,Elena Brooks,1,239.31,239.31,Corporate Invoice,Mid-Market
+ORD-11283,2026-10-22,Orbit Smart Watch,Wearables,North,Priya Nair,1,259.31,259.31,Corporate Invoice,SMB
+ORD-11284,2026-10-22,Pixel Studio Buds,Audio,East,Dev Kulkarni,5,154.47,772.35,Credit Card,Enterprise
+ORD-11285,2026-10-23,Flux USB-C Dock,Accessories,North,Liam Carter,3,72.54,217.62,Credit Card,SMB
+ORD-11286,2026-10-23,Orbit Smart Watch,Wearables,South,Sofia Alvarez,1,246.63,246.63,UPI / Instant,SMB
+ORD-11287,2026-10-23,Orbit Smart Watch,Wearables,North,Priya Nair,4,244.54,978.16,Corporate Invoice,Mid-Market
+ORD-11288,2026-10-24,Pixel Studio Buds,Audio,South,Kavya Iyer,5,149.14,745.70,Wire Transfer,Direct Consumer
+ORD-11289,2026-10-24,Nimbus 5G Phone,Mobile,East,Hannah Kim,3,837.37,2512.11,Corporate Invoice,Enterprise
+ORD-11290,2026-10-24,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,6,1270.55,7623.30,UPI / Instant,Direct Consumer
+ORD-11291,2026-10-24,Flux USB-C Dock,Accessories,North,Priya Nair,4,68.12,272.48,Credit Card,Direct Consumer
+ORD-11292,2026-10-24,Orbit Smart Watch,Wearables,North,Liam Carter,4,239.25,957.00,Wire Transfer,SMB
+ORD-11293,2026-10-24,Zen UltraWide Monitor,Displays,North,Aarav Mehta,5,453.15,2265.75,Corporate Invoice,Direct Consumer
+ORD-11294,2026-10-24,Orbit Smart Watch,Wearables,North,Liam Carter,3,240.15,720.45,Credit Card,Enterprise
+ORD-11295,2026-10-24,Aurora Pro Laptop,Hardware,South,Kavya Iyer,4,1305.81,5223.24,Credit Card,SMB
+ORD-11296,2026-10-24,Aurora Pro Laptop,Hardware,South,Marcus Chen,4,1250.14,5000.56,UPI / Instant,Mid-Market
+ORD-11297,2026-10-24,Orbit Smart Watch,Wearables,North,Priya Nair,6,235.61,1413.66,Credit Card,Direct Consumer
+ORD-11298,2026-10-24,Orbit Smart Watch,Wearables,South,Sofia Alvarez,4,247.78,991.12,Credit Card,Enterprise
+ORD-11299,2026-10-24,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,3,838.57,2515.71,UPI / Instant,Mid-Market
+ORD-11300,2026-10-24,Zen UltraWide Monitor,Displays,North,Aarav Mehta,5,426.17,2130.85,Corporate Invoice,Mid-Market
+ORD-11301,2026-10-24,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,2,837.70,1675.40,Credit Card,Enterprise
+ORD-11302,2026-10-24,Nimbus 5G Phone,Mobile,West,Noah Patel,3,766.25,2298.75,Wire Transfer,Direct Consumer
+ORD-11303,2026-10-24,Nimbus 5G Phone,Mobile,North,Aarav Mehta,3,771.80,2315.40,Wire Transfer,Enterprise
+ORD-11304,2026-10-25,Nimbus 5G Phone,Mobile,North,Liam Carter,2,763.20,1526.40,Wire Transfer,Mid-Market
+ORD-11305,2026-10-25,Flux USB-C Dock,Accessories,West,Noah Patel,2,68.73,137.46,Corporate Invoice,Mid-Market
+ORD-11306,2026-10-26,Flux USB-C Dock,Accessories,North,Aarav Mehta,2,72.21,144.42,Wire Transfer,Direct Consumer
+ORD-11307,2026-10-26,Aurora Pro Laptop,Hardware,South,Sofia Alvarez,1,1344.84,1344.84,Corporate Invoice,Mid-Market
+ORD-11308,2026-10-26,Zen UltraWide Monitor,Displays,South,Marcus Chen,3,455.62,1366.86,Corporate Invoice,Mid-Market
+ORD-11309,2026-10-26,Orbit Smart Watch,Wearables,West,Noah Patel,3,247.49,742.47,Credit Card,Direct Consumer
+ORD-11310,2026-10-27,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,4,450.64,1802.56,Corporate Invoice,Enterprise
+ORD-11311,2026-10-27,Nimbus 5G Phone,Mobile,West,Rohan Deshmukh,1,758.02,758.02,Wire Transfer,Mid-Market
+ORD-11312,2026-10-28,Aurora Pro Laptop,Hardware,North,Aarav Mehta,2,1254.38,2508.76,Wire Transfer,Direct Consumer
+ORD-11313,2026-10-28,Orbit Smart Watch,Wearables,West,Noah Patel,1,240.56,240.56,Wire Transfer,SMB
+ORD-11314,2026-10-28,Flux USB-C Dock,Accessories,South,Sofia Alvarez,1,72.25,72.25,Corporate Invoice,SMB
+ORD-11315,2026-10-29,Echo Home Speaker,Audio,North,Aarav Mehta,3,98.98,296.94,Wire Transfer,Mid-Market
+ORD-11316,2026-10-29,Aurora Pro Laptop,Hardware,North,Priya Nair,2,1257.91,2515.82,Credit Card,Mid-Market
+ORD-11317,2026-10-29,Pixel Studio Buds,Audio,East,Dev Kulkarni,4,145.14,580.56,Corporate Invoice,Enterprise
+ORD-11318,2026-10-30,Orbit Smart Watch,Wearables,West,Rohan Deshmukh,1,236.90,236.90,Corporate Invoice,SMB
+ORD-11319,2026-10-30,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,825.33,825.33,Corporate Invoice,SMB
+ORD-11320,2026-10-30,Zen UltraWide Monitor,Displays,South,Marcus Chen,2,456.60,913.20,Credit Card,Direct Consumer
+ORD-11321,2026-10-31,Aurora Pro Laptop,Hardware,North,Aarav Mehta,1,1375.93,1375.93,Corporate Invoice,Mid-Market
+ORD-11322,2026-10-31,Aurora Pro Laptop,Hardware,South,Marcus Chen,3,1304.85,3914.55,Credit Card,Direct Consumer
+ORD-11323,2026-10-31,Echo Home Speaker,Audio,North,Aarav Mehta,1,104.31,104.31,Credit Card,Mid-Market
+ORD-11324,2026-10-31,Pixel Studio Buds,Audio,South,Marcus Chen,1,143.11,143.11,UPI / Instant,SMB
+ORD-11325,2026-11-01,Nimbus 5G Phone,Mobile,North,Liam Carter,4,843.66,3374.64,Corporate Invoice,SMB
+ORD-11326,2026-11-01,Pixel Studio Buds,Audio,West,Rohan Deshmukh,2,151.88,303.76,Wire Transfer,Mid-Market
+ORD-11327,2026-11-02,Nimbus 5G Phone,Mobile,North,Priya Nair,2,784.91,1569.82,UPI / Instant,SMB
+ORD-11328,2026-11-02,Pixel Studio Buds,Audio,North,Aarav Mehta,1,148.90,148.90,UPI / Instant,Enterprise
+ORD-11329,2026-11-02,Nimbus 5G Phone,Mobile,South,Kavya Iyer,2,783.70,1567.40,Wire Transfer,SMB
+ORD-11330,2026-11-03,Zen UltraWide Monitor,Displays,North,Liam Carter,1,429.07,429.07,Wire Transfer,Mid-Market
+ORD-11331,2026-11-03,Zen UltraWide Monitor,Displays,South,Kavya Iyer,3,432.19,1296.57,Wire Transfer,Mid-Market
+ORD-11332,2026-11-03,Pixel Studio Buds,Audio,East,Daniel Ross,2,142.69,285.38,Credit Card,SMB
+ORD-11333,2026-11-04,Echo Home Speaker,Audio,North,Aarav Mehta,1,99.37,99.37,Wire Transfer,Mid-Market
+ORD-11334,2026-11-04,Flux USB-C Dock,Accessories,North,Priya Nair,1,68.15,68.15,Corporate Invoice,SMB
+ORD-11335,2026-11-05,Nimbus 5G Phone,Mobile,North,Liam Carter,1,840.04,840.04,UPI / Instant,Mid-Market
+ORD-11336,2026-11-05,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,2,450.00,900.00,Credit Card,SMB
+ORD-11337,2026-11-06,Flux USB-C Dock,Accessories,North,Aarav Mehta,4,69.62,278.48,UPI / Instant,Enterprise
+ORD-11338,2026-11-06,Aurora Pro Laptop,Hardware,North,Liam Carter,2,1284.12,2568.24,Corporate Invoice,Enterprise
+ORD-11339,2026-11-06,Pixel Studio Buds,Audio,East,Hannah Kim,2,143.12,286.24,UPI / Instant,Mid-Market
+ORD-11340,2026-11-06,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,1,768.81,768.81,Corporate Invoice,SMB
+ORD-11341,2026-11-07,Pixel Studio Buds,Audio,North,Liam Carter,1,143.41,143.41,Corporate Invoice,Enterprise
+ORD-11342,2026-11-07,Aurora Pro Laptop,Hardware,West,Elena Brooks,1,1372.94,1372.94,Credit Card,Enterprise
+ORD-11343,2026-11-07,Pixel Studio Buds,Audio,North,Priya Nair,5,150.49,752.45,Corporate Invoice,Direct Consumer
+ORD-11344,2026-11-07,Zen UltraWide Monitor,Displays,North,Aarav Mehta,2,475.42,950.84,UPI / Instant,SMB
+ORD-11345,2026-11-08,Nimbus 5G Phone,Mobile,North,Priya Nair,3,783.24,2349.72,Corporate Invoice,SMB
+ORD-11346,2026-11-08,Flux USB-C Dock,Accessories,North,Priya Nair,1,68.66,68.66,Wire Transfer,Mid-Market
+ORD-11347,2026-11-09,Orbit Smart Watch,Wearables,South,Sofia Alvarez,2,242.13,484.26,Credit Card,Enterprise
+ORD-11348,2026-11-09,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,423.73,423.73,Corporate Invoice,Mid-Market
+ORD-11349,2026-11-09,Pixel Studio Buds,Audio,North,Priya Nair,2,157.32,314.64,Corporate Invoice,Direct Consumer
+ORD-11350,2026-11-10,Nimbus 5G Phone,Mobile,East,Hannah Kim,4,788.55,3154.20,Corporate Invoice,Direct Consumer
+ORD-11351,2026-11-10,Nimbus 5G Phone,Mobile,North,Liam Carter,2,783.97,1567.94,Credit Card,Mid-Market
+ORD-11352,2026-11-10,Zen UltraWide Monitor,Displays,East,Hannah Kim,1,474.30,474.30,Corporate Invoice,Direct Consumer
+ORD-11353,2026-11-10,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,5,810.87,4054.35,UPI / Instant,Mid-Market
+ORD-11354,2026-11-11,Pixel Studio Buds,Audio,North,Aarav Mehta,1,154.82,154.82,Credit Card,Enterprise
+ORD-11355,2026-11-11,Nimbus 5G Phone,Mobile,West,Noah Patel,3,755.84,2267.52,UPI / Instant,Mid-Market
+ORD-11356,2026-11-11,Nimbus 5G Phone,Mobile,East,Daniel Ross,4,804.82,3219.28,Credit Card,SMB
+ORD-11357,2026-11-12,Pixel Studio Buds,Audio,West,Rohan Deshmukh,1,140.63,140.63,Wire Transfer,Mid-Market
+ORD-11358,2026-11-12,Pixel Studio Buds,Audio,West,Elena Brooks,5,141.81,709.05,Wire Transfer,Direct Consumer
+ORD-11359,2026-11-13,Nimbus 5G Phone,Mobile,West,Elena Brooks,3,764.40,2293.20,UPI / Instant,Mid-Market
+ORD-11360,2026-11-13,Zen UltraWide Monitor,Displays,North,Priya Nair,1,452.59,452.59,Corporate Invoice,SMB
+ORD-11361,2026-11-13,Zen UltraWide Monitor,Displays,East,Hannah Kim,1,450.43,450.43,Wire Transfer,SMB
+ORD-11362,2026-11-13,Pixel Studio Buds,Audio,West,Elena Brooks,1,147.58,147.58,Corporate Invoice,Mid-Market
+ORD-11363,2026-11-14,Aurora Pro Laptop,Hardware,South,Kavya Iyer,3,1316.96,3950.88,Wire Transfer,SMB
+ORD-11364,2026-11-14,Orbit Smart Watch,Wearables,West,Noah Patel,2,250.96,501.92,Wire Transfer,Enterprise
+ORD-11365,2026-11-14,Echo Home Speaker,Audio,North,Liam Carter,1,102.65,102.65,Corporate Invoice,Direct Consumer
+ORD-11366,2026-11-14,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1313.71,1313.71,Wire Transfer,SMB
+ORD-11367,2026-11-15,Echo Home Speaker,Audio,North,Liam Carter,2,101.84,203.68,Credit Card,SMB
+ORD-11368,2026-11-15,Orbit Smart Watch,Wearables,West,Elena Brooks,1,260.80,260.80,UPI / Instant,Mid-Market
+ORD-11369,2026-11-15,Nimbus 5G Phone,Mobile,East,Dev Kulkarni,3,810.86,2432.58,UPI / Instant,Enterprise
+ORD-11370,2026-11-16,Orbit Smart Watch,Wearables,North,Aarav Mehta,1,237.16,237.16,Credit Card,Direct Consumer
+ORD-11371,2026-11-16,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,448.12,448.12,UPI / Instant,Direct Consumer
+ORD-11372,2026-11-17,Orbit Smart Watch,Wearables,East,Daniel Ross,1,253.73,253.73,Credit Card,Mid-Market
+ORD-11373,2026-11-17,Orbit Smart Watch,Wearables,North,Liam Carter,2,239.16,478.32,UPI / Instant,Mid-Market
+ORD-11374,2026-11-17,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,815.08,1630.16,Corporate Invoice,Mid-Market
+ORD-11375,2026-11-17,Pixel Studio Buds,Audio,West,Elena Brooks,1,145.13,145.13,Credit Card,SMB
+ORD-11376,2026-11-18,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,755.15,1510.30,Wire Transfer,Direct Consumer
+ORD-11377,2026-11-18,Zen UltraWide Monitor,Displays,South,Marcus Chen,1,430.59,430.59,UPI / Instant,Mid-Market
+ORD-11378,2026-11-19,Zen UltraWide Monitor,Displays,North,Liam Carter,1,457.40,457.40,Wire Transfer,Mid-Market
+ORD-11379,2026-11-19,Echo Home Speaker,Audio,North,Liam Carter,1,97.74,97.74,Corporate Invoice,Mid-Market
+ORD-11380,2026-11-19,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,2,449.38,898.76,Wire Transfer,Enterprise
+ORD-11381,2026-11-20,Flux USB-C Dock,Accessories,West,Noah Patel,3,65.42,196.26,Credit Card,Direct Consumer
+ORD-11382,2026-11-20,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,816.19,1632.38,Wire Transfer,SMB
+ORD-11383,2026-11-20,Flux USB-C Dock,Accessories,South,Sofia Alvarez,3,65.73,197.19,UPI / Instant,SMB
+ORD-11384,2026-11-21,Flux USB-C Dock,Accessories,East,Dev Kulkarni,2,65.81,131.62,Credit Card,Mid-Market
+ORD-11385,2026-11-21,Zen UltraWide Monitor,Displays,South,Kavya Iyer,4,439.36,1757.44,Corporate Invoice,Mid-Market
+ORD-11386,2026-11-21,Flux USB-C Dock,Accessories,West,Rohan Deshmukh,1,68.93,68.93,Wire Transfer,Mid-Market
+ORD-11387,2026-11-22,Zen UltraWide Monitor,Displays,West,Rohan Deshmukh,1,423.37,423.37,Credit Card,Enterprise
+ORD-11388,2026-11-22,Echo Home Speaker,Audio,East,Hannah Kim,3,99.81,299.43,Credit Card,Mid-Market
+ORD-11389,2026-11-22,Pixel Studio Buds,Audio,East,Daniel Ross,2,148.93,297.86,UPI / Instant,SMB
+ORD-11390,2026-11-23,Zen UltraWide Monitor,Displays,South,Sofia Alvarez,3,465.25,1395.75,Corporate Invoice,Mid-Market
+ORD-11391,2026-11-23,Zen UltraWide Monitor,Displays,North,Aarav Mehta,1,449.93,449.93,Credit Card,Enterprise
+ORD-11392,2026-11-23,Nimbus 5G Phone,Mobile,South,Marcus Chen,1,829.81,829.81,Wire Transfer,Direct Consumer
+ORD-11393,2026-11-24,Pixel Studio Buds,Audio,North,Aarav Mehta,5,141.40,707.00,UPI / Instant,Direct Consumer
+ORD-11394,2026-11-24,Flux USB-C Dock,Accessories,West,Elena Brooks,2,69.38,138.76,Credit Card,SMB
+ORD-11395,2026-11-24,Flux USB-C Dock,Accessories,East,Daniel Ross,1,67.66,67.66,Wire Transfer,Enterprise
+ORD-11396,2026-11-25,Aurora Pro Laptop,Hardware,North,Liam Carter,1,1339.11,1339.11,Credit Card,Mid-Market
+ORD-11397,2026-11-25,Aurora Pro Laptop,Hardware,East,Daniel Ross,2,1340.40,2680.80,Credit Card,Mid-Market
+ORD-11398,2026-11-25,Aurora Pro Laptop,Hardware,West,Noah Patel,2,1233.62,2467.24,Corporate Invoice,Direct Consumer
+ORD-11399,2026-11-25,Nimbus 5G Phone,Mobile,North,Aarav Mehta,2,772.66,1545.32,Wire Transfer,Mid-Market
+ORD-11400,2026-11-26,Echo Home Speaker,Audio,East,Dev Kulkarni,4,93.37,373.48,UPI / Instant,SMB
+ORD-11401,2026-11-26,Echo Home Speaker,Audio,South,Sofia Alvarez,1,98.79,98.79,Corporate Invoice,SMB
+ORD-11402,2026-11-26,Pixel Studio Buds,Audio,West,Elena Brooks,2,142.13,284.26,Credit Card,Direct Consumer
+ORD-11403,2026-11-27,Zen UltraWide Monitor,Displays,North,Priya Nair,4,434.89,1739.56,Credit Card,SMB
+ORD-11404,2026-11-27,Nimbus 5G Phone,Mobile,South,Sofia Alvarez,2,846.07,1692.14,Credit Card,Direct Consumer
+ORD-11405,2026-11-27,Nimbus 5G Phone,Mobile,North,Aarav Mehta,1,768.38,768.38,Credit Card,Mid-Market
+ORD-11406,2026-11-27,Orbit Smart Watch,Wearables,East,Hannah Kim,1,245.95,245.95,Credit Card,SMB
+ORD-11407,2026-11-28,Flux USB-C Dock,Accessories,North,Liam Carter,2,67.82,135.64,UPI / Instant,Mid-Market
+ORD-11408,2026-11-28,Nimbus 5G Phone,Mobile,West,Noah Patel,1,813.73,813.73,Wire Transfer,Mid-Market
+ORD-11409,2026-11-28,Orbit Smart Watch,Wearables,North,Priya Nair,4,255.14,1020.56,Corporate Invoice,Mid-Market
